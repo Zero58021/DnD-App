@@ -1,0 +1,71 @@
+{
+    "zero": {
+        "username": "Zero",
+        "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+        "group": "Los muertos borrachos de la Junta de Andalucía",
+        "createdAt": 1795116523372
+    },
+    "juanluss31": {
+        "username": "juanluss31",
+        "passwordHash": "986c78be53210aeae4ae9a1bf4c0a26e44f7d0af24e2f4cee7d6289064650738",
+        "group": "Error 418",
+        "createdAt": 1795120488126
+    },
+    "zero695802": {
+        "username": "Zero695802",
+        "passwordHash": "fc7c425ee07000be80195269ae077a5f227a23320f2d0e3dcc75a856bd1bd0c6",
+        "role": "DM",
+        "group": "TODOS",
+        "createdAt": 1795130652063
+    },
+    "amargd0": {
+        "username": "Amargd0",
+        "passwordHash": "07b03eada6de0b48372c4c6f59c60a0adeb4a7cfb7418426e39475dc2964e551",
+        "group": "Los Dioses del Mewing en Español Castellano",
+        "createdAt": 1795197855767
+    },
+    "avrilyth": {
+        "username": "Avrilyth",
+        "passwordHash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "group": "Los Dioses del Mewing en Español Castellano",
+        "createdAt": 1795199759396
+    },
+    "galatea440": {
+        "username": "galatea440",
+        "passwordHash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "group": "Los Dioses del Mewing en Español Castellano",
+        "createdAt": 1795199807889,
+        "passwordPlain": "1234"
+    },
+    "suliana": {
+        "username": "Suliana",
+        "passwordHash": "edf9cf90718610ee7de53c0dcc250739239044de9ba115bb0ca6026c3e4958a5",
+        "group": "Los Dioses del Mewing en Español Castellano",
+        "createdAt": 1795199847920
+    },
+    "isaac": {
+        "username": "Isaac",
+        "passwordHash": "1fd6227a465211891ddf2da7cd8b8f143097d5ebefa804e65afe3724ee127a20",
+        "group": "Los Dioses del Mewing en Español Castellano",
+        "createdAt": 1795200027331
+    },
+    "azulillo": {
+        "username": "Azulillo",
+        "passwordHash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "group": "Los Dioses del Mewing en Español Castellano",
+        "createdAt": 1795200045227
+    },
+    "arimta": {
+        "username": "Arimta",
+        "passwordHash": "9ac5ac1ae1659a271324875d506beacc6237c03ac8042e30dab415bbac57f782",
+        "group": "Los Dioses del Mewing en Español Castellano",
+        "createdAt": 1795200164754
+    },
+    "am2rgd0": {
+        "username": "Am2rgd0",
+        "passwordHash": "07b03eada6de0b48372c4c6f59c60a0adeb4a7cfb7418426e39475dc2964e551",
+        "group": "Los Dioses del Mewing en Español Castellano",
+        "createdAt": 1797017936080,
+        "passwordPlain": "oretania"
+    }
+}

@@ -1,0 +1,35 @@
+.dice-tray-surface {
+  background: rgba(8, 4, 18, 0.75);
+  border: 2px dashed rgba(0, 255, 204, 0.4);
+  box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.85);
+}
+
+.shaking-fist {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: diceShake 0.4s ease-in-out infinite;
+}
+
+@keyframes diceShake {
+  0% { transform: translate(-50%, -50%) rotate(0deg); }
+  25% { transform: translate(-50%, -60px) rotate(12deg); }
+  50% { transform: translate(-50%, -50%) rotate(0deg); }
+  75% { transform: translate(-50%, -20px) rotate(-8deg); }
+  100% { transform: translate(-50%, -50%) rotate(0deg); }
+}
+
+.throwing-hand {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  pointer-events: none;
+  animation: throwAnimation 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@keyframes throwAnimation {
+  0% { transform: translate(-50%, -50%) scale(1.1) rotate(8deg); opacity: 1; }
+  20% { transform: translate(-50%, -80px) scale(1) rotate(12deg); opacity: 1; }
+  100% { transform: translate(-50%, 160px) scale(0.9) rotate(25deg); opacity: 0; }
+}

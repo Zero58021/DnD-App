@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+.roulette-retro-root {
+  --roulette-cyan: #00ffcc;
+  --roulette-cyan-dim: #0088aa;
+  --roulette-gold: #ffbe0b;
+  --roulette-pink: #ff007f;
+  --roulette-danger: #ff0055;
+  --roulette-green: #00ff55;
+  --roulette-panel-bg: rgba(16, 9, 32, 0.88);
+
+  font-family: 'Press Start 2P', monospace;
+  color: #ffffff;
+  background: linear-gradient(-45deg, #1a0b2e, #3a1c71, #d76d77, #ffaf7b);
+  background-size: 400% 400%;
+  animation: rouletteGradientBG 15s ease infinite;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 3px solid rgba(0, 255, 204, 0.45);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), inset 0 0 40px rgba(0, 0, 0, 0.5);
+  user-select: none;
+}
+
+/* Cuando ya vive dentro de DiceTab (.dice-tab-container ya aporta el fondo retro) */
+.dice-tab-container .roulette-retro-root {
+  background: transparent;
+  animation: none;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+@keyframes rouletteGradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Paneles retro pixel idénticos a la mesa de tiradas */
+.roulette-pixel-panel {
+  background: var(--roulette-panel-bg);
+  border: 3px solid var(--roulette-cyan);
+  box-shadow:
+    4px 4px 0px rgba(0, 0, 0, 0.7),
+    inset 2px 2px 0px rgba(255, 255, 255, 0.15),
+    inset -2px -2px 0px rgba(0, 0, 0, 0.4);
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+}
+
+/* Tapete interior estilo CRT retro arcade */
+.roulette-tray-surface {
+  background-color: rgba(8, 4, 18, 0.82);
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(58, 28, 113, 0.34) 0%, rgba(8, 4, 18, 0.92) 72%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 255, 204, 0.03) 0px,
+      rgba(0, 255, 204, 0.03) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  border: 2px dashed rgba(0, 255, 204, 0.4);
+  box-shadow: inset 0 0 28px rgba(0, 0, 0, 0.88);
+  border-radius: 8px;
+}
+
+/* Botones arcade retro pixel */
+.roulette-pixel-btn {
+  font-family: 'Press Start 2P', monospace;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s, background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.roulette-pixel-btn:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+}
+
+.roulette-pixel-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+}
+
+.roulette-pixel-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.roulette-pixel-btn--cyan {
+  background: #00ffcc;
+  color: #000000;
+  border: 3px solid #ffffff;
+  box-shadow: 3px 3px 0px #000000;
+}
+
+.roulette-pixel-btn--cyan:hover:not(:disabled) {
+  background: #33ffdd;
+  box-shadow: 5px 5px 0px #000000, 0 0 14px rgba(0, 255, 204, 0.55);
+}
+
+.roulette-pixel-btn--cyan:active:not(:disabled) {
+  box-shadow: 1px 1px 0px #000000;
+}
+
+.roulette-pixel-btn--cyan-active {
+  background: #00ffcc;
+  color: #000000;
+  border: 3px solid #ffffff;
+  box-shadow: 3px 3px 0px #000000, 0 0 12px rgba(0, 255, 204, 0.55);
+}
+
+.roulette-pixel-btn--cyan-active:hover:not(:disabled) {
+  background: #33ffdd;
+  box-shadow: 5px 5px 0px #000000, 0 0 16px rgba(0, 255, 204, 0.65);
+}
+
+.roulette-pixel-btn--dark {
+  background: rgba(8, 4, 18, 0.85);
+  color: #ffffff;
+  border: 2px solid #553377;
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.roulette-pixel-btn--dark:hover:not(:disabled) {
+  border-color: #00ffcc;
+  color: #00ffcc;
+  background: rgba(24, 12, 48, 0.95);
+  box-shadow: 4px 4px 0px #000000;
+}
+
+.roulette-pixel-btn--dark:active:not(:disabled) {
+  box-shadow: 1px 1px 0px #000000;
+}
+
+.roulette-pixel-btn--green {
+  background: #00ff55;
+  color: #000000;
+  border: 3px solid #ffffff;
+  box-shadow: 3px 3px 0px #000000;
+}
+
+.roulette-pixel-btn--green:hover:not(:disabled) {
+  background: #4dff88;
+  box-shadow: 5px 5px 0px #000000, 0 0 12px rgba(0, 255, 85, 0.45);
+}
+
+.roulette-pixel-btn--green:active:not(:disabled) {
+  box-shadow: 1px 1px 0px #000000;
+}
+
+.roulette-pixel-btn--step {
+  background: #241142;
+  color: #00ffcc;
+  border: 2px solid rgba(0, 255, 204, 0.7);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.roulette-pixel-btn--step:hover:not(:disabled) {
+  background: #00ffcc;
+  color: #000000;
+  border-color: #ffffff;
+  box-shadow: 3px 3px 0px #000000;
+}
+
+.roulette-pixel-btn--step:active:not(:disabled) {
+  box-shadow: 1px 1px 0px #000000;
+}
+
+/* Cajas de entrada retro */
+.roulette-retro-input-box {
+  background: rgba(8, 4, 18, 0.88);
+  border: 2px solid #553377;
+  border-radius: 4px;
+  box-shadow: inset 2px 2px 0px rgba(0, 0, 0, 0.85);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.roulette-retro-input-box:focus-within {
+  border-color: #00ffcc;
+  box-shadow: inset 2px 2px 0px rgba(0, 0, 0, 0.85), 0 0 10px rgba(0, 255, 204, 0.25);
+}
+
+.roulette-retro-input {
+  font-family: 'Press Start 2P', monospace;
+}
+
+/* Visor LED superior de la tronera */
+.roulette-led-visor {
+  background: #080412;
+  border: 2px solid #00ffcc;
+  border-radius: 4px;
+  box-shadow: 3px 3px 0px #000000, 0 0 12px rgba(0, 255, 204, 0.25);
+}
+
+/* Historial retro */
+.roulette-history-item {
+  background: rgba(8, 4, 18, 0.85);
+  border: 2px solid #553377;
+  border-radius: 4px;
+  box-shadow: 2px 2px 0px #000000;
+  transition: border-color 0.15s;
+}
+
+.roulette-history-item:hover {
+  border-color: rgba(0, 255, 204, 0.65);
+}
+
+/* Luces chaser arcade alrededor del aro mientras gira */
+@keyframes rouletteBulbPulse {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0.28; }
+}
+
+.roulette-bulb-spinning-a {
+  animation: rouletteBulbPulse 0.36s steps(2, end) infinite;
+}
+
+.roulette-bulb-spinning-b {
+  animation: rouletteBulbPulse 0.36s steps(2, end) infinite 0.18s;
+}
+
+@keyframes roulettePopIn {
+  0% { transform: scale(0.75); opacity: 0; }
+  70% { transform: scale(1.06); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.roulette-pop-in {
+  animation: roulettePopIn 0.28s ease-out forwards;
+}

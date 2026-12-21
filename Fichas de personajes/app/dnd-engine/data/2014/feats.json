@@ -1,0 +1,1639 @@
+[
+  {
+    "id": "skulker",
+    "name": {
+      "es": "Acechador (Skulker)",
+      "en": "Skulker"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, Destreza 13+",
+      "en": "Nivel 4+, Destreza 13+"
+    },
+    "description": {
+      "es": "+1 Destreza (máx 20). Ganas Vista Ciega 10 pies, tienes ventaja en Sigilo al esconderte en combate y fallar un disparo oculto no revela tu posición.",
+      "en": "+1 Destreza (máx 20). Ganas Vista Ciega 10 pies, tienes ventaja en Sigilo al esconderte en combate y fallar un disparo oculto no revela tu posición."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "actor",
+    "name": {
+      "es": "Actor",
+      "en": "Actor"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, Carisma 13+",
+      "en": "Nivel 4+, Carisma 13+"
+    },
+    "description": {
+      "es": "+1 Carisma (máx 20). Ventaja en Engaño y Actuación al hacerte pasar por otro, e imitas con exactitud la voz de cualquier persona o sonido oído al menos 1 minuto.",
+      "en": "+1 Carisma (máx 20). Ventaja en Engaño y Actuación al hacerte pasar por otro, e imitas con exactitud la voz de cualquier persona o sonido oído al menos 1 minuto."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "elemental_adept",
+    "name": {
+      "es": "Adepto Elemental",
+      "en": "Elemental Adept"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, Capacidad de Lanzar Conjuros",
+      "en": "Nivel 4+, Capacidad de Lanzar Conjuros"
+    },
+    "description": {
+      "es": "+1 Inteligencia, Sabiduría o Carisma (máx 20). Elige ácido, frío, fuego, rayo o trueno: tus conjuros ignoran resistencia a ese tipo y los resultados de 1 en sus dados de daño cuentan como 2.",
+      "en": "+1 Inteligencia, Sabiduría o Carisma (máx 20). Elige ácido, frío, fuego, rayo o trueno: tus conjuros ignoran resistencia a ese tipo y los resultados de 1 en sus dados de daño cuentan como 2."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "lucky",
+    "ruleset": "2014",
+    "name": {
+      "es": "Afortunado",
+      "en": "Lucky"
+    },
+    "category": "origin",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Ninguno (Dote de Origen)",
+      "en": "None (Origin Feat)"
+    },
+    "description": {
+      "es": "Ganas Puntos de Suerte iguales a tu bonificador de competencia. Puedes gastar 1 punto para obtener ventaja en un ataque, prueba o salvación, o imponer desventaja al ataque de un enemigo.",
+      "en": "Gain Luck Points equal to your Proficiency Bonus. Spend 1 point to give yourself Advantage on a d20 roll or impose Disadvantage on an enemy's attack."
+    }
+  },
+  {
+    "id": "alert",
+    "ruleset": "2014",
+    "name": {
+      "es": "Alerta",
+      "en": "Alert"
+    },
+    "category": "origin",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Ninguno (Dote de Origen)",
+      "en": "None (Origin Feat)"
+    },
+    "description": {
+      "es": "Suma tu bonificador por competencia a las tiradas de iniciativa. Inmediatamente después de tirar iniciativa, puedes intercambiar tu resultado con el de un aliado voluntario que no esté incapacitado.",
+      "en": "Add your Proficiency Bonus to Initiative rolls. Immediately after rolling initiative, you can swap your initiative result with a willing ally who isn't incapacitated."
+    }
+  },
+  {
+    "id": "crusher",
+    "name": {
+      "es": "Aplastador (Crusher)",
+      "en": "Crusher"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Constitución (máx 20). Una vez por turno al infligir daño contundente mueves al enemigo 5 pies; al sacar crítico contundente todos los ataques contra ese objetivo tienen ventaja hasta tu siguiente turno.",
+      "en": "+1 Fuerza o Constitución (máx 20). Una vez por turno al infligir daño contundente mueves al enemigo 5 pies; al sacar crítico contundente todos los ataques contra ese objetivo tienen ventaja hasta tu siguiente turno."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "grappler",
+    "name": {
+      "es": "Apresador (Grappler)",
+      "en": "Grappler"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, FUE o DES 13+",
+      "en": "Nivel 4+, FUE o DES 13+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 20). Cuando impactas desarmado dañas Y apresas simultáneamente; tienes ventaja en ataques contra objetivos apresados por ti y los mueves sin reducir tu velocidad.",
+      "en": "+1 Fuerza o Destreza (máx 20). Cuando impactas desarmado dañas Y apresas simultáneamente; tienes ventaja en ataques contra objetivos apresados por ti y los mueves sin reducir tu velocidad."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "crafter",
+    "ruleset": "2014",
+    "name": {
+      "es": "Artesano",
+      "en": "Crafter"
+    },
+    "category": "origin",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Ninguno (Dote de Origen)",
+      "en": "None (Origin Feat)"
+    },
+    "description": {
+      "es": "Ganas competencia con 3 herramientas de artesano. Al comprar equipo no mágico recibes un 20% de descuento. Puedes fabricar objetos comunes a un ritmo acelerado durante descansos largos.",
+      "en": "Gain proficiency with 3 artisan's tools. 20% discount on nonmagical items. Accelerated crafting during long rests."
+    }
+  },
+  {
+    "id": "savage_attacker",
+    "ruleset": "2014",
+    "name": {
+      "es": "Atacante Salvaje",
+      "en": "Savage Attacker"
+    },
+    "category": "origin",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Ninguno (Dote de Origen)",
+      "en": "None (Origin Feat)"
+    },
+    "description": {
+      "es": "Una vez por turno, al impactar a un objetivo con un arma, puedes tirar el daño del arma dos veces y quedarte con el resultado mayor.",
+      "en": "Once per turn when you hit a target with a weapon, roll damage twice and use the higher result."
+    }
+  },
+  {
+    "id": "athlete",
+    "name": {
+      "es": "Atleta",
+      "en": "Athlete"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, Fuerza o Destreza 13+",
+      "en": "Nivel 4+, Fuerza o Destreza 13+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 20). Te levantas del suelo gastando solo 5 pies de movimiento, ganas velocidad de escalada igual a la tuya y saltas tras solo 5 pies de carrera.",
+      "en": "+1 Fuerza o Destreza (máx 20). Te levantas del suelo gastando solo 5 pies de movimiento, ganas velocidad de escalada igual a la tuya y saltas tras solo 5 pies de carrera."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "charger",
+    "name": {
+      "es": "Cargador (Charger)",
+      "en": "Charger"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, FUE o DES 13+",
+      "en": "Nivel 4+, FUE o DES 13+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 20). Ganas +10 pies de velocidad al usar Correr. Si te mueves al menos 10 pies en línea recta antes de impactar cuerpo a cuerpo añades +1d8 de daño o empujas al objetivo 10 pies.",
+      "en": "+1 Fuerza o Destreza (máx 20). Ganas +10 pies de velocidad al usar Correr. Si te mueves al menos 10 pies en línea recta antes de impactar cuerpo a cuerpo añades +1d8 de daño o empujas al objetivo 10 pies."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "sentinel",
+    "ruleset": "2014",
+    "name": {
+      "es": "Centinela",
+      "en": "Sentinel"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, FUE o DES 13+",
+      "en": "Level 4+, STR or DEX 13+"
+    },
+    "ability_score_increase": {
+      "eligible_abilities": [
+        "STR",
+        "DEX"
+      ],
+      "amount": 1
+    },
+    "max_ability_cap": 20,
+    "description": {
+      "es": "Al impactar un ataque de oportunidad, la velocidad del objetivo pasa a ser 0. Criaturas provocan ataques de oportunidad incluso si usan la acción de Destrabarse. Reacción para contraatacar si atacan a un aliado a 5 pies.",
+      "en": "Hit on opportunity attack reduces enemy speed to 0. Provoke even if Disengage. Reaction strike if enemy attacks nearby ally."
+    }
+  },
+  {
+    "id": "dual_wielder",
+    "name": {
+      "es": "Combatiente con Dos Armas (Dual Wielder)",
+      "en": "Dual Wielder"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, FUE o DES 13+",
+      "en": "Nivel 4+, FUE o DES 13+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 20). Cuando atacas con un arma ligera, realizas un ataque adicional extra con otra arma de una mano distinta (aunque no sea ligera) y sacas/guardas dos armas a la vez.",
+      "en": "+1 Fuerza o Destreza (máx 20). Cuando atacas con un arma ligera, realizas un ataque adicional extra con otra arma de una mano distinta (aunque no sea ligera) y sacas/guardas dos armas a la vez."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "mounted_combatant",
+    "name": {
+      "es": "Combatiente Montado",
+      "en": "Mounted Combatant"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 Fuerza, Destreza o Sabiduría (máx 20). Ventaja cuerpo a cuerpo desde tu montura contra objetivos desmontados más pequeños; rediriges ataques hacia ti y tu montura gana Evasión.",
+      "en": "+1 Fuerza, Destreza o Sabiduría (máx 20). Ventaja cuerpo a cuerpo desde tu montura contra objetivos desmontados más pequeños; rediriges ataques hacia ti y tu montura gana Evasión."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "infernal_constitution",
+    "name": {
+      "es": "Constitución Infernal",
+      "en": "Infernal Constitution"
+    },
+    "category": "racial",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Tiefling / Tiflin",
+      "en": "Tiefling / Tiflin"
+    },
+    "description": {
+      "es": "+1 Constitución (máx 20). Ganas resistencia al daño de frío y veneno, y ventaja en salvaciones contra envenenamiento.",
+      "en": "+1 Constitución (máx 20). Ganas resistencia al daño de frío y veneno, y ventaja en salvaciones contra envenenamiento."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "slasher",
+    "name": {
+      "es": "Cortador (Slasher)",
+      "en": "Slasher"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 20). 1/turno al hacer daño cortante reduces la velocidad del objetivo en 10 pies; al sacar crítico el enemigo tiene desventaja en ataques hasta tu próximo turno.",
+      "en": "+1 Fuerza o Destreza (máx 20). 1/turno al hacer daño cortante reduces la velocidad del objetivo en 10 pies; al sacar crítico el enemigo tiene desventaja en ataques hasta tu próximo turno."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "healer",
+    "ruleset": "2014",
+    "name": {
+      "es": "Curandero",
+      "en": "Healer"
+    },
+    "category": "origin",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Ninguno (Dote de Origen)",
+      "en": "None (Origin Feat)"
+    },
+    "description": {
+      "es": "Al usar un estuche de curaciones para estabilizar a una criatura, esta recupera 1 PG. Al usar curaciones mágicas o estuches, puedes relanzar dados de curación que saquen 1.",
+      "en": "Using healer's kit restores 1 HP on stabilize. Reroll 1s on healing dice from healer's kit or spells."
+    }
+  },
+  {
+    "id": "boon_of_skill",
+    "name": {
+      "es": "Don de la Pericia Suprema",
+      "en": "Boon of Skill"
+    },
+    "category": "epic_boon",
+    "level_prerequisite": 20,
+    "prerequisite_desc": {
+      "es": "Nivel 19+",
+      "en": "Nivel 19+"
+    },
+    "description": {
+      "es": "+1 a cualquier característica (máx 30). Ganas competencia en TODAS las 18 habilidades del juego y Pericia en una elegida.",
+      "en": "+1 a cualquier característica (máx 30). Ganas competencia en TODAS las 18 habilidades del juego y Pericia en una elegida."
+    },
+    "max_ability_cap": 30,
+    "ruleset": "2014"
+  },
+  {
+    "id": "boon_of_recovery",
+    "name": {
+      "es": "Don de la Recuperación",
+      "en": "Boon of Recovery"
+    },
+    "category": "epic_boon",
+    "level_prerequisite": 20,
+    "prerequisite_desc": {
+      "es": "Nivel 19+",
+      "en": "Nivel 19+"
+    },
+    "description": {
+      "es": "+1 a cualquier característica (máx 30). Última Defensa: al caer a 0 PG vuelves automáticamente con mitad de tus PG máximos; reserva de 10d10 curativos.",
+      "en": "+1 a cualquier característica (máx 30). Última Defensa: al caer a 0 PG vuelves automáticamente con mitad de tus PG máximos; reserva de 10d10 curativos."
+    },
+    "max_ability_cap": 30,
+    "ruleset": "2014"
+  },
+  {
+    "id": "boon_of_speed",
+    "name": {
+      "es": "Don de la Velocidad",
+      "en": "Boon of Speed"
+    },
+    "category": "epic_boon",
+    "level_prerequisite": 20,
+    "prerequisite_desc": {
+      "es": "Nivel 19+",
+      "en": "Nivel 19+"
+    },
+    "description": {
+      "es": "+1 a cualquier característica (máx 30). Tu velocidad aumenta +30 pies de forma permanente y puedes Destrabarte como acción adicional librándote de agarres.",
+      "en": "+1 a cualquier característica (máx 30). Tu velocidad aumenta +30 pies de forma permanente y puedes Destrabarte como acción adicional librándote de agarres."
+    },
+    "max_ability_cap": 30,
+    "ruleset": "2014"
+  },
+  {
+    "id": "boon_of_irresistible_offense",
+    "name": {
+      "es": "Don del Ataque Imparable",
+      "en": "Boon of Irresistible Offense"
+    },
+    "category": "epic_boon",
+    "level_prerequisite": 20,
+    "prerequisite_desc": {
+      "es": "Nivel 19+",
+      "en": "Nivel 19+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 30). Tus ataques con arma ignoran resistencia a daño físico; al sacar 20 en el dado añades un daño adicional igual al total de esa característica.",
+      "en": "+1 Fuerza o Destreza (máx 30). Tus ataques con arma ignoran resistencia a daño físico; al sacar 20 en el dado añades un daño adicional igual al total de esa característica."
+    },
+    "max_ability_cap": 30,
+    "ruleset": "2014"
+  },
+  {
+    "id": "boon_of_the_night_spirit",
+    "name": {
+      "es": "Don del Espíritu de la Noche",
+      "en": "Boon of the Night Spirit"
+    },
+    "category": "epic_boon",
+    "level_prerequisite": 20,
+    "prerequisite_desc": {
+      "es": "Nivel 19+",
+      "en": "Nivel 19+"
+    },
+    "description": {
+      "es": "+1 a cualquier característica (máx 30). En luz tenue u oscuridad te vuelves Invisible como acción adicional y tienes resistencia a todo daño salvo radiante y psíquico.",
+      "en": "+1 a cualquier característica (máx 30). En luz tenue u oscuridad te vuelves Invisible como acción adicional y tienes resistencia a todo daño salvo radiante y psíquico."
+    },
+    "max_ability_cap": 30,
+    "ruleset": "2014"
+  },
+  {
+    "id": "boon_of_fortitude",
+    "ruleset": "2014",
+    "name": {
+      "es": "Don Épico de Entereza",
+      "en": "Boon of Fortitude"
+    },
+    "category": "epic_boon",
+    "level_prerequisite": 20,
+    "prerequisite_desc": {
+      "es": "Nivel 19+",
+      "en": "Level 19+"
+    },
+    "ability_score_increase": {
+      "eligible_abilities": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1
+    },
+    "max_ability_cap": 30,
+    "description": {
+      "es": "Aumenta una característica en +1 (máx 30). Tus PG máximos aumentan en 40. Al recibir curación mágica, puedes recuperar PG adicionales iguales a tu CON.",
+      "en": "Increase an ability score by 1 up to max 30. Max HP increases by 40. Regain extra HP equal to CON on magical healing."
+    }
+  },
+  {
+    "id": "boon_of_spell_recall",
+    "ruleset": "2014",
+    "name": {
+      "es": "Don Épico de Evocación de Conjuros",
+      "en": "Boon of Spell Recall"
+    },
+    "category": "epic_boon",
+    "level_prerequisite": 20,
+    "prerequisite_desc": {
+      "es": "Nivel 19+, Rasgo de Lanzamiento de Conjuros",
+      "en": "Level 19+, Spellcasting"
+    },
+    "ability_score_increase": {
+      "eligible_abilities": [
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1
+    },
+    "max_ability_cap": 30,
+    "description": {
+      "es": "Aumenta INT, WIS o CHA en +1 (máx 30). Al lanzar un conjuro de niveles 1 a 4 con un espacio de conjuro, tira 1d4. Si sacas un resultado igual al nivel del conjuro, el espacio no se gasta.",
+      "en": "Increase INT, WIS, or CHA by 1 up to max 30. Casting 1st-4th level spell slot: roll 1d4; if result equals spell level, slot is not expended."
+    }
+  },
+  {
+    "id": "boon_of_combat_prowess",
+    "ruleset": "2014",
+    "name": {
+      "es": "Don Épico de Proeza en Combate",
+      "en": "Boon of Combat Prowess"
+    },
+    "category": "epic_boon",
+    "level_prerequisite": 20,
+    "prerequisite_desc": {
+      "es": "Nivel 19+",
+      "en": "Level 19+"
+    },
+    "ability_score_increase": {
+      "eligible_abilities": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1
+    },
+    "max_ability_cap": 30,
+    "description": {
+      "es": "Aumenta una característica en +1 hasta un máximo de 30. Cuando fallas una tirada de ataque, puedes hacer que impacte en su lugar (1 vez por turno).",
+      "en": "Increase an ability score by 1 up to a max of 30. When you miss an attack roll, you can hit instead once per turn."
+    }
+  },
+  {
+    "id": "boon_of_dimensional_travel",
+    "ruleset": "2014",
+    "name": {
+      "es": "Don Épico de Viaje Dimensional",
+      "en": "Boon of Dimensional Travel"
+    },
+    "category": "epic_boon",
+    "level_prerequisite": 20,
+    "prerequisite_desc": {
+      "es": "Nivel 19+",
+      "en": "Level 19+"
+    },
+    "ability_score_increase": {
+      "eligible_abilities": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1
+    },
+    "max_ability_cap": 30,
+    "description": {
+      "es": "Aumenta una característica en +1 (máx 30). Inmediatamente tras usar la acción de Atacar o Lanzar un Conjuro, puedes teletransportarte hasta 30 pies a un espacio desocupado que puedas ver.",
+      "en": "Increase an ability score by 1 up to max 30. Immediately after taking Attack or Magic action, teleport up to 30 ft."
+    }
+  },
+  {
+    "id": "boon_of_truesight",
+    "ruleset": "2014",
+    "name": {
+      "es": "Don Épico de Visión Verdadera",
+      "en": "Boon of Truesight"
+    },
+    "category": "epic_boon",
+    "level_prerequisite": 20,
+    "prerequisite_desc": {
+      "es": "Nivel 19+",
+      "en": "Level 19+"
+    },
+    "ability_score_increase": {
+      "eligible_abilities": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1
+    },
+    "max_ability_cap": 30,
+    "description": {
+      "es": "Aumenta una característica en +1 (máx 30). Obtienes Visión Verdadera con un alcance de 60 pies.",
+      "en": "Increase an ability score by 1 up to max 30. Gain Truesight out to 60 ft."
+    }
+  },
+  {
+    "id": "boon_of_fate",
+    "ruleset": "2014",
+    "name": {
+      "es": "Don Épico del Destino",
+      "en": "Boon of Fate"
+    },
+    "category": "epic_boon",
+    "level_prerequisite": 20,
+    "prerequisite_desc": {
+      "es": "Nivel 19+",
+      "en": "Level 19+"
+    },
+    "ability_score_increase": {
+      "eligible_abilities": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1
+    },
+    "max_ability_cap": 30,
+    "description": {
+      "es": "Aumenta una característica en +1 (máx 30). Cuando tú o una criatura a 60 pies hacéis una prueba, puedes sumar o restar 2d4 al resultado (recarga en tirada de iniciativa o descanso corto).",
+      "en": "Increase an ability score by 1 up to max 30. Add or subtract 2d4 to a d20 roll within 60 ft."
+    }
+  },
+  {
+    "id": "defensive_duelist",
+    "name": {
+      "es": "Duelista Defensivo",
+      "en": "Defensive Duelist"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, Destreza 13+",
+      "en": "Nivel 4+, Destreza 13+"
+    },
+    "description": {
+      "es": "+1 Destreza (máx 20). Mientras sostengas un arma sutil, como reacción cuando te impacten cuerpo a cuerpo sumas tu bonificador por competencia a tu CA contra ese golpe y otros hasta el fin del turno.",
+      "en": "+1 Destreza (máx 20). Mientras sostengas un arma sutil, como reacción cuando te impacten cuerpo a cuerpo sumas tu bonificador por competencia a tu CA contra ese golpe y otros hasta el fin del turno."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "durable",
+    "name": {
+      "es": "Duradero (Durable)",
+      "en": "Durable"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 Constitución (máx 20). Ventaja en salvaciones contra la muerte y como acción adicional gastas uno de tus Dados de Golpe para curarte al instante.",
+      "en": "+1 Constitución (máx 20). Ventaja en salvaciones contra la muerte y como acción adicional gastas uno de tus Dados de Golpe para curarte al instante."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "tough",
+    "ruleset": "2014",
+    "name": {
+      "es": "Duro / Robusto",
+      "en": "Tough"
+    },
+    "category": "origin",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Ninguno (Dote de Origen)",
+      "en": "None (Origin Feat)"
+    },
+    "description": {
+      "es": "Tus puntos de golpe máximos aumentan en 2 por cada nivel que tengas. Cada vez que subas de nivel, tus PG máximos aumentan en 2 adicionales.",
+      "en": "Your HP maximum increases by 2 for each level you have, and increases by 2 each time you level up."
+    }
+  },
+  {
+    "id": "martial_weapon_training",
+    "name": {
+      "es": "Entrenamiento con Armas Marciales",
+      "en": "Martial Weapon Training"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 20). Obtienes competencia completa con todas las armas marciales.",
+      "en": "+1 Fuerza o Destreza (máx 20). Obtienes competencia completa con todas las armas marciales."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "poisoner",
+    "name": {
+      "es": "Envenenador",
+      "en": "Poisoner"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 Destreza o Inteligencia (máx 20). Tu daño de veneno ignora resistencia, aplicas venenos como acción adicional y fabricas dosis potentes (2d8 + Envenenado) con kit de envenenador.",
+      "en": "+1 Destreza o Inteligencia (máx 20). Tu daño de veneno ignora resistencia, aplicas venenos como acción adicional y fabricas dosis potentes (2d8 + Envenenado) con kit de envenenador."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "fighting_style_great_weapon",
+    "ruleset": "2014",
+    "name": {
+      "es": "Estilo de Combate: Armas a Dos Manos",
+      "en": "Fighting Style: Great Weapon Fighting"
+    },
+    "category": "fighting_style",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Rasgo Estilo de Combate",
+      "en": "Fighting Style Feature"
+    },
+    "description": {
+      "es": "Al blandir un arma a dos manos o versátil con ambas manos, cuando saques 1 o 2 en un dado de daño de arma, puedes tratarlo como un 3.",
+      "en": "When wielding two-handed/versatile weapon, treated rolls of 1 or 2 on damage dice as a 3."
+    }
+  },
+  {
+    "id": "fighting_style_archery",
+    "ruleset": "2014",
+    "name": {
+      "es": "Estilo de Combate: Arquería",
+      "en": "Fighting Style: Archery"
+    },
+    "category": "fighting_style",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Rasgo Estilo de Combate",
+      "en": "Fighting Style Feature"
+    },
+    "description": {
+      "es": "Obtienes un bonificador de +2 a las tiradas de ataque que hagas con armas a distancia.",
+      "en": "Gain a +2 bonus to attack rolls made with ranged weapons."
+    }
+  },
+  {
+    "id": "fighting_style_defense",
+    "ruleset": "2014",
+    "name": {
+      "es": "Estilo de Combate: Defensa",
+      "en": "Fighting Style: Defense"
+    },
+    "category": "fighting_style",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Rasgo Estilo de Combate",
+      "en": "Fighting Style Feature"
+    },
+    "description": {
+      "es": "Mientras lleves armadura puesta, obtienes un bonificador de +1 a la Clase de Armadura.",
+      "en": "While wearing armor, gain a +1 bonus to Armor Class."
+    }
+  },
+  {
+    "id": "fighting_style_two_weapon",
+    "ruleset": "2014",
+    "name": {
+      "es": "Estilo de Combate: Dos Armas",
+      "en": "Fighting Style: Two-Weapon Fighting"
+    },
+    "category": "fighting_style",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Rasgo Estilo de Combate",
+      "en": "Fighting Style Feature"
+    },
+    "description": {
+      "es": "Al combatir con dos armas, puedes sumar tu modificador de característica al daño del ataque adicional.",
+      "en": "Add your ability modifier to the damage of your off-hand attack."
+    }
+  },
+  {
+    "id": "fighting_style_blessed_warrior",
+    "ruleset": "2014",
+    "name": {
+      "es": "Estilo de Combate: Guerrero Bendito",
+      "en": "Fighting Style: Blessed Warrior"
+    },
+    "category": "fighting_style",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Rasgo Estilo de Combate (Paladín)",
+      "en": "Fighting Style Feature (Paladin)"
+    },
+    "description": {
+      "es": "Aprendes dos trucos de la lista de Clérigo. Utilizan Carisma como característica de lanzamiento.",
+      "en": "Learn two cantrips from the Cleric spell list using Charisma."
+    }
+  },
+  {
+    "id": "fighting_style_druidic_warrior",
+    "ruleset": "2014",
+    "name": {
+      "es": "Estilo de Combate: Guerrero Druídico",
+      "en": "Fighting Style: Druidic Warrior"
+    },
+    "category": "fighting_style",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Rasgo Estilo de Combate (Explorador)",
+      "en": "Fighting Style Feature (Ranger)"
+    },
+    "description": {
+      "es": "Aprendes dos trucos de la lista de Druida. Utilizan Sabiduría como característica de lanzamiento.",
+      "en": "Learn two cantrips from the Druid spell list using Wisdom."
+    }
+  },
+  {
+    "id": "fighting_style_thrown_weapon",
+    "name": {
+      "es": "Estilo: Armas Arrojadizas",
+      "en": "Thrown Weapon Fighting"
+    },
+    "category": "fighting_style",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Rasgo Estilo de Combate",
+      "en": "Rasgo Estilo de Combate"
+    },
+    "description": {
+      "es": "Sacas el arma como parte del ataque a distancia y sumas +2 al daño con armas arrojadizas.",
+      "en": "Sacas el arma como parte del ataque a distancia y sumas +2 al daño con armas arrojadizas."
+    },
+    "ruleset": "2014"
+  },
+  {
+    "id": "fighting_style_dueling",
+    "name": {
+      "es": "Estilo: Duelista",
+      "en": "Dueling"
+    },
+    "category": "fighting_style",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Rasgo Estilo de Combate",
+      "en": "Rasgo Estilo de Combate"
+    },
+    "description": {
+      "es": "Mientras empuñes un arma cuerpo a cuerpo en una sola mano y ninguna otra arma, sumas +2 a todas las tiradas de daño con esa arma.",
+      "en": "Mientras empuñes un arma cuerpo a cuerpo en una sola mano y ninguna otra arma, sumas +2 a todas las tiradas de daño con esa arma."
+    },
+    "ruleset": "2014"
+  },
+  {
+    "id": "fighting_style_interception",
+    "name": {
+      "es": "Estilo: Intercepción",
+      "en": "Interception"
+    },
+    "category": "fighting_style",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Rasgo Estilo de Combate",
+      "en": "Rasgo Estilo de Combate"
+    },
+    "description": {
+      "es": "Como reacción cuando un aliado a 5 pies recibe daño de un ataque, reduces ese daño en 1d10 + tu bonificador por competencia.",
+      "en": "Como reacción cuando un aliado a 5 pies recibe daño de un ataque, reduces ese daño en 1d10 + tu bonificador por competencia."
+    },
+    "ruleset": "2014"
+  },
+  {
+    "id": "fighting_style_blind_fighting",
+    "name": {
+      "es": "Estilo: Lucha a Ciegas",
+      "en": "Blind Fighting"
+    },
+    "category": "fighting_style",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Rasgo Estilo de Combate",
+      "en": "Rasgo Estilo de Combate"
+    },
+    "description": {
+      "es": "Obtienes Vista Ciega (Blindsight) en un radio de 10 pies, percibiendo criaturas invisibles o en oscuridad mágica.",
+      "en": "Obtienes Vista Ciega (Blindsight) en un radio de 10 pies, percibiendo criaturas invisibles o en oscuridad mágica."
+    },
+    "ruleset": "2014"
+  },
+  {
+    "id": "fighting_style_unarmed",
+    "name": {
+      "es": "Estilo: Lucha Desarmada",
+      "en": "Unarmed Fighting"
+    },
+    "category": "fighting_style",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Rasgo Estilo de Combate",
+      "en": "Rasgo Estilo de Combate"
+    },
+    "description": {
+      "es": "Tus golpes desarmados infligen 1d6 + FUE (o 1d8 + FUE si no sujetas armas/escudo), más 1d4 automático al iniciar turno agarrando a un enemigo.",
+      "en": "Tus golpes desarmados infligen 1d6 + FUE (o 1d8 + FUE si no sujetas armas/escudo), más 1d4 automático al iniciar turno agarrando a un enemigo."
+    },
+    "ruleset": "2014"
+  },
+  {
+    "id": "fighting_style_protection",
+    "name": {
+      "es": "Estilo: Protección",
+      "en": "Protection"
+    },
+    "category": "fighting_style",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Rasgo Estilo de Combate",
+      "en": "Rasgo Estilo de Combate"
+    },
+    "description": {
+      "es": "Cuando un enemigo ataca a un aliado a 5 pies de ti y llevas escudo, impones desventaja a ese ataque y a todos los ataques contra ese aliado hasta tu próximo turno como reacción.",
+      "en": "Cuando un enemigo ataca a un aliado a 5 pies de ti y llevas escudo, impones desventaja a ese ataque y a todos los ataques contra ese aliado hasta tu próximo turno como reacción."
+    },
+    "ruleset": "2014"
+  },
+  {
+    "id": "crossbow_expert",
+    "name": {
+      "es": "Experto en Ballestas",
+      "en": "Crossbow Expert"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, Destreza 13+",
+      "en": "Nivel 4+, Destreza 13+"
+    },
+    "description": {
+      "es": "+1 Destreza (máx 20). Ignoras la propiedad Carga de las ballestas, no sufres desventaja al disparar a 5 pies de enemigos y atacas con ballesta de mano en tu acción adicional.",
+      "en": "+1 Destreza (máx 20). Ignoras la propiedad Carga de las ballestas, no sufres desventaja al disparar a 5 pies de enemigos y atacas con ballesta de mano en tu acción adicional."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "skill_expert",
+    "name": {
+      "es": "Experto en Habilidades",
+      "en": "Skill Expert"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 a cualquier característica (máx 20), ganas competencia en 1 habilidad nueva y Pericia (doble bono) en una habilidad en la que ya seas competente.",
+      "en": "+1 a cualquier característica (máx 20), ganas competencia en 1 habilidad nueva y Pericia (doble bono) en una habilidad en la que ya seas competente."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "dungeon_delver",
+    "name": {
+      "es": "Explorador de Mazmorras",
+      "en": "Dungeon Delver"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "Ventaja en Percepción/Investigación para detectar puertas secretas, ventaja en salvaciones contra trampas y resistencia al daño causado por trampas.",
+      "en": "Ventaja en Percepción/Investigación para detectar puertas secretas, ventaja en salvaciones contra trampas y resistencia al daño causado por trampas."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "dwarven_fortitude",
+    "name": {
+      "es": "Fortaleza Enana",
+      "en": "Dwarven Fortitude"
+    },
+    "category": "racial",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Enano",
+      "en": "Enano"
+    },
+    "description": {
+      "es": "+1 Constitución (máx 20). Siempre que uses la acción de Esquivar en combate puedes gastar un Dado de Golpe para curarte 1d8/d10/d12 + CON.",
+      "en": "+1 Constitución (máx 20). Siempre que uses la acción de Esquivar en combate puedes gastar un Dado de Golpe para curarte 1d8/d10/d12 + CON."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "spell_sniper",
+    "name": {
+      "es": "Francotirador de Conjuros",
+      "en": "Spell Sniper"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, Lanzar Conjuros",
+      "en": "Nivel 4+, Lanzar Conjuros"
+    },
+    "description": {
+      "es": "+1 INT, SAB o CAR (máx 20). Ignoras media y tres cuartos de cobertura con conjuros, disparas a distancia cuerpo a cuerpo sin desventaja y aumentas +60 pies el alcance de tus conjuros de ataque.",
+      "en": "+1 INT, SAB o CAR (máx 20). Ignoras media y tres cuartos de cobertura con conjuros, disparas a distancia cuerpo a cuerpo sin desventaja y aumentas +60 pies el alcance de tus conjuros de ataque."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "skilled",
+    "ruleset": "2014",
+    "name": {
+      "es": "Habilidoso",
+      "en": "Skilled"
+    },
+    "category": "origin",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Ninguno (Dote de Origen)",
+      "en": "None (Origin Feat)"
+    },
+    "repeatable": true,
+    "description": {
+      "es": "Obtienes competencia en cualquier combinación de tres habilidades o herramientas a tu elección.",
+      "en": "Gain proficiency in any combination of 3 skills or tools of your choice."
+    }
+  },
+  {
+    "id": "magic_initiate_cleric",
+    "ruleset": "2014",
+    "name": {
+      "es": "Iniciado en la Magia (Clérigo)",
+      "en": "Magic Initiate (Cleric)"
+    },
+    "category": "origin",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Ninguno (Dote de Origen)",
+      "en": "None (Origin Feat)"
+    },
+    "description": {
+      "es": "Aprendes 2 trucos y 1 conjuro de nivel 1 de la lista de Clérigo. Puedes lanzar el conjuro de nivel 1 una vez por descanso largo sin gastar espacio de conjuro o usando tus propios espacios. Puedes elegir INT, WIS o CHA como característica mágica.",
+      "en": "Learn 2 cantrips and 1 1st-level spell from the Cleric spell list. Free cast once per long rest or using spell slots. Choose INT, WIS, or CHA."
+    }
+  },
+  {
+    "id": "magic_initiate_druid",
+    "ruleset": "2014",
+    "name": {
+      "es": "Iniciado en la Magia (Druida)",
+      "en": "Magic Initiate (Druid)"
+    },
+    "category": "origin",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Ninguno (Dote de Origen)",
+      "en": "None (Origin Feat)"
+    },
+    "description": {
+      "es": "Aprendes 2 trucos y 1 conjuro de nivel 1 de la lista de Druida. Lanzamiento gratuito 1 vez por descanso largo. Elige INT, WIS o CHA.",
+      "en": "Learn 2 cantrips and 1 1st-level spell from the Druid list. Free cast once per long rest. Choose INT, WIS, or CHA."
+    }
+  },
+  {
+    "id": "magic_initiate_wizard",
+    "ruleset": "2014",
+    "name": {
+      "es": "Iniciado en la Magia (Mago)",
+      "en": "Magic Initiate (Wizard)"
+    },
+    "category": "origin",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Ninguno (Dote de Origen)",
+      "en": "None (Origin Feat)"
+    },
+    "description": {
+      "es": "Aprendes 2 trucos y 1 conjuro de nivel 1 de la lista de Mago. Lanzamiento gratuito 1 vez por descanso largo. Elige INT, WIS o CHA.",
+      "en": "Learn 2 cantrips and 1 1st-level spell from the Wizard list. Free cast once per long rest. Choose INT, WIS, or CHA."
+    }
+  },
+  {
+    "id": "war_caster",
+    "ruleset": "2014",
+    "name": {
+      "es": "Lanzador de Conjuros de Guerra",
+      "en": "War Caster"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, Rasgo de Lanzamiento de Conjuros",
+      "en": "Level 4+, Spellcasting feature"
+    },
+    "ability_score_increase": {
+      "eligible_abilities": [
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1
+    },
+    "max_ability_cap": 20,
+    "description": {
+      "es": "Ventaja en tiradas de salvación de Constitución para mantener la concentración. Puedes realizar componentes somáticos sosteniendo armas o escudo. Como reacción ante provocación, puedes lanzar un conjuro en vez de un ataque de oportunidad.",
+      "en": "Advantage on CON saves to maintain concentration. Somatic components with weapons/shield in hand. Cast a spell as reaction instead of opportunity attack."
+    }
+  },
+  {
+    "id": "ritual_caster",
+    "name": {
+      "es": "Lanzador de Rituales",
+      "en": "Ritual Caster"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, INT, SAB o CAR 13+",
+      "en": "Nivel 4+, INT, SAB o CAR 13+"
+    },
+    "description": {
+      "es": "+1 INT, SAB o CAR (máx 20). Aprendes conjuros con la etiqueta Ritual siempre preparados y puedes lanzar un ritual en su tiempo normal como acción en combate 1/día.",
+      "en": "+1 INT, SAB o CAR (máx 20). Aprendes conjuros con la etiqueta Ritual siempre preparados y puedes lanzar un ritual en su tiempo normal como acción en combate 1/día."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "inspiring_leader",
+    "name": {
+      "es": "Líder Inspirador",
+      "en": "Inspiring Leader"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, SAB o CAR 13+",
+      "en": "Nivel 4+, SAB o CAR 13+"
+    },
+    "description": {
+      "es": "+1 Sabiduría o Carisma (máx 20). Tras cada descanso corto o largo das un discurso inspirador otorgando PG temporales iguales a tu nivel + mod SAB/CAR a hasta 6 aliados.",
+      "en": "+1 Sabiduría o Carisma (máx 20). Tras cada descanso corto o largo das un discurso inspirador otorgando PG temporales iguales a tu nivel + mod SAB/CAR a hasta 6 aliados."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "lightly_armored",
+    "name": {
+      "es": "Ligeramente Acorazado",
+      "en": "Lightly Armored"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 20). Ganas competencia con armaduras ligeras y escudos.",
+      "en": "+1 Fuerza o Destreza (máx 20). Ganas competencia con armaduras ligeras y escudos."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "tavern_brawler",
+    "ruleset": "2014",
+    "name": {
+      "es": "Luchador de Taberna",
+      "en": "Tavern Brawler"
+    },
+    "category": "origin",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Ninguno (Dote de Origen)",
+      "en": "None (Origin Feat)"
+    },
+    "description": {
+      "es": "Tus golpes desarmados infligen 1d4 + mod de FUE. Puedes empujar 5 pies a un objetivo al impactarlo con un ataque desarmado una vez por turno. Puedes relanzar los 1s en daño de golpe desarmado.",
+      "en": "Unarmed strikes deal 1d4 + STR. Push target 5 ft once per turn on hit. Reroll 1s on unarmed damage."
+    }
+  },
+  {
+    "id": "weapon_master",
+    "name": {
+      "es": "Maestro de Armas",
+      "en": "Weapon Master"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 20) y desbloqueas la propiedad de Maestría de un arma adicional cambiable tras descanso largo.",
+      "en": "+1 Fuerza o Destreza (máx 20) y desbloqueas la propiedad de Maestría de un arma adicional cambiable tras descanso largo."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "polearm_master",
+    "name": {
+      "es": "Maestro de Armas de Asta",
+      "en": "Polearm Master"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, FUE o DES 13+",
+      "en": "Nivel 4+, FUE o DES 13+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 20). Realizas un ataque extra con el extremo opuesto (1d4 contundente) como acción adicional y provocas ataque de oportunidad cuando un enemigo entra en tu alcance.",
+      "en": "+1 Fuerza o Destreza (máx 20). Realizas un ataque extra con el extremo opuesto (1d4 contundente) como acción adicional y provocas ataque de oportunidad cuando un enemigo entra en tu alcance."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "shield_master",
+    "name": {
+      "es": "Maestro de Escudos",
+      "en": "Shield Master"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, Competencia con Escudos",
+      "en": "Nivel 4+, Competencia con Escudos"
+    },
+    "description": {
+      "es": "+1 Fuerza (máx 20). Al atacar empujas o derribas con tu escudo gratis al impactar cuerpo a cuerpo; como reacción anulas todo daño en salvaciones de DES superadas.",
+      "en": "+1 Fuerza (máx 20). Al atacar empujas o derribas con tu escudo gratis al impactar cuerpo a cuerpo; como reacción anulas todo daño en salvaciones de DES superadas."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "medium_armor_master",
+    "name": {
+      "es": "Maestro en Armadura Media",
+      "en": "Medium Armor Master"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, Competencia Armadura Media",
+      "en": "Nivel 4+, Competencia Armadura Media"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 20). Vestir armadura media permite sumar hasta +3 de modificador de Destreza a la CA sin sufrir desventaja en Sigilo.",
+      "en": "+1 Fuerza o Destreza (máx 20). Vestir armadura media permite sumar hasta +3 de modificador de Destreza a la CA sin sufrir desventaja en Sigilo."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "heavy_armor_master",
+    "name": {
+      "es": "Maestro en Armadura Pesada",
+      "en": "Heavy Armor Master"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, Competencia Armadura Pesada",
+      "en": "Nivel 4+, Competencia Armadura Pesada"
+    },
+    "description": {
+      "es": "+1 Fuerza o Constitución (máx 20). Al vestir armadura pesada todo daño contundente, cortante y perforante de golpes se reduce en una cantidad igual a tu bonificador por competencia.",
+      "en": "+1 Fuerza o Constitución (máx 20). Al vestir armadura pesada todo daño contundente, cortante y perforante de golpes se reduce en una cantidad igual a tu bonificador por competencia."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "great_weapon_master",
+    "ruleset": "2014",
+    "name": {
+      "es": "Maestro en Armas Grandes",
+      "en": "Great Weapon Master"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, FUE 13+",
+      "en": "Level 4+, STR 13+"
+    },
+    "ability_score_increase": {
+      "eligible_abilities": [
+        "STR"
+      ],
+      "amount": 1
+    },
+    "max_ability_cap": 20,
+    "description": {
+      "es": "Al impactar un ataque con arma pesada, sumas tu bonificador por competencia al daño del arma. Al asestar un crítico o reducir a una criatura a 0 PG con arma cuerpo a cuerpo, puedes realizar un ataque adicional como acción adicional.",
+      "en": "Add PB to damage with Heavy weapons on hit. Bonus action extra attack on crit or reducing enemy to 0 HP."
+    }
+  },
+  {
+    "id": "mage_slayer",
+    "name": {
+      "es": "Matamagos (Mage Slayer)",
+      "en": "Mage Slayer"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 20). Si fallas una salvación de INT, SAB o CAR puedes decidir superarla automáticamente (1/descanso); los enemigos golpeados por ti sufren desventaja en concentración.",
+      "en": "+1 Fuerza o Destreza (máx 20). Si fallas una salvación de INT, SAB o CAR puedes decidir superarla automáticamente (1/descanso); los enemigos golpeados por ti sufren desventaja en concentración."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "ability_score_improvement",
+    "ruleset": "2014",
+    "name": {
+      "es": "Mejora de Característica",
+      "en": "Ability Score Improvement"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Level 4+"
+    },
+    "repeatable": true,
+    "ability_score_increase": {
+      "eligible_abilities": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "amount": 1
+    },
+    "max_ability_cap": 20,
+    "description": {
+      "es": "Aumentas una puntuación de característica en +2 o dos puntuaciones en +1 cada una, hasta un máximo de 20.",
+      "en": "Increase one ability score by 2, or two ability scores by 1 each, up to a maximum of 20."
+    }
+  },
+  {
+    "id": "keen_mind",
+    "name": {
+      "es": "Mente Aguda (Keen Mind)",
+      "en": "Keen Mind"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, Inteligencia 13+",
+      "en": "Nivel 4+, Inteligencia 13+"
+    },
+    "description": {
+      "es": "+1 Inteligencia (máx 20). Ganas competencia o Pericia en C. Arcano, Historia, Investigación, Naturaleza o Religión y usas Estudiar como acción adicional.",
+      "en": "+1 Inteligencia (máx 20). Ganas competencia o Pericia en C. Arcano, Historia, Investigación, Naturaleza o Religión y usas Estudiar como acción adicional."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "musician",
+    "ruleset": "2014",
+    "name": {
+      "es": "Músico",
+      "en": "Musician"
+    },
+    "category": "origin",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Ninguno (Dote de Origen)",
+      "en": "None (Origin Feat)"
+    },
+    "description": {
+      "es": "Tras finalizar un descanso corto o largo, tocas un instrumento e inspiras a tus aliados. Un número de criaturas igual a tu bonificador por competencia obtienen Inspiración Heroica.",
+      "en": "After finishing a Short or Long Rest, grant Heroic Inspiration to allies equal to your Proficiency Bonus."
+    }
+  },
+  {
+    "id": "observant",
+    "name": {
+      "es": "Observador",
+      "en": "Observant"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, INT o SAB 13+",
+      "en": "Nivel 4+, INT o SAB 13+"
+    },
+    "description": {
+      "es": "+1 Inteligencia o Sabiduría (máx 20). Competencia o Pericia en Percepción o Investigación y puedes usar la acción de Buscar como acción adicional.",
+      "en": "+1 Inteligencia o Sabiduría (máx 20). Competencia o Pericia en Percepción o Investigación y puedes usar la acción de Buscar como acción adicional."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "piercer",
+    "name": {
+      "es": "Perforador (Piercer)",
+      "en": "Piercer"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 Fuerza o Destreza (máx 20). 1/turno repites un dado de daño perforante; al sacar impacto crítico perforante tiras un dado de daño adicional extra.",
+      "en": "+1 Fuerza o Destreza (máx 20). 1/turno repites un dado de daño perforante; al sacar impacto crítico perforante tiras un dado de daño adicional extra."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "dragon_hide",
+    "name": {
+      "es": "Piel de Dragón / Regalo de Dragón",
+      "en": "Dragon Hide / Gift of the Dragon"
+    },
+    "category": "racial",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Dracónido",
+      "en": "Dracónido"
+    },
+    "description": {
+      "es": "+1 FUE, CON o CAR (máx 20). Ganas armadura natural CA 13 + DES y garras retráctiles (1d4 + FUE cortante).",
+      "en": "+1 FUE, CON o CAR (máx 20). Ganas armadura natural CA 13 + DES y garras retráctiles (1d4 + FUE cortante)."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "elven_accuracy",
+    "name": {
+      "es": "Precisión Élfica",
+      "en": "Elven Accuracy"
+    },
+    "category": "racial",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Elfo o Semielfo",
+      "en": "Elfo o Semielfo"
+    },
+    "description": {
+      "es": "+1 DES, INT, SAB o CAR (máx 20). Siempre que tengas ventaja en una tirada de ataque con DES, INT, SAB o CAR tiras un TRES d20 y te quedas el mayor.",
+      "en": "+1 DES, INT, SAB o CAR (máx 20). Siempre que tengas ventaja en una tirada de ataque con DES, INT, SAB o CAR tiras un TRES d20 y te quedas el mayor."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "resilient",
+    "name": {
+      "es": "Resiliente",
+      "en": "Resilient"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 a una característica elegida (máx 20) y ganas competencia permanente en las tiradas de salvación de esa característica.",
+      "en": "+1 a una característica elegida (máx 20) y ganas competencia permanente en las tiradas de salvación de esa característica."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "bountiful_luck",
+    "name": {
+      "es": "Suerte Abundante",
+      "en": "Bountiful Luck"
+    },
+    "category": "racial",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Mediano",
+      "en": "Mediano"
+    },
+    "description": {
+      "es": "Cuando un aliado a 30 pies saca un 1 en ataque, prueba o salvación usas tu reacción para permitirle repetir el dado.",
+      "en": "Cuando un aliado a 30 pies saca un 1 en ataque, prueba o salvación usas tu reacción para permitirle repetir el dado."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "telepathic",
+    "name": {
+      "es": "Telépata",
+      "en": "Telepathic"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 INT, SAB o CAR (máx 20). Hablas telepáticamente hasta 60 pies sin compartir idioma y lanzas Detectar pensamientos gratis 1/día sin componentes.",
+      "en": "+1 INT, SAB o CAR (máx 20). Hablas telepáticamente hasta 60 pies sin compartir idioma y lanzas Detectar pensamientos gratis 1/día sin componentes."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "telekinetic",
+    "name": {
+      "es": "Telequinético",
+      "en": "Telekinetic"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 INT, SAB o CAR (máx 20). Aprendes Mano de mago invisible (+30 pies alcance) y como acción adicional empujas o atraes 5 pies a una criatura a 30 pies (FUE).",
+      "en": "+1 INT, SAB o CAR (máx 20). Aprendes Mano de mago invisible (+30 pies alcance) y como acción adicional empujas o atraes 5 pies a una criatura a 30 pies (FUE)."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "fey_teleportation",
+    "name": {
+      "es": "Teletransportación Feérica",
+      "en": "Fey Teleportation"
+    },
+    "category": "racial",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Alto Elfo",
+      "en": "Alto Elfo"
+    },
+    "description": {
+      "es": "+1 INT o CAR (máx 20), idioma Silvano y lanzas Paso brumoso gratis 1 vez por descanso corto.",
+      "en": "+1 INT o CAR (máx 20), idioma Silvano y lanzas Paso brumoso gratis 1 vez por descanso corto."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "sharpshooter",
+    "ruleset": "2014",
+    "name": {
+      "es": "Tirador Experto",
+      "en": "Sharpshooter"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, DES 13+",
+      "en": "Level 4+, DEX 13+"
+    },
+    "ability_score_increase": {
+      "eligible_abilities": [
+        "DEX"
+      ],
+      "amount": 1
+    },
+    "max_ability_cap": 20,
+    "description": {
+      "es": "Atacar a alcance largo no impone desventaja con armas a distancia. Tus ataques ignoran media cobertura y tres cuartos de cobertura. Estar a 5 pies de un enemigo no impone desventaja a tus ataques a distancia.",
+      "en": "Long range imposes no disadvantage. Ignore half and three-quarters cover. No disadvantage on ranged attacks from being within 5 ft of enemies."
+    }
+  },
+  {
+    "id": "fey_touched",
+    "name": {
+      "es": "Tocado por las Hadas (Fey Touched)",
+      "en": "Fey Touched"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 Inteligencia, Sabiduría o Carisma (máx 20). Aprendes Paso brumoso y un conjuro de nivel 1 de Adivinación o Encantamiento siempre preparados con 1 lanzamiento gratis por descanso largo.",
+      "en": "+1 Inteligencia, Sabiduría o Carisma (máx 20). Aprendes Paso brumoso y un conjuro de nivel 1 de Adivinación o Encantamiento siempre preparados con 1 lanzamiento gratis por descanso largo."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "shadow_touched",
+    "name": {
+      "es": "Tocado por las Sombras (Shadow Touched)",
+      "en": "Shadow Touched"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+",
+      "en": "Nivel 4+"
+    },
+    "description": {
+      "es": "+1 Inteligencia, Sabiduría o Carisma (máx 20). Aprendes Invisibilidad y un conjuro de nivel 1 de Ilusión o Nigromancia siempre preparados con 1 uso gratuito/día.",
+      "en": "+1 Inteligencia, Sabiduría o Carisma (máx 20). Aprendes Invisibilidad y un conjuro de nivel 1 de Ilusión o Nigromancia siempre preparados con 1 uso gratuito/día."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  },
+  {
+    "id": "mobile",
+    "name": {
+      "es": "Veloz / Móvil (Speedy)",
+      "en": "Speedy"
+    },
+    "category": "general",
+    "level_prerequisite": 1,
+    "prerequisite_desc": {
+      "es": "Nivel 4+, DES o CON 13+",
+      "en": "Nivel 4+, DES o CON 13+"
+    },
+    "description": {
+      "es": "+1 Destreza o Constitución (máx 20). Tu velocidad aumenta +10 pies, Correr ignora terreno difícil y los ataques de oportunidad provocados por tu movimiento tienen desventaja.",
+      "en": "+1 Destreza o Constitución (máx 20). Tu velocidad aumenta +10 pies, Correr ignora terreno difícil y los ataques de oportunidad provocados por tu movimiento tienen desventaja."
+    },
+    "max_ability_cap": 20,
+    "ruleset": "2014"
+  }
+]

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Bazar de los 11 Reinos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=13">
+</head>
+<body>
+
+    <!-- SIDEBAR JUGADORES -->
+    <aside class="sidebar" id="players-sidebar">
+        <h2>Fichas de Jugadores</h2>
+        
+        <div class="sidebar-actions">
+            <button id="btn-add-player" class="btn-success">+ Nuevo</button>
+            <button id="btn-export-players" class="btn-action">Exportar</button>
+            <button id="btn-import-players" class="btn-action">Importar</button>
+            <input type="file" id="file-import-players" accept=".json" class="hidden">
+        </div>
+
+        <div class="currency-legend" style="margin: 15px 0 10px 0; padding: 12px; background: rgba(0,0,0,0.3); border: 1px solid rgba(212, 175, 55, 0.3); border-radius: 8px; font-size: 0.85em; line-height: 1.4; color: #ccc;">
+            <strong style="color: var(--gold); display: block; margin-bottom: 5px; text-transform: uppercase; font-size: 0.9em; letter-spacing: 1px;">Tipo de cambio oficial</strong>
+            1 <span class="coin-ppt">PPT (Platino)</span> = 10 <span class="coin-po">PO</span><br/>
+            1 <span class="coin-po">PO (Oro)</span> = 2 <span class="coin-pe">PE</span><br/>
+            1 <span class="coin-pe">PE (Electro)</span> = 5 <span class="coin-pp">PP</span><br/>
+            1 <span class="coin-pp">PP (Plata)</span> = 10 <span class="coin-pc">PC</span>
+        </div>
+
+        
+        <div id="add-player-form" class="hidden">
+            <input type="text" id="new-player-name" placeholder="Nombre" class="input-field">
+            <div class="input-row">
+                <input type="text" id="new-player-raza" placeholder="Raza" class="input-field">
+                <input type="text" id="new-player-clase" placeholder="Clase" class="input-field">
+            </div>
+            <input type="number" id="new-player-ca" placeholder="Clase de Armadura (CA)" class="input-field">
+            <div class="form-buttons">
+                <button id="save-new-player" class="btn btn-small">Guardar</button>
+                <button id="cancel-new-player" class="btn-danger btn-small">Cancelar</button>
+            </div>
+        </div>
+
+        <select id="group-filter" class="custom-select" style="display: none;">
+            <!-- Grupos se inyectan aquí -->
+        </select>
+
+        <div id="players-container">
+            <!-- Los jugadores se cargarán aquí -->
+        </div>
+        
+        <button id="reset-data" class="btn-danger" style="margin-top: 20px;">Reiniciar Todo (Peligro)</button>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content">
+        <header>
+            <h1 class="logo">El Bazar de los 11 Reinos</h1>
+            <p class="subtitle">Herramienta de Dungeon Master</p>
+        </header>
+
+        <!-- Barra DM de Ventas Pendientes (Visible en todas las vistas solo para DM) -->
+        <div id="dm-sell-requests-bar" class="dm-sell-requests-bar hidden">
+            <div class="dm-sell-requests-bar-info">
+                <span class="dm-sell-requests-bar-icon">⚖️</span>
+                <span id="dm-sell-requests-summary" class="dm-sell-requests-summary">Sin solicitudes de venta pendientes</span>
+            </div>
+            <button type="button" id="btn-open-sell-requests" class="dm-sell-open-btn">
+                ⚖️ Ventas Pendientes <span id="dm-sell-requests-badge" class="dm-sell-badge">0</span>
+            </button>
+        </div>
+
+        <!-- HUB: SELECCIÓN DE VENDEDORES -->
+        <section id="hub-view" class="view active">
+            <div class="hub-actions">
+                <button id="btn-add-vendor" class="btn-success" style="margin-right: 10px;">+ Nuevo Vendedor</button>
+                <button id="btn-export-shop" class="btn-action">Exportar Tienda</button>
+                <button id="btn-import-shop" class="btn-action">Importar Tienda</button>
+                <input type="file" id="file-import-shop" accept=".json" class="hidden">
+            </div>
+
+            <!-- Modificador de Regateo DM con Barra y Valores de Monedas -->
+            <div id="dm-haggle-bar" class="dm-haggle-container">
+                <div class="haggle-header">
+                    <span class="haggle-title">🎭 Modificador de Precios y Regateo (DM)</span>
+                    <span id="haggle-indicator" class="haggle-indicator-badge">Precio Normal (0%)</span>
+                </div>
+                <div class="haggle-slider-row">
+                    <span class="haggle-bound">-50% Rebaja</span>
+                    <input type="range" id="haggle-slider" min="-50" max="50" step="1" value="0" class="haggle-range" title="Ajusta el porcentaje exacto de descuento o recargo">
+                    <span class="haggle-bound">+50% Recargo</span>
+                </div>
+                <div class="haggle-presets">
+                    <button type="button" class="btn-haggle" data-mod="-30" title="Éxito Crítico en Persuasión (-30%)">-30%</button>
+                    <button type="button" class="btn-haggle" data-mod="-20" title="Gran Éxito (-20%)">-20%</button>
+                    <button type="button" class="btn-haggle" data-mod="-10" title="Buen Trato (-10%)">-10%</button>
+                    <button type="button" class="btn-haggle active" data-mod="0" title="Precio estándar de catálogo">0% Normal</button>
+                    <button type="button" class="btn-haggle" data-mod="10" title="Fallo en Persuasión (+10%)">+10%</button>
+                    <button type="button" class="btn-haggle" data-mod="25" title="Enemistad o Pifia (+25%)">+25%</button>
+                </div>
+            </div>
+
+            <div style="display: flex; justify-content: center; align-items: center; margin-bottom: 20px; gap: 20px;">
+                <h2 class="section-title" style="margin-bottom: 0;">Elige un Vendedor</h2>
+                <button id="btn-open-bank" class="btn-action" style="font-size: 1.1em; padding: 8px 18px; font-weight: bold; background: linear-gradient(135deg, rgba(241,196,15,0.2), rgba(211,84,0,0.2)); color: var(--gold); border: 1px solid var(--gold); border-radius: 4px; box-shadow: 0 4px 10px rgba(0,0,0,0.4); transition: all 0.2s; font-family: 'Cinzel', serif;">BANQUITO 🐖</button>
+            </div>
+            <div class="global-search-container" style="text-align: center; margin-bottom: 20px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; align-items: center;">
+                <input type="text" id="global-search-input" placeholder="Búsqueda global (nombre, efecto, descripción)..." class="input-field" style="width: 40%; max-width: 340px; padding: 8px 12px; font-size: 0.95em; margin-bottom: 0;">
+                <select id="global-filter-category" class="input-field" style="padding: 8px 12px; font-size: 0.95em; max-width: 180px; margin-bottom: 0;">
+                    <option value="">Todas las Categorías</option>
+                </select>
+                <select id="global-filter-rarity" class="input-field" style="padding: 8px 12px; font-size: 0.95em; max-width: 140px; margin-bottom: 0;">
+                    <option value="">Todas las Rarezas</option>
+                    <option value="común">Común</option>
+                    <option value="inusual">Inusual</option>
+                    <option value="raro">Raro</option>
+                    <option value="muy raro">Muy Raro</option>
+                    <option value="legendario">Legendario</option>
+                    <option value="único">Único</option>
+                </select>
+                <select id="global-sort" class="input-field" style="padding: 8px 12px; font-size: 0.95em; max-width: 190px; margin-bottom: 0;">
+                    <option value="default">↕ Ordenar: Defecto</option>
+                    <option value="price-asc">🪙 Precio: Menor a Mayor</option>
+                    <option value="price-desc">💎 Precio: Mayor a Menor</option>
+                    <option value="name-asc">🔤 Nombre: A-Z</option>
+                    <option value="name-desc">🔤 Nombre: Z-A</option>
+                </select>
+                <button type="button" id="btn-affordable-global" class="btn-action btn-affordable" style="padding: 8px 14px; font-size: 0.88em; transition: all 0.2s;" title="Mostrar solo los objetos que tu personaje puede pagar">💰 A mi alcance</button>
+            </div>
+            <div id="vendors-container" class="vendors-grid">
+                <!-- Los vendedores se cargarán dinámicamente aquí -->
+            </div>
+            <div id="global-search-results" class="items-grid" style="display: none; margin-bottom: 30px;">
+                <!-- Resultados globales -->
+            </div>
+        </section>
+
+        <!-- SHOP VIEW -->
+        <section id="shop-view" class="view">
+            <div class="shop-header">
+                <button id="btn-back" class="btn">Volver al Bazar</button>
+                <div class="shop-title-box" style="display:flex; align-items:center; gap: 15px;">
+                    <div class="vendor-header-image" id="shop-img-container"></div>
+                    <div>
+                        <h2 id="shop-name">Nombre del Vendedor</h2>
+                        <p id="shop-desc">Especialidad</p>
+                    </div>
+                </div>
+                <div class="local-search-container" style="margin-left: auto; margin-right: 15px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                    <select id="local-filter-category" class="input-field" style="padding: 7px 10px; margin-bottom: 0; max-width: 140px;">
+                        <option value="">Todas las Categorías</option>
+                    </select>
+                    <select id="local-filter-rarity" class="input-field" style="padding: 7px 10px; margin-bottom: 0; max-width: 130px;">
+                        <option value="">Todas las Rarezas</option>
+                        <option value="común">Común</option>
+                        <option value="inusual">Inusual</option>
+                        <option value="raro">Raro</option>
+                        <option value="muy raro">Muy Raro</option>
+                        <option value="legendario">Legendario</option>
+                        <option value="único">Único</option>
+                    </select>
+                    <select id="local-sort" class="input-field" style="padding: 7px 10px; margin-bottom: 0; max-width: 160px;">
+                        <option value="default">↕ Ordenar: Defecto</option>
+                        <option value="price-asc">🪙 Precio: Menor a Mayor</option>
+                        <option value="price-desc">💎 Precio: Mayor a Menor</option>
+                        <option value="name-asc">🔤 Nombre: A-Z</option>
+                        <option value="name-desc">🔤 Nombre: Z-A</option>
+                    </select>
+                    <button type="button" id="btn-affordable-local" class="btn-action btn-affordable" style="padding: 7px 12px; font-size: 0.85em; transition: all 0.2s;" title="Mostrar solo los objetos que tu personaje puede pagar">💰 A mi alcance</button>
+                    <input type="text" id="local-search-input" placeholder="Buscar objeto o efecto..." class="input-field" style="width: 180px; padding: 7px 10px; margin-bottom: 0;">
+                </div>
+                <div class="shop-dm-header-actions">
+                    <button type="button" id="btn-bulk-select" class="btn-action" title="Seleccionar varios objetos para moverlos o copiarlos a otro vendedor">☑️ Mover varios</button>
+                    <button id="btn-add-item" class="btn-success" style="margin-left: 0;">+ Crear Objeto</button>
+                </div>
+            </div>
+
+            <!-- Pestañas de Modo: Comprar vs Vender Botín -->
+            <div class="shop-mode-tabs">
+                <button id="tab-mode-buy" class="mode-tab active">🛒 Catálogo de Compra</button>
+                <button id="tab-mode-sell" class="mode-tab">💰 Vender mi Botín (Empeño)</button>
+            </div>
+            
+            <div id="add-item-form" class="hidden" style="background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid var(--border-color); margin-bottom: 20px;">
+                <h3 style="color: var(--gold); margin-bottom: 10px;">Nuevo Objeto Mágico</h3>
+                <input type="text" id="new-item-name" placeholder="Nombre del Objeto" class="input-field">
+                <div class="input-row">
+                    <input type="number" id="new-item-price" placeholder="Precio" class="input-field" style="flex:2;">
+                    <select id="new-item-coin" class="input-field" style="flex:1;">
+                        <option value="pp">pp</option>
+                        <option value="po" selected>po</option>
+                        <option value="pe">pe</option>
+                        <option value="ppt">ppt</option>
+                        <option value="pc">pc</option>
+                    </select>
+                    <select id="new-item-rarity" class="input-field" style="flex:2;">
+                        <option value="Común">Común</option>
+                        <option value="Inusual">Inusual</option>
+                        <option value="Raro">Raro</option>
+                        <option value="Único">Único</option>
+                        <option value="Legendario">Legendario</option>
+                    </select>
+                    <input type="text" id="new-item-category" placeholder="Categoría" class="input-field" style="flex:2; margin-bottom: 0;">
+                </div>
+                <div class="input-row" style="margin-bottom: 10px; gap: 10px; display: flex;">
+                    <input type="text" id="new-item-image" placeholder="Ruta de la imagen (ej: Fotos/espada.jpg) - Opcional" class="input-field" style="margin-bottom: 0; flex: 1;">
+                    <button type="button" id="btn-browse-new-item-image" class="btn" style="padding: 10px; flex: 0 0 auto;" title="Buscar imagen">📁</button>
+                    <input type="file" id="file-new-item-image" accept="image/*" class="hidden">
+                </div>
+                <textarea id="new-item-desc" placeholder="Descripción del objeto..." class="input-field" rows="3"></textarea>
+                <div class="form-buttons">
+                    <button id="save-new-item" class="btn btn-small">Añadir al Vendedor</button>
+                    <button id="cancel-new-item" class="btn-danger btn-small">Cancelar</button>
+                </div>
+            </div>
+
+            <div id="bulk-transfer-bar" class="bulk-transfer-bar hidden">
+                <div class="bulk-transfer-info">
+                    <span id="bulk-selected-count" class="bulk-count-badge">0 seleccionados</span>
+                    <span class="bulk-hint">Haz clic en las tarjetas para seleccionar varios objetos y llevarlos a otro vendedor.</span>
+                </div>
+                <div class="bulk-transfer-actions">
+                    <button type="button" id="btn-bulk-select-all" class="btn-action">Seleccionar visibles</button>
+                    <button type="button" id="btn-bulk-clear" class="btn-action">Limpiar</button>
+                    <button type="button" id="btn-bulk-open-modal" class="btn-transfer-primary" disabled>⇄ Elegir Vendedor Destino...</button>
+                    <button type="button" id="btn-bulk-cancel" class="btn-danger btn-small" style="flex: 0 0 auto; padding: 6px 12px;">✕ Salir</button>
+                </div>
+            </div>
+
+            <div id="items-container" class="items-grid">
+                <!-- Los objetos se inyectarán aquí -->
+            </div>
+
+            <!-- Contenedor para Venta de Botín (Empeño) -->
+            <div id="sell-container" class="items-grid" style="display: none; margin-bottom: 30px;">
+                <!-- Los objetos del inventario del jugador para vender se inyectarán aquí -->
+            </div>
+        </section>
+
+        <!-- BANK VIEW -->
+        <section id="bank-view" class="view">
+            <div class="shop-header">
+                <button id="btn-back-from-bank" class="btn">Volver al Bazar</button>
+                <div class="shop-title-box">
+                    <h2 id="bank-title" style="color: var(--gold); font-family: 'Cinzel', serif; margin: 0;">El Banquito 🐖</h2>
+                    <p style="margin: 0; color: #ccc;">Cambio de divisas y Transferencias (Bizum)</p>
+                </div>
+                <div style="margin-left: auto;"></div> <!-- Spacer -->
+            </div>
+            
+            <div style="display: flex; gap: 30px; margin-top: 20px; flex-wrap: wrap; align-items: stretch;">
+                <!-- Columna Izquierda: La Banquera -->
+                <div style="flex: 1; min-width: 280px; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: flex-start;">
+                    <h3 style="color: var(--gold); margin-bottom: 20px; font-family: 'Cinzel', serif; font-size: 1.5em; text-shadow: 1px 1px 5px rgba(0,0,0,0.5);">La Banquera</h3>
+                    <div id="banker-img-container" style="display: inline-block; position: relative;">
+                        <img id="banker-img" src="Fotos vendedores/banquera.png" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22250%22 height=%22250%22 viewBox=%220 0 250 250%22%3E%3Crect fill=%22%23ddd%22 width=%22250%22 height=%22250%22/%3E%3Ctext fill=%22rgba(0,0,0,0.5)%22 font-family=%22sans-serif%22 font-size=%2230%22 dy=%2210.5%22 font-weight=%22bold%22 x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22%3EBanquera%3C/text%3E%3C/svg%3E';" alt="Banquera" style="max-width: 100%; height: auto;">
+                    </div>
+                    <p style="font-style: italic; color: #ccc; font-size: 0.9em; margin-top: 15px;">"Tus monedas están seguras... casi siempre."</p>
+                </div>
+
+                <!-- Columna Derecha: Controles -->
+                <div style="flex: 2; min-width: 320px; display: flex; flex-direction: column; justify-content: center; gap: 25px;">
+                    
+                    <!-- Panel de Cambio de Monedas -->
+                    <div style="background: rgba(15, 15, 20, 0.85); border: 1px solid rgba(212, 175, 55, 0.3); border-radius: 12px; padding: 25px; box-shadow: 0 8px 25px rgba(0,0,0,0.6); backdrop-filter: blur(4px);">
+                        <h3 style="color: var(--gold); margin-bottom: 20px; font-family: 'Cinzel', serif; border-bottom: 1px solid rgba(212, 175, 55, 0.2); padding-bottom: 10px;">Cambio de Divisas</h3>
+                        
+                        <div style="margin-bottom: 15px;">
+                            <label style="display:block; margin-bottom:5px; color:#ccc; font-size: 0.9em;">Selecciona Jugador:</label>
+                            <select id="bank-exchange-player" class="input-field"></select>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px; flex-wrap: wrap;">
+                            <input type="number" id="bank-exc-amount" value="1" min="1" class="input-field" style="width: 80px; text-align: center;">
+                            
+                            <select id="bank-exc-from" class="input-field" style="width: auto;">
+                                <option value="1000">PPT (Platino)</option>
+                                <option value="100" selected>PO (Oro)</option>
+                                <option value="50">PE (Electro)</option>
+                                <option value="10">PP (Plata)</option>
+                                <option value="1">PC (Cobre)</option>
+                            </select>
+                            
+                            <span style="color: #ccc; font-weight: bold; font-size: 1.5em;">➡</span>
+                            
+                            <input type="text" id="bank-exc-result" readonly value="10" class="input-field" style="width: 80px; text-align: center; color: var(--gold); border-color: var(--gold);">
+                            
+                            <select id="bank-exc-to" class="input-field" style="width: auto;">
+                                <option value="1000">PPT (Platino)</option>
+                                <option value="100">PO (Oro)</option>
+                                <option value="50">PE (Electro)</option>
+                                <option value="10" selected>PP (Plata)</option>
+                                <option value="1">PC (Cobre)</option>
+                            </select>
+                        </div>
+                        <button id="btn-bank-exchange" class="btn-success" style="width: 100%; padding: 10px;">Aplicar Cambio</button>
+                    </div>
+
+                    <!-- Panel de Bizum -->
+                    <div style="background: rgba(15, 15, 20, 0.85); border: 1px solid rgba(212, 175, 55, 0.3); border-radius: 12px; padding: 25px; box-shadow: 0 8px 25px rgba(0,0,0,0.6); backdrop-filter: blur(4px);">
+                        <h3 style="color: var(--gold); margin-bottom: 10px; font-family: 'Cinzel', serif; border-bottom: 1px solid rgba(212, 175, 55, 0.2); padding-bottom: 10px;">Transferencia (Bizum)</h3>
+                        <p style="font-size: 0.9em; color: #bbb; margin-bottom: 20px; font-style: italic;">Las transferencias mágicas son gratuitas. ¡Sin comisiones!</p>
+                        
+                        <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px;">
+                            <div style="flex: 1; min-width: 150px;">
+                                <label style="display:block; margin-bottom:5px; color:#ccc; font-size: 0.9em;">Remitente (De):</label>
+                                <select id="bizum-from-player" class="input-field"></select>
+                            </div>
+                            
+                            <div style="flex: 1; min-width: 150px;">
+                                <label style="display:block; margin-bottom:5px; color:#ccc; font-size: 0.9em;">Destinatario (A):</label>
+                                <select id="bizum-to-player" class="input-field"></select>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 10px; align-items: center; margin-bottom: 15px;">
+                            <label style="color:#ccc; font-size: 0.9em; width: 80px;">Cantidad:</label>
+                            <input type="number" id="bizum-amount" value="1" min="1" class="input-field" style="width: 100px;">
+                            <select id="bizum-coin" class="input-field" style="width: 100px;">
+                                <option value="ppt">PPT</option>
+                                <option value="po" selected>PO</option>
+                                <option value="pe">PE</option>
+                                <option value="pp">PP</option>
+                                <option value="pc">PC</option>
+                            </select>
+                        </div>
+                        
+                        <button id="btn-bizum-send" class="btn-success" style="width: 100%; font-size: 1.1em; background: linear-gradient(135deg, #27ae60, #2ecc71); color: white; font-weight: bold; text-shadow: 1px 1px 3px rgba(0,0,0,0.5); padding: 12px; border: none; border-radius: 6px; box-shadow: 0 4px 15px rgba(39, 174, 96, 0.3); transition: all 0.2s; cursor: pointer;">💸 Enviar Bizum</button>
+                    </div>
+
+                    <!-- Panel de Bote Común del Grupo -->
+                    <div style="background: rgba(15, 15, 20, 0.85); border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 12px; padding: 25px; box-shadow: 0 8px 25px rgba(0,0,0,0.6); backdrop-filter: blur(4px);">
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 175, 55, 0.2); padding-bottom: 10px; margin-bottom: 15px;">
+                            <h3 style="color: var(--gold); margin: 0; font-family: 'Cinzel', serif;">🪙 Cofre Común del Grupo</h3>
+                            <span id="vault-group-label" style="font-size: 0.85em; color: #aaa; font-style: italic;">Grupo Principal</span>
+                        </div>
+                        <p style="font-size: 0.88em; color: #bbb; margin-bottom: 15px;">Bote compartido para gastos de posadas, raciones, monturas o sobornos.</p>
+                        
+                        <div class="vault-coins-grid">
+                            <div class="vault-coin-card"><div class="coin-ppt">PPT</div><div id="vault-coin-ppt" class="vault-coin-amount">0</div></div>
+                            <div class="vault-coin-card"><div class="coin-po">PO</div><div id="vault-coin-po" class="vault-coin-amount">0</div></div>
+                            <div class="vault-coin-card"><div class="coin-pe">PE</div><div id="vault-coin-pe" class="vault-coin-amount">0</div></div>
+                            <div class="vault-coin-card"><div class="coin-pp">PP</div><div id="vault-coin-pp" class="vault-coin-amount">0</div></div>
+                            <div class="vault-coin-card"><div class="coin-pc">PC</div><div id="vault-coin-pc" class="vault-coin-amount">0</div></div>
+                        </div>
+
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 15px; align-items: center;">
+                            <div style="flex: 2; min-width: 140px;">
+                                <label style="display:block; margin-bottom:5px; color:#ccc; font-size: 0.85em;">Jugador:</label>
+                                <select id="vault-player-select" class="input-field"></select>
+                            </div>
+                            <div style="flex: 1; min-width: 90px;">
+                                <label style="display:block; margin-bottom:5px; color:#ccc; font-size: 0.85em;">Cantidad:</label>
+                                <input type="number" id="vault-amount" value="5" min="1" class="input-field">
+                            </div>
+                            <div style="flex: 1; min-width: 90px;">
+                                <label style="display:block; margin-bottom:5px; color:#ccc; font-size: 0.85em;">Moneda:</label>
+                                <select id="vault-coin-select" class="input-field">
+                                    <option value="ppt">PPT</option>
+                                    <option value="po" selected>PO</option>
+                                    <option value="pe">PE</option>
+                                    <option value="pp">PP</option>
+                                    <option value="pc">PC</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 10px;">
+                            <button id="btn-vault-deposit" class="btn-success" style="flex: 1; padding: 11px; font-weight: bold;">📥 Aportar al Bote</button>
+                            <button id="btn-vault-withdraw" class="btn-action" style="flex: 1; padding: 11px; border-color: var(--gold); color: var(--gold); font-weight: bold;">📤 Retirar del Bote</button>
+                        </div>
+                    </div>
+
+                    <!-- Panel de Historial de Movimientos -->
+                    <div style="background: rgba(15, 15, 20, 0.85); border: 1px solid rgba(212, 175, 55, 0.3); border-radius: 12px; padding: 25px; box-shadow: 0 8px 25px rgba(0,0,0,0.6); backdrop-filter: blur(4px);">
+                        <h3 style="color: var(--gold); margin-bottom: 12px; font-family: 'Cinzel', serif; border-bottom: 1px solid rgba(212, 175, 55, 0.2); padding-bottom: 10px;">📜 Historial de Movimientos Recientes</h3>
+                        <div id="bank-history-list" class="history-list">
+                            <div style="text-align: center; color: #777; font-style: italic; padding: 15px;">Cargando historial de movimientos...</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            
+            <audio id="audio-coin" src="https://www.myinstants.com/media/sounds/mario-coin.mp3" preload="auto"></audio>
+        </section>
+
+        <!-- Carrito Flotante Móvil -->
+        <button id="btn-floating-cart" class="floating-cart-btn" title="Ver Cesta de la Compra">
+            🛒 <span id="floating-cart-badge" class="floating-cart-badge" style="display:none;">0</span>
+        </button>
+
+        <!-- Modal / Drawer Carrito -->
+        <div id="cart-drawer-overlay" class="cart-drawer-overlay">
+            <div class="cart-drawer-modal">
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 16px; border-bottom: 1px solid var(--border-color); background: rgba(0,0,0,0.4);">
+                    <h3 style="color: var(--gold); margin: 0; font-family: 'Cinzel', serif; font-size: 1.2em;">🛒 Cesta de la Compra</h3>
+                    <button id="btn-close-cart-drawer" class="btn-action" style="padding: 4px 8px; border-radius: 4px; font-size: 1.1em; line-height: 1;">✕</button>
+                </div>
+                <div id="cart-drawer-content" style="flex: 1; overflow-y: auto; padding: 16px; max-height: 55vh;">
+                    <!-- Items inyectados dinámicamente -->
+                </div>
+                <div id="cart-drawer-footer" style="padding: 16px; border-top: 1px solid var(--border-color); background: rgba(0,0,0,0.4);">
+                    <!-- Total y botón de checkout inyectados -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal Mover / Copiar Objetos entre Vendedores (DM) -->
+        <div id="transfer-item-overlay" class="cart-drawer-overlay">
+            <div class="cart-drawer-modal transfer-item-modal">
+                <div class="transfer-modal-header">
+                    <h3 id="transfer-modal-title">⇄ Mover / Copiar entre Vendedores</h3>
+                    <button type="button" id="btn-close-transfer-modal" class="btn-action" style="padding: 4px 8px; border-radius: 4px; font-size: 1.1em; line-height: 1;">✕</button>
+                </div>
+                <div class="transfer-modal-body">
+                    <div id="transfer-items-summary" class="transfer-items-summary"></div>
+                    <label class="transfer-label" for="transfer-vendor-search">Selecciona el vendedor de destino:</label>
+                    <input type="text" id="transfer-vendor-search" class="input-field" placeholder="Filtrar vendedor por nombre o especialidad..." style="margin-bottom: 10px;">
+                    <div id="transfer-vendors-list" class="transfer-vendors-list"></div>
+                </div>
+                <div class="transfer-modal-footer">
+                    <button type="button" id="btn-transfer-cancel" class="btn-action">Cancelar</button>
+                    <button type="button" id="btn-transfer-copy" class="btn-transfer-copy" title="Crea una copia en el vendedor destino conservando el original">📋 Copiar aquí</button>
+                    <button type="button" id="btn-transfer-move" class="btn-transfer-primary" title="Mueve al vendedor destino y lo quita del vendedor actual">⇄ Mover aquí</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal Aceptar / Rechazar Ventas de Jugadores (DM) -->
+        <div id="sell-requests-overlay" class="cart-drawer-overlay">
+            <div class="cart-drawer-modal sell-requests-modal">
+                <div class="transfer-modal-header">
+                    <h3>⚖️ Aceptar / Rechazar Ventas de Jugadores</h3>
+                    <button type="button" id="btn-close-sell-requests" class="btn-action" style="padding: 4px 8px; border-radius: 4px; font-size: 1.1em; line-height: 1;">✕</button>
+                </div>
+                <div id="sell-requests-modal-body" class="transfer-modal-body sell-requests-modal-body">
+                    <!-- Solicitudes pendientes e historial reciente -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Visor de Imagen Ampliada (Lightbox) -->
+        <div id="image-lightbox-overlay" class="image-lightbox-overlay" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+            <button type="button" id="btn-close-image-lightbox" class="image-lightbox-close" title="Cerrar (Esc)">✕</button>
+            <div id="image-lightbox-stage" class="image-lightbox-stage">
+                <img id="image-lightbox-img" src="" alt="" class="image-lightbox-img" title="Haz clic en la imagen para acercar o alejar">
+            </div>
+            <div id="image-lightbox-caption" class="image-lightbox-caption">
+                <div id="image-lightbox-title" class="image-lightbox-title"></div>
+                <div id="image-lightbox-sub" class="image-lightbox-sub"></div>
+                <div id="image-lightbox-desc" class="image-lightbox-desc"></div>
+            </div>
+        </div>
+
+        <!-- Botón Volver Arriba -->
+        <button id="btn-scroll-top" class="btn-action" style="position: fixed; bottom: 30px; right: 30px; z-index: 1000; display: none; align-items: center; justify-content: center; width: 50px; height: 50px; border-radius: 50%; font-size: 24px; padding: 0; background: var(--gold); color: #000; border: none; box-shadow: 0 4px 10px rgba(0,0,0,0.5); cursor: pointer; transition: all 0.3s;">⬆️</button>
+
+    </main>
+
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/localforage/1.10.0/localforage.min.js"></script>
+    <script src="data.js?v=3"></script>
+    <script src="app.js?v=13"></script>
+</body>
+</html>

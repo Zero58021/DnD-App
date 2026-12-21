@@ -1,0 +1,39 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Executables & tunnel binaries
+cloudflared.exe
+ngrok.exe
+
+# Large backups & media (>100MB GitHub limit / raw backups)
+backup_dados_originales/
+backup_fotos_vendedores/
+Musika/
+*.bak
+
+# Cloned third-party source repositories (compiled data is in dnd-engine/data/)
+Fichas de personajes/app/dnd-engine/sources/
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

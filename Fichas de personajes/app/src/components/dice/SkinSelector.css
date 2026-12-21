@@ -1,0 +1,5 @@
+/* SkinSelector retro arcade styles */
+.skin-retro-card {
+  min-height: 80px;
+  box-shadow: 2px 2px 0px #000;
+}

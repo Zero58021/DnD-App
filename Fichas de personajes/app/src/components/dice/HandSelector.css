@@ -1,0 +1,17 @@
+.hand-selector-box {
+  backdrop-filter: blur(8px);
+}
+
+.hand-btn {
+  font-family: 'Press Start 2P', monospace;
+  box-shadow: 2px 2px 0px #000;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.hand-btn:hover {
+  transform: translate(-1px, -1px);
+}
+
+.hand-btn:active {
+  transform: translate(1px, 1px);
+}

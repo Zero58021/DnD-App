@@ -1,0 +1,497 @@
+{
+  "rex": {
+    "name": "Rex",
+    "title": "Provisiones y Taberna",
+    "items": [
+      {
+        "id": "i_48934649",
+        "name": "Bocadillo de Jamón Celestial",
+        "priceNum": 15,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Un bocadillo con pan crujiente y el mejor jamón cortado por la espada mágica. Consumirlo otorga 1d8 Puntos de Golpe Temporales que duran 8 horas."
+      },
+      {
+        "id": "i_16679826",
+        "name": "Chorizo de Sangre Dragón Rojo",
+        "priceNum": 40,
+        "priceCoin": "po",
+        "rarity": "Raro",
+        "desc": "Un embutido muy picante. Al comerlo, puedes exhalar fuego en un cono de 15 pies (daño 2d6 fuego, Salvación DES CD 13 mitad) como una acción en los siguientes 10 minutos. Solo tiene un uso."
+      },
+      {
+        "id": "i_56092077",
+        "name": "Queso Azul del Vacío",
+        "priceNum": 5,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Un queso con un olor apestoso y penetrante. Si se lanza o se abre en una habitación, todas las criaturas con olfato deben superar una TS de Constitución (CD 12) o sufrir desventaja en sus tiradas de Percepción durante 1 hora."
+      },
+      {
+        "id": "i_10832129",
+        "name": "Lonchas de Pavo de la Claridad",
+        "priceNum": 20,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Carne finísima y ligera. Quien la consume tiene ventaja en la siguiente tirada de salvación para evitar ser encantado o asustado."
+      },
+      {
+        "id": "i_84133071",
+        "name": "\"El Especial de Rex\" (Ración)",
+        "priceNum": 1,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Medio kilo de mortadela y salami surtido. Cubre las necesidades de comida de un aventurero durante tres días completos, y su conservación es excelente."
+      }
+    ]
+  },
+  "elias": {
+    "name": "Elías",
+    "title": "Armas Sentientes",
+    "items": [
+      {
+        "id": "i_10150284",
+        "name": "La Espada Insultante",
+        "priceNum": 50,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "• Concepto: Una espada larga que desprecia tu técnica de combate.\n• Pasiva - \"Orgullo Herido\": Cada vez que fallas un ataque con esta arma, la espada lanza un insulto tan mordaz sobre tu linaje o tu postura que entras en un estado de furia breve. Ganas ventaja en tu siguiente ataque contra el mismo objetivo antes del final de tu próximo turno, pero recibes 1d4 de daño psíquico por el impacto emocional del insulto."
+      },
+      {
+        "id": "i_41147056",
+        "name": "El Escudo de Pánico",
+        "priceNum": 45,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Concepto: Un escudo que grita de terror ante el peligro.\n• Pasiva - \"Centinela Sollozante\": El escudo es extremadamente sensible a las intenciones hostiles. Mientras lo embozas, no puedes ser sorprendido y tienes un bonificador de +2 a la Percepción pasiva, ya que el escudo empieza a vibrar y a sollozar cuando hay enemigos a menos de 30 pies.\n• Defecto: Tienes desventaja en las pruebas de Sigilo, ya que el escudo gime de miedo cada vez que caminas por un lugar oscuro."
+      },
+      {
+        "id": "i_16230060",
+        "name": "La Varita Estornudadora",
+        "priceNum": 30,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "• Concepto: Un foco arcano que odia el olor a azufre y quemado.\n• Pasiva - \"Polvareda Arcana\": Al lanzar un conjuro que inflija daño de fuego o ácido, la varita estornuda violentamente. Crea una nube de polvo mágico en un radio de 5 pies alrededor de ti. El área se considera ligeramente oscurecida y cualquier criatura que empiece su turno allí debe superar una TS de Constitución (CD 12) o perder su reacción ese turno debido a un ataque de estornudos."
+      },
+      {
+        "id": "i_45002182",
+        "name": "El Amuleto Chismoso",
+        "priceNum": 40,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "• Concepto: Un colgante que no sabe guardar un secreto.\n• Pasiva - \"Secretos de Almohada\": Tras finalizar un descanso largo, el amuleto te susurra un dato vergonzoso o un secreto sobre una criatura que hayas conocido en las últimas 24 horas. Ganas ventaja en la siguiente prueba de Persuasión o Intimidación contra esa criatura.\n• Defecto: Tu Percepción pasiva se reduce en -2 mientras lo lleves puesto, debido a que el alma no deja de parlotear sobre la vida de los demás."
+      },
+      {
+        "id": "i_11391762",
+        "name": "La Daga Impaciente",
+        "priceNum": 35,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "• Concepto: Una daga que vibra con el deseo de ser utilizada.\n• Pasiva - \"Sed de Acción\": Esta arma te empuja físicamente hacia el combate. Ganas un bonificador de +2 a tus tiradas de Iniciativa.\n• Defecto - \"Pinchazo de Recordatorio\": Si el combate dura más de 2 asaltos y no has realizado un ataque con esta daga, el alma se impacienta y te propina un pequeño corte en el muslo, infligiéndote 1 punto de daño perforante al inicio de cada uno de tus turnos hasta que ataques con ella."
+      }
+    ]
+  },
+  "don_ramon": {
+    "name": "Don Ramón",
+    "title": "Secretos y Mapas",
+    "items": [
+      {
+        "id": "i_96598808",
+        "name": "Mapa Rutas de Contrabando",
+        "priceNum": 40,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": ".Otorga ventaja en tiradas de Supervivencia para evitar encuentros aleatorios en una región específica."
+      },
+      {
+        "id": "i_15072689",
+        "name": "Localización de Tesoro Oculto",
+        "priceNum": 150,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Un mapa que lleva a una ruina menor. Silas garantiza que \"quedan monedas bajo el polvo\""
+      },
+      {
+        "id": "i_53334477",
+        "name": "Plano Prisión de los Pecadores",
+        "priceNum": 400,
+        "priceCoin": "po",
+        "rarity": "Raro",
+        "desc": "Incluye los puntos ciegos diseñados por el Maestro Cincel."
+      },
+      {
+        "id": "i_17188833",
+        "name": "Bestiario de Debilidades",
+        "priceNum": 60,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Al leerlo (1 hora), el grupo tiene un bonificador de +2 al daño contra un tipo de monstruo específico (ej. Ghouls) durante 24 horas."
+      },
+      {
+        "id": "i_16032991",
+        "name": "Tratado de Genealogía Noble",
+        "priceNum": 30,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Ventaja en pruebas de Historia o Persuasión al tratar con nobles."
+      },
+      {
+        "id": "i_54787607",
+        "name": "Manual \"Nulificación Mágica\"",
+        "priceNum": 300,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Un libro que enseña a identificar cuándo alguien está bajo el efecto de un hechizo de ilusión o encanto (tirar un 1d20 + Bonf. Comp.)."
+      },
+      {
+        "id": "i_30267564",
+        "name": "Piedra de Grabación Mágica",
+        "priceNum": 200,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Una piedra que puede grabar hasta 10 minutos de audio y video de lo que el portador ve, pero se rompe tras 3 usos."
+      },
+      {
+        "id": "i_59129853",
+        "name": "Vial de Tinta Azul de Silas",
+        "priceNum": 500,
+        "priceCoin": "po",
+        "rarity": "Raro",
+        "desc": "Si un mago usa esta tinta para transcribir un hechizo a su libro, el tiempo y costo de oro se reducen a la mitad, pero el mago sufre un dolor de cabeza constante (Desventaja en Percepción) durante 2 días."
+      },
+      {
+        "id": "i_85386271",
+        "name": "El \"Último Secreto\"",
+        "priceNum": 1000,
+        "priceCoin": "po",
+        "rarity": "Único",
+        "desc": "Don Ramón te susurra al oído una debilidad personal de un Jefe de Zona específico de tus 11 Reinos. Este conocimiento es de un solo uso."
+      },
+      {
+        "id": "i_15050315",
+        "name": "Libro de Chistes de Enanos",
+        "priceNum": 5,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "No tiene magia, pero a Figaro le encanta."
+      },
+      {
+        "id": "i_16454871",
+        "name": "Pergamino Borroso",
+        "priceNum": 10,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Un pergamino donde Don Ramon intentó escribir algo pero la tinta se movió. Si se lanza Identificar, revela una receta de cocina del Reino 11."
+      }
+    ]
+  },
+  "m_velada": {
+    "name": "M. Velada",
+    "title": "Cosmética y Venenos",
+    "items": [
+      {
+        "id": "i_16988954",
+        "name": "Perfume Cautivador",
+        "priceNum": 50,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Otorga ventaja en la siguiente prueba de Persuasión realizada en la próxima hora."
+      },
+      {
+        "id": "i_80581149",
+        "name": "Crema Anti-Envejecimiento",
+        "priceNum": 200,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "El usuario parece 20 años más joven durante 24 horas y gana 5 puntos de golpe temporales."
+      },
+      {
+        "id": "i_16724534",
+        "name": "Colirio de la Mirada Clara",
+        "priceNum": 40,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Inmunidad a la condición Cegado por efectos de luz intensa durante 1 hora."
+      },
+      {
+        "id": "i_17920127",
+        "name": "Bálsamo de la Piel de Seda",
+        "priceNum": 150,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Durante 8 horas, cualquier criatura que intente agarrarte tiene desventaja en Atletismo."
+      },
+      {
+        "id": "i_85969461",
+        "name": "Aceite de Escamas Brillantes",
+        "priceNum": 60,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Especial para Dracónidos o criaturas con escamas. Otorga +1 a la CA (máximo 1 hora) pero da desventaja en Sigilo por el brillo."
+      },
+      {
+        "id": "i_10305890",
+        "name": "Ungüento de Despetrificación",
+        "priceNum": 1500,
+        "priceCoin": "po",
+        "rarity": "Raro",
+        "desc": "Cura la condición Petrificado al instante al aplicarse sobre la estatua."
+      },
+      {
+        "id": "i_81855679",
+        "name": "Lágrimas de Medusa (Veneno)",
+        "priceNum": 600,
+        "priceCoin": "po",
+        "rarity": "Raro",
+        "desc": "Un veneno paralizante que obliga a una TS de Constitución CD 15 o la víctima queda paralizada por 1 minuto (echar sobre el arma)."
+      },
+      {
+        "id": "i_81474894",
+        "name": "Poción de Resistencia al Veneno",
+        "priceNum": 150,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Resistencia al daño por veneno durante 1 hora."
+      },
+      {
+        "id": "i_53582737",
+        "name": "Antídoto \"Sangre de Serpiente\"",
+        "priceNum": 75,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Detiene instantáneamente cualquier efecto de daño por veneno persistente."
+      },
+      {
+        "id": "i_46458986",
+        "name": "Velo de la Discreción",
+        "priceNum": 800,
+        "priceCoin": "po",
+        "rarity": "Raro",
+        "desc": "Como el que ella usa. Permite ver a través de él pero impide que cualquier ataque de mirada (como el de un Basilisco o una Medusa) te afecte."
+      },
+      {
+        "id": "i_39509372",
+        "name": "Peine de Coral Vivo",
+        "priceNum": 30,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Cambia de color según el humor de quien lo sostiene."
+      },
+      {
+        "id": "i_30146035",
+        "name": "Espejo de Bolsillo de Velada",
+        "priceNum": 250,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Al mostrarse como reacción a un atacante, este debe superar una TS de Sabiduría CD 13 o quedar Hechizado por su propio reflejo hasta el final de su turno."
+      },
+      {
+        "id": "i_90705716",
+        "name": "Caja Maquillaje de Disfraz",
+        "priceNum": 25,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Permite usar el kit de disfraz con ventaja 1d4 veces."
+      }
+    ]
+  },
+  "barnaby": {
+    "name": "Barnaby",
+    "title": "Artilugios y Mecanismos",
+    "items": [
+      {
+        "id": "i_81417889",
+        "name": "Pato de Alarma",
+        "priceNum": 75,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Un pato de madera que, al ser colocado en\nuna puerta, lanza un graznido ensordecedor si alguien que no sea el dueño intenta pasar"
+      },
+      {
+        "id": "i_17034617",
+        "name": "Pato de Mensajería",
+        "priceNum": 50,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Un pato que puede memorizar un mensaje de 25 palabras y entregarlo a una persona que el comprador haya visto antes, volando a gran velocidad."
+      },
+      {
+        "id": "i_30451036",
+        "name": "Pato de Baño Curativo",
+        "priceNum": 200,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Un patito de goma que, si se mete en una tina de agua con una criatura herida, acelera la curación. Durante un descanso corto, permite recuperar el máximo de puntos de los Dados de Golpe."
+      },
+      {
+        "id": "i_58441158",
+        "name": "Pato de Humo",
+        "priceNum": 40,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Al apretarle el cuello, este pato de cerámica suelta una nube de humo espeso que cubre un área de 10 pies durante 1 minuto."
+      },
+      {
+        "id": "i_11862795",
+        "name": "El \"Pato-Flotador\"",
+        "priceNum": 150,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Un pato inflable que permite al portador caminar sobre el agua como si fuera suelo firme mientras lo sostenga sobre su cabeza."
+      },
+      {
+        "id": "i_18404238",
+        "name": "Pato de Distracción",
+        "priceNum": 30,
+        "priceCoin": "pp",
+        "rarity": "Común",
+        "desc": "Un pato de cuerda que corre en línea recta\ngraznando y soltando chispas de colores. Obliga a las criaturas cercanas a realizar una TS de Sabiduría (CD 12) o quedarse mirándolo un turno."
+      }
+    ]
+  },
+  "chema": {
+    "name": "Chema",
+    "title": "Pociones y Brebajes",
+    "items": [
+      {
+        "id": "i_39306772",
+        "name": "Kebab Clásico de Chema",
+        "priceNum": 3,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Ración de comida para un día. Sabe increíble pero da mucha sed (sp = plata)."
+      },
+      {
+        "id": "i_21846103",
+        "name": "Kebab \"Levanta-Muertos\"",
+        "priceNum": 25,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "En un descanso corto, permite al jugador tirar los Dados de Golpe con ventaja."
+      },
+      {
+        "id": "i_73106750",
+        "name": "Rollo Durum de Piel de Hierro",
+        "priceNum": 40,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "La pita está hecha con harina mezclada con polvo de roca elemental. Quien lo coma obtiene una bonificación de +1 a la CA durante 1 hora, pero su velocidad se reduce en 5 pies por la pesadez estomacal."
+      },
+      {
+        "id": "i_84950721",
+        "name": "Ración de Falafel Explosivo",
+        "priceNum": 10,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Tres croquetas de garbanzo especiadas. Si se comen, otorgan resistencia al daño por frío durante 1 hora (por el calor interno). Si se lanzan al suelo con fuerza, explotan como un Fuego de Alquimista pequeño (1d4 de fuego)."
+      },
+      {
+        "id": "i_63871910",
+        "name": "\"La Salsa Roja del Jefe\"",
+        "priceNum": 15,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Un frasco de salsa picante. Si se unta en\nun arma, el próximo ataque que impacte inflige 1d6 de daño por ácido adicional."
+      },
+      {
+        "id": "i_10655180",
+        "name": "Ayran Curativo",
+        "priceNum": 50,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Una bebida de yogur mágico que Chema guarda en una nevera de hielo encantado. Funciona exactamente como una Poción de Curación (2d4+2 PG) y elimina la condición de Envenenado."
+      }
+    ]
+  },
+  "ferguson": {
+    "name": "Ferguson",
+    "title": "Armaduras Forjadas",
+    "items": [
+      {
+        "id": "i_10496493",
+        "name": "Poción de Curación",
+        "priceNum": 50,
+        "priceCoin": "pp",
+        "rarity": "Común",
+        "desc": "Restaura 2d4+2 PG."
+      },
+      {
+        "id": "i_33602865",
+        "name": "Poción de Curación Mayor",
+        "priceNum": 1,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Restaura 4d4+4 PG."
+      },
+      {
+        "id": "i_21859597",
+        "name": "Vial de Ácido",
+        "priceNum": 25,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "1d6 daño por ácido al impactar."
+      },
+      {
+        "id": "i_64883390",
+        "name": "Fuego de Alquimista (Vial)",
+        "priceNum": 50,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "1d4 daño por fuego al inicio de cada turno del objetivo."
+      },
+      {
+        "id": "i_56874210",
+        "name": "Antitoxina (Vial)",
+        "priceNum": 50,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Ventaja en tiradas de salvación contra veneno por 1 hora."
+      },
+      {
+        "id": "i_35377232",
+        "name": "Poción de Trepar",
+        "priceNum": 50,
+        "priceCoin": "po",
+        "rarity": "Común",
+        "desc": "Otorga velocidad de escalada igual a la de caminar por 1 hora."
+      },
+      {
+        "id": "i_31862322",
+        "name": "Poción de Crecimiento",
+        "priceNum": 250,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Aplica el efecto del conjuro Agrandar durante 1d4 horas."
+      },
+      {
+        "id": "i_17010915",
+        "name": "Poción de Decrecimiento",
+        "priceNum": 250,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Aplica el efecto del conjuro Reducir durante 1d4 horas."
+      },
+      {
+        "id": "i_18133418",
+        "name": "Poción de Aliento Acuático",
+        "priceNum": 200,
+        "priceCoin": "po",
+        "rarity": "Inusual",
+        "desc": "Permite respirar bajo el agua durante 1 hora."
+      },
+      {
+        "id": "i_27132651",
+        "name": "Aceite de Etereidad",
+        "priceNum": 1500,
+        "priceCoin": "po",
+        "rarity": "Raro",
+        "desc": "Aplica el efecto del conjuro Excursión Etérea por 1 hora. (Stock: 1)."
+      }
+    ]
+  },
+  "silas": {
+    "name": "Silas",
+    "title": "Artefactos Oscuros",
+    "items": []
+  }
+}

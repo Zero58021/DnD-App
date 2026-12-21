@@ -1,0 +1,19 @@
+{
+  "name": "DM Mobile - Gestor de Mesa D&D",
+  "short_name": "DM Mobile",
+  "description": "Control móvil de fichas de jugadores, tienda, bote común y tiradas en tiempo real para Dungeon Masters.",
+  "start_url": "/dm-mobile",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#09090b",
+  "theme_color": "#d97706",
+  "icons": [
+    {
+      "src": "/dm-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

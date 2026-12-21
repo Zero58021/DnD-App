@@ -1,0 +1,81 @@
+.dice-wrapper {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1000px;
+}
+
+.dice-wrapper.dice-image-wrapper {
+  width: 140px;
+  height: 140px;
+}
+
+@media (min-width: 640px) {
+  .dice-wrapper.dice-image-wrapper {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+.dice-realistic {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform-style: preserve-3d;
+  filter: drop-shadow(4px 4px 0 rgba(0,0,0,0.6));
+}
+
+.dice-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.dice-text {
+  position: relative;
+  z-index: 2;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-shadow: 1px 1px 0px rgba(0,0,0,0.5);
+  margin-top: 5px; /* adjust center slightly */
+}
+
+.pop-in {
+  animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+/* 3D Spin for the realistic dice */
+@keyframes rolling3D {
+  0% { transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg); }
+  50% { transform: rotateX(180deg) rotateY(180deg) rotateZ(180deg); }
+  100% { transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg); }
+}
+
+.rolling-spin {
+  animation: rolling3D 0.5s linear infinite;
+}
+
+/* Explode out from the hand (bottom) and bounce */
+@keyframes explodeOut {
+  0% { transform: translate(0, 300px) scale(0.2); opacity: 0; animation-timing-function: ease-out; } /* Start in hand */
+  5% { opacity: 1; }
+  35% { transform: translate(0, -100px) scale(1.2); animation-timing-function: ease-in; } /* Apex of throw */
+  60% { transform: translate(0, 0) scale(1); animation-timing-function: ease-out; } /* Hit the table */
+  75% { transform: translate(0, -60px) scale(1); animation-timing-function: ease-in; } /* Big bounce */
+  90% { transform: translate(0, 0) scale(1); animation-timing-function: ease-out; } /* Hit table */
+  95% { transform: translate(0, -15px) scale(1); animation-timing-function: ease-in; } /* Micro bounce */
+  100% { transform: translate(0, 0) scale(1); opacity: 1; }
+}
+
+.explode-out {
+  animation: explodeOut 1.2s forwards;
+}

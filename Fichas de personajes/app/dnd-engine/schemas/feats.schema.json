@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Feat",
+  "type": "object",
+  "required": ["id", "name", "ruleset", "category"],
+  "properties": {
+    "id": { "type": "string" },
+    "ruleset": { "type": "string", "enum": ["2014", "2024"] },
+    "name": {
+      "type": "object",
+      "required": ["es", "en"],
+      "properties": {
+        "es": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "category": {
+      "type": "string",
+      "enum": ["origin", "general", "fighting_style", "epic_boon", "legacy"]
+    },
+    "level_prerequisite": { "type": "integer", "default": 1 },
+    "prerequisite_desc": {
+      "type": "object",
+      "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "ability_score_increase": {
+      "type": "object",
+      "properties": {
+        "eligible_abilities": {
+          "type": "array",
+          "items": { "type": "string", "enum": ["STR", "DEX", "CON", "INT", "WIS", "CHA"] }
+        },
+        "amount": { "type": "integer", "default": 1 }
+      }
+    },
+    "max_ability_cap": { "type": "integer", "default": 20 },
+    "description": {
+      "type": "object",
+      "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "repeatable": { "type": "boolean", "default": false },
+    "effects": { "type": "array" }
+  }
+}
+

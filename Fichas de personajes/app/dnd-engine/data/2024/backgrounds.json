@@ -1,0 +1,1176 @@
+[
+  {
+    "id": "acolyte",
+    "ruleset": "2024",
+    "name": {
+      "es": "Acólito",
+      "en": "Acolyte"
+    },
+    "allowed_ability_increases": [
+      "INT",
+      "WIS",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "magic_initiate_cleric",
+    "skill_proficiencies": [
+      "insight",
+      "religion"
+    ],
+    "tool_proficiencies": [
+      "calligraphers_supplies"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Símbolo Sagrado",
+        "Libro de Oraciones",
+        "Pergamino (10 hojas)",
+        "Túnica",
+        "5 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Dedicaste tu juventud al servicio de un templo, aprendiendo ritos sagrados, oraciones y teología divina.",
+      "en": "Devoted your youth to temple service, learning sacred rites and theological lore."
+    }
+  },
+  {
+    "id": "anthropologist",
+    "name": {
+      "es": "Antropólogo",
+      "en": "Anthropologist"
+    },
+    "allowed_ability_increases": [
+      "INT",
+      "WIS",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "skilled",
+    "skill_proficiencies": [
+      "insight",
+      "religion"
+    ],
+    "tool_proficiencies": [],
+    "starting_equipment": {
+      "option_a": [
+        "Diario de viaje en cuero",
+        "Tinta y pluma",
+        "Atuendo tradicional extranjero",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Estudioso de las culturas, lenguas y costumbres de pueblos lejanos tras haber convivido durante años con ellos.",
+      "en": "Estudioso de las culturas, lenguas y costumbres de pueblos lejanos tras haber convivido durante años con ellos."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "archaeologist",
+    "name": {
+      "es": "Arqueólogo",
+      "en": "Archaeologist"
+    },
+    "allowed_ability_increases": [
+      "INT",
+      "WIS",
+      "CON"
+    ],
+    "granted_origin_feat_id": "alert",
+    "skill_proficiencies": [
+      "history",
+      "survival"
+    ],
+    "tool_proficiencies": [
+      "navigators_tools"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Mapa de ruina antigua",
+        "Pala o pico de minero",
+        "Linterna sorda",
+        "Ropa de viajero",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Explorador de tumbas olvidadas y civilizaciones antiguas, experto en distinguir trampas, artefactos verdaderos y falsificaciones.",
+      "en": "Explorador de tumbas olvidadas y civilizaciones antiguas, experto en distinguir trampas, artefactos verdaderos y falsificaciones."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "artisan",
+    "ruleset": "2024",
+    "name": {
+      "es": "Artesano",
+      "en": "Artisan"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "DEX",
+      "INT"
+    ],
+    "granted_origin_feat_id": "crafter",
+    "skill_proficiencies": [
+      "investigation",
+      "persuasion"
+    ],
+    "tool_proficiencies": [
+      "artisans_tools"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Herramientas de artesano",
+        "Abacus",
+        "Ropa de viajero",
+        "Pouch",
+        "15 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Maestro en un oficio gremial, desde la forja hasta el grabado en cuero.",
+      "en": "Apprenticed in a guild, mastering a commercial craft."
+    }
+  },
+  {
+    "id": "entertainer",
+    "ruleset": "2024",
+    "name": {
+      "es": "Artista / Animador",
+      "en": "Entertainer"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "DEX",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "musician",
+    "skill_proficiencies": [
+      "acrobatics",
+      "performance"
+    ],
+    "tool_proficiencies": [
+      "musical_instrument"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Instrumento musical",
+        "Disfraz",
+        "Perfume",
+        "11 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Prosperas frente a un público con canciones, historias, teatro o acrobacias.",
+      "en": "Thrive in front of an audience with stories, dance, and song."
+    }
+  },
+  {
+    "id": "witchlight_hand",
+    "name": {
+      "es": "Artista del Carnaval Feérico",
+      "en": "Witchlight Hand"
+    },
+    "allowed_ability_increases": [
+      "DEX",
+      "CHA",
+      "WIS"
+    ],
+    "granted_origin_feat_id": "musician",
+    "skill_proficiencies": [
+      "performance",
+      "sleight_of_hand"
+    ],
+    "tool_proficiencies": [
+      "disguise_kit",
+      "musical_instrument"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Disfraz vistoso",
+        "Baraja de tarot o malabares",
+        "Linterna feérica",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Trabajaste en ferias ambulantes y circos mágicos entreteniendo multitudes con trucos, ilusiones y música.",
+      "en": "Trabajaste en ferias ambulantes y circos mágicos entreteniendo multitudes con trucos, ilusiones y música."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "haunted_one",
+    "name": {
+      "es": "Atormentado (Haunted One)",
+      "en": "Haunted One"
+    },
+    "allowed_ability_increases": [
+      "CON",
+      "WIS",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "tough",
+    "skill_proficiencies": [
+      "arcana",
+      "investigation"
+    ],
+    "tool_proficiencies": [],
+    "starting_equipment": {
+      "option_a": [
+        "Paquete de cazador de monstruos",
+        "Estaca",
+        "Agua bendita",
+        "Recuerdo trágico",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Un horror indescriptible marcó tu pasado dejando cicatrices invisibles y otorgándote una determinación sombría frente a los monstruos.",
+      "en": "Un horror indescriptible marcó tu pasado dejando cicatrices invisibles y otorgándote una determinación sombría frente a los monstruos."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "knight",
+    "name": {
+      "es": "Caballero / Noble Armado",
+      "en": "Knight"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "CON",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "skilled",
+    "skill_proficiencies": [
+      "history",
+      "persuasion"
+    ],
+    "tool_proficiencies": [
+      "gaming_set"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Ropa fina",
+        "Anillo de sello",
+        "Estandarte heráldico",
+        "Carta de linaje",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Caballero titulado al servicio de una orden militar o casa nobiliaria; un séquito o escuderos atienden tus viajes.",
+      "en": "Caballero titulado al servicio de una orden militar o casa nobiliaria; un séquito o escuderos atienden tus viajes."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "wayfarer",
+    "ruleset": "2024",
+    "name": {
+      "es": "Caminante / Nómada",
+      "en": "Wayfarer"
+    },
+    "allowed_ability_increases": [
+      "DEX",
+      "WIS",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "lucky",
+    "skill_proficiencies": [
+      "insight",
+      "stealth"
+    ],
+    "tool_proficiencies": [
+      "thieves_tools"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Herramientas de ladrón",
+        "2 Dagas",
+        "Saco de dormir",
+        "Juego de azar",
+        "16 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Creciste en los caminos o barrios humildes, sobreviviendo con astucia e intuición.",
+      "en": "Grew up on streets and backcountry roads learning survival by wit."
+    }
+  },
+  {
+    "id": "charlatan",
+    "ruleset": "2024",
+    "name": {
+      "es": "Charlatán",
+      "en": "Charlatan"
+    },
+    "allowed_ability_increases": [
+      "DEX",
+      "CON",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "skilled",
+    "skill_proficiencies": [
+      "deception",
+      "sleight_of_hand"
+    ],
+    "tool_proficiencies": [
+      "forgery_kit"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Kit de falsificación",
+        "Disfraz",
+        "Ropa fina",
+        "15 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Conoces la naturaleza humana y cómo sacarle provecho con trucos y palabras de miel.",
+      "en": "Know how to read people and take advantage of their desires."
+    }
+  },
+  {
+    "id": "smuggler",
+    "name": {
+      "es": "Contrabandista",
+      "en": "Smuggler"
+    },
+    "allowed_ability_increases": [
+      "DEX",
+      "CON",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "lucky",
+    "skill_proficiencies": [
+      "athletics",
+      "deception"
+    ],
+    "tool_proficiencies": [
+      "vehicles_water"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Chaleco de cuero con bolsillos ocultos",
+        "Ropa común",
+        "Pase portuario falso",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Sabes ocultar cargamentos prohibidos ante aduanas y guardacostas buscando rutas escondidas.",
+      "en": "Sabes ocultar cargamentos prohibidos ante aduanas y guardacostas buscando rutas escondidas."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "courtier",
+    "name": {
+      "es": "Cortesano / Diplomático",
+      "en": "Courtier"
+    },
+    "allowed_ability_increases": [
+      "INT",
+      "WIS",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "skilled",
+    "skill_proficiencies": [
+      "insight",
+      "persuasion"
+    ],
+    "tool_proficiencies": [],
+    "starting_equipment": {
+      "option_a": [
+        "Ropa fina de corte",
+        "Documentos diplomáticos sellados",
+        "Bolsa elegante",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Experto en el juego de tronos, intrigas palaciegas, favores políticos y etiquetas de las grandes cortes reales.",
+      "en": "Experto en el juego de tronos, intrigas palaciegas, favores políticos y etiquetas de las grandes cortes reales."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "criminal",
+    "ruleset": "2024",
+    "name": {
+      "es": "Criminal",
+      "en": "Criminal"
+    },
+    "allowed_ability_increases": [
+      "DEX",
+      "CON",
+      "INT"
+    ],
+    "granted_origin_feat_id": "alert",
+    "skill_proficiencies": [
+      "sleight_of_hand",
+      "stealth"
+    ],
+    "tool_proficiencies": [
+      "thieves_tools"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Herramientas de ladrón",
+        "2 Dagas",
+        "Palanca",
+        "Dark Common Clothes",
+        "16 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Tienes experiencia operando al margen de la ley en callejones, redes clandestinas o gremios de ladrones.",
+      "en": "Experienced with operating outside the law in alleys and black markets."
+    }
+  },
+  {
+    "id": "hermit",
+    "ruleset": "2024",
+    "name": {
+      "es": "Ermitaño",
+      "en": "Hermit"
+    },
+    "allowed_ability_increases": [
+      "CON",
+      "WIS",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "healer",
+    "skill_proficiencies": [
+      "medicine",
+      "religion"
+    ],
+    "tool_proficiencies": [
+      "herbalism_kit"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Kit de herboristería",
+        "Bastón",
+        "Saco de dormir",
+        "Book of Philosophy",
+        "15 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Viviste en reclusión contemplativa buscando respuestas a grandes enigmas espirituales.",
+      "en": "Lived in quiet solitude, contemplating nature and the multiverse."
+    }
+  },
+  {
+    "id": "sage",
+    "ruleset": "2024",
+    "name": {
+      "es": "Erudito",
+      "en": "Sage"
+    },
+    "allowed_ability_increases": [
+      "CON",
+      "INT",
+      "WIS"
+    ],
+    "granted_origin_feat_id": "magic_initiate_wizard",
+    "skill_proficiencies": [
+      "arcana",
+      "history"
+    ],
+    "tool_proficiencies": [
+      "calligraphers_supplies"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Suministros de calígrafo",
+        "Bastón",
+        "Book of Lore",
+        "Ink & Quill",
+        "8 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Pasaste años sumergido en bibliotecas, pergaminos e investigaciones arcanas.",
+      "en": "Dedicated life to scholarship, ancient texts, and arcane mystery."
+    }
+  },
+  {
+    "id": "scribe",
+    "ruleset": "2024",
+    "name": {
+      "es": "Escriba",
+      "en": "Scribe"
+    },
+    "allowed_ability_increases": [
+      "DEX",
+      "INT",
+      "WIS"
+    ],
+    "granted_origin_feat_id": "skilled",
+    "skill_proficiencies": [
+      "investigation",
+      "perception"
+    ],
+    "tool_proficiencies": [
+      "calligraphers_supplies"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Suministros de calígrafo",
+        "Ink & Parchment",
+        "Ropa fina",
+        "23 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Copiador y registrador oficial de contratos, edictos y crónicas.",
+      "en": "Recorded deeds, letters, and ledgers in administrative centers."
+    }
+  },
+  {
+    "id": "spy",
+    "name": {
+      "es": "Espía / Agente Secreto",
+      "en": "Spy"
+    },
+    "allowed_ability_increases": [
+      "DEX",
+      "INT",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "alert",
+    "skill_proficiencies": [
+      "deception",
+      "stealth"
+    ],
+    "tool_proficiencies": [
+      "gaming_set",
+      "thieves_tools"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Palanca",
+        "Ropa oscura con capucha",
+        "Sello de identidad falsa",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Trabajaste para una corona o gremio secreto recopilando información confidencial, descifrando códigos y operando en las sombras.",
+      "en": "Trabajaste para una corona o gremio secreto recopilando información confidencial, descifrando códigos y operando en las sombras."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "outlander",
+    "name": {
+      "es": "Forastero / Salvaje",
+      "en": "Outlander"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "DEX",
+      "CON"
+    ],
+    "granted_origin_feat_id": "tough",
+    "skill_proficiencies": [
+      "athletics",
+      "survival"
+    ],
+    "tool_proficiencies": [
+      "musical_instrument"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Bastón",
+        "Trampa de caza",
+        "Trofeo animal",
+        "Ropa de viajero",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Creciste en tierras salvajes, estepas o montañas lejos de la civilización, acostumbrado a cazar y orientarte.",
+      "en": "Creciste en tierras salvajes, estepas o montañas lejos de la civilización, acostumbrado a cazar y orientarte."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "farmer",
+    "ruleset": "2024",
+    "name": {
+      "es": "Granjero",
+      "en": "Farmer"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "CON",
+      "WIS"
+    ],
+    "granted_origin_feat_id": "tough",
+    "skill_proficiencies": [
+      "animal_handling",
+      "nature"
+    ],
+    "tool_proficiencies": [
+      "carpenters_tools"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Herramientas de carpintero",
+        "Sickle",
+        "Kit de sanador",
+        "Olla de hierro",
+        "23 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Creciste trabajando la tierra y cuidando ganado bajo cielos abiertos.",
+      "en": "Grew up close to the land, cultivating crops and tending livestock."
+    }
+  },
+  {
+    "id": "guard",
+    "ruleset": "2024",
+    "name": {
+      "es": "Guardia",
+      "en": "Guard"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "INT",
+      "WIS"
+    ],
+    "granted_origin_feat_id": "alert",
+    "skill_proficiencies": [
+      "athletics",
+      "perception"
+    ],
+    "tool_proficiencies": [
+      "gaming_set"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Lanza",
+        "Ballesta ligera",
+        "20 Virotes",
+        "Juego de azar",
+        "Grilletes",
+        "12 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Patrullaste murallas, puertas y calles para mantener la paz y proteger a la población.",
+      "en": "Enforced the law and kept watch over settlements and gates."
+    }
+  },
+  {
+    "id": "guide",
+    "ruleset": "2024",
+    "name": {
+      "es": "Guía",
+      "en": "Guide"
+    },
+    "allowed_ability_increases": [
+      "DEX",
+      "CON",
+      "WIS"
+    ],
+    "granted_origin_feat_id": "magic_initiate_druid",
+    "skill_proficiencies": [
+      "stealth",
+      "survival"
+    ],
+    "tool_proficiencies": [
+      "cartographers_tools"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Cartographer's Tools",
+        "Arco corto",
+        "20 Flechas",
+        "Saco de dormir",
+        "Tienda de campaña",
+        "3 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Conoces los senderos y peligros de tierras indómitas y bosques salvajes.",
+      "en": "Guide travelers through trackless wilderness, mountains, and marshes."
+    }
+  },
+  {
+    "id": "inheritor",
+    "name": {
+      "es": "Heredero de Reliquia",
+      "en": "Inheritor"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "WIS",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "lucky",
+    "skill_proficiencies": [
+      "survival",
+      "arcana"
+    ],
+    "tool_proficiencies": [
+      "musical_instrument"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Reliquia familiar misteriosa",
+        "Ropa de viajero",
+        "Documento genealógico",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Recibiste una extraña herencia mágica o mapa secreto cuyo propósito verdadero aún está por desvelarse.",
+      "en": "Recibiste una extraña herencia mágica o mapa secreto cuyo propósito verdadero aún está por desvelarse."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "folk_hero",
+    "name": {
+      "es": "Héroe del Pueblo",
+      "en": "Folk Hero"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "CON",
+      "WIS"
+    ],
+    "granted_origin_feat_id": "tough",
+    "skill_proficiencies": [
+      "animal_handling",
+      "survival"
+    ],
+    "tool_proficiencies": [
+      "artisans_tools",
+      "vehicles_land"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Herramientas de artesano",
+        "Pala",
+        "Olla de hierro",
+        "Ropa de viajero",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Provienes de una familia humilde, pero una gesta heroica te convirtió en campeón de tu aldea ante tiranos o monstruos.",
+      "en": "Provienes de una familia humilde, pero una gesta heroica te convirtió en campeón de tu aldea ante tiranos o monstruos."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "sailor",
+    "ruleset": "2024",
+    "name": {
+      "es": "Marinero",
+      "en": "Sailor"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "DEX",
+      "WIS"
+    ],
+    "granted_origin_feat_id": "tavern_brawler",
+    "skill_proficiencies": [
+      "athletics",
+      "perception"
+    ],
+    "tool_proficiencies": [
+      "navigators_tools"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Herramientas de navegante",
+        "Dagger",
+        "Silk Rope (50 ft)",
+        "Belaying Pin",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Navegaste mares y costas trabajando en barcos bajo tormentas y calmas.",
+      "en": "Sailed the high seas enduring ship life and harsh weather."
+    }
+  },
+  {
+    "id": "merchant",
+    "ruleset": "2024",
+    "name": {
+      "es": "Mercader",
+      "en": "Merchant"
+    },
+    "allowed_ability_increases": [
+      "CON",
+      "INT",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "lucky",
+    "skill_proficiencies": [
+      "animal_handling",
+      "persuasion"
+    ],
+    "tool_proficiencies": [
+      "navigators_tools"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Herramientas de navegante",
+        "Mule & Cart",
+        "Abacus",
+        "Ropa fina",
+        "22 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Comerciaste en caravanas, puertos o bazares, aprendiendo el arte de la negociación.",
+      "en": "Operated trade routes and markets buying and selling goods."
+    }
+  },
+  {
+    "id": "noble",
+    "ruleset": "2024",
+    "name": {
+      "es": "Noble",
+      "en": "Noble"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "INT",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "skilled",
+    "skill_proficiencies": [
+      "history",
+      "persuasion"
+    ],
+    "tool_proficiencies": [
+      "gaming_set"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Ropa fina",
+        "Signet Ring",
+        "Scroll of Pedigree",
+        "29 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Naciste en una familia aristocrática rodeado de privilegios y etiqueta cortesana.",
+      "en": "Born into wealth and privilege, educated in social etiquette and governance."
+    }
+  },
+  {
+    "id": "feylost",
+    "name": {
+      "es": "Perdido en las Tierras Feéricas",
+      "en": "Feylost"
+    },
+    "allowed_ability_increases": [
+      "DEX",
+      "WIS",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "magic_initiate_druid",
+    "skill_proficiencies": [
+      "deception",
+      "survival"
+    ],
+    "tool_proficiencies": [
+      "musical_instrument"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Flauta feérica",
+        "Amuleto brillante",
+        "Ropa de viajero",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Pasaste años extraviado en el Feywild; los espíritus de las hadas te recuerdan y tus sueños muestran visiones extrañas.",
+      "en": "Pasaste años extraviado en el Feywild; los espíritus de las hadas te recuerdan y tus sueños muestran visiones extrañas."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "urchin",
+    "name": {
+      "es": "Pillo / Huérfano Callejero",
+      "en": "Urchin"
+    },
+    "allowed_ability_increases": [
+      "DEX",
+      "CON",
+      "INT"
+    ],
+    "granted_origin_feat_id": "lucky",
+    "skill_proficiencies": [
+      "sleight_of_hand",
+      "stealth"
+    ],
+    "tool_proficiencies": [
+      "disguise_kit",
+      "thieves_tools"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Cuchillo pequeño",
+        "Mapa de tu ciudad",
+        "Ratón mascota",
+        "Ropa común",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Sobreviviste solo en los callejones de una gran ciudad robando comida y conociendo sus pasadizos secretos.",
+      "en": "Sobreviviste solo en los callejones de una gran ciudad robando comida y conociendo sus pasadizos secretos."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "pirate",
+    "name": {
+      "es": "Pirata / Corsario",
+      "en": "Pirate"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "DEX",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "tavern_brawler",
+    "skill_proficiencies": [
+      "athletics",
+      "perception"
+    ],
+    "tool_proficiencies": [
+      "navigators_tools",
+      "vehicles_water"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Garrote o alfanjes",
+        "Cuerda de seda (15 m)",
+        "Amuleto de la suerte",
+        "Ropa común",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Surtiste los mares a bordo de un barco pirata; tu reputación despierta respeto o miedo en cualquier taberna portuaria.",
+      "en": "Surtiste los mares a bordo de un barco pirata; tu reputación despierta respeto o miedo en cualquier taberna portuaria."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "rewarded",
+    "name": {
+      "es": "Recompensado / Afortunado",
+      "en": "Rewarded"
+    },
+    "allowed_ability_increases": [
+      "DEX",
+      "WIS",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "lucky",
+    "skill_proficiencies": [
+      "insight",
+      "persuasion"
+    ],
+    "tool_proficiencies": [
+      "gaming_set"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Ropa fina",
+        "Carta de patrocinio",
+        "Monedas de recuerdo",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "La suerte o un encuentro sobrenatural cambió tu destino de forma inesperada concediéndote un don singular.",
+      "en": "La suerte o un encuentro sobrenatural cambió tu destino de forma inesperada concediéndote un don singular."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "soldier",
+    "ruleset": "2024",
+    "name": {
+      "es": "Soldado",
+      "en": "Soldier"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "DEX",
+      "CON"
+    ],
+    "granted_origin_feat_id": "savage_attacker",
+    "skill_proficiencies": [
+      "athletics",
+      "intimidation"
+    ],
+    "tool_proficiencies": [
+      "gaming_set"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Lanza",
+        "Arco corto",
+        "20 Flechas",
+        "Juego de azar",
+        "Uniform",
+        "14 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Entrenado en la disciplina castrense y combate bélico en un ejército o milicia.",
+      "en": "Trained in battlefield discipline and tactics within an army or mercenary company."
+    }
+  },
+  {
+    "id": "astral_drifter",
+    "name": {
+      "es": "Vagabundo Astral (Spelljammer)",
+      "en": "Astral Drifter"
+    },
+    "allowed_ability_increases": [
+      "INT",
+      "WIS",
+      "CHA"
+    ],
+    "granted_origin_feat_id": "magic_initiate_cleric",
+    "skill_proficiencies": [
+      "insight",
+      "religion"
+    ],
+    "tool_proficiencies": [],
+    "starting_equipment": {
+      "option_a": [
+        "Carta estelar",
+        "Diario de viajes planares",
+        "Ropa de viajero",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Vagaste décadas por el Mar Astral sin envejecer; presenciaste dioses olvidados y te concedieron un chispazo divino.",
+      "en": "Vagaste décadas por el Mar Astral sin envejecer; presenciaste dioses olvidados y te concedieron un chispazo divino."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "wildspacer",
+    "name": {
+      "es": "Viajero del Espacio Salvaje",
+      "en": "Wildspacer"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "DEX",
+      "CON"
+    ],
+    "granted_origin_feat_id": "tough",
+    "skill_proficiencies": [
+      "athletics",
+      "survival"
+    ],
+    "tool_proficiencies": [
+      "navigators_tools",
+      "vehicles_water"
+    ],
+    "starting_equipment": {
+      "option_a": [
+        "Gancho con cuerda",
+        "Traje resistente al vacío",
+        "Brújula astronómica",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Acostumbrado a navegar entre asteroides y naves spelljammer en el Espacio Salvaje sin sufrir mareos de gravedad cero.",
+      "en": "Acostumbrado a navegar entre asteroides y naves spelljammer en el Espacio Salvaje sin sufrir mareos de gravedad cero."
+    },
+    "ruleset": "2024"
+  },
+  {
+    "id": "city_watch",
+    "name": {
+      "es": "Vigilante de la Ciudad / Detective",
+      "en": "City Watch / Investigator"
+    },
+    "allowed_ability_increases": [
+      "STR",
+      "INT",
+      "WIS"
+    ],
+    "granted_origin_feat_id": "alert",
+    "skill_proficiencies": [
+      "athletics",
+      "insight"
+    ],
+    "tool_proficiencies": [],
+    "starting_equipment": {
+      "option_a": [
+        "Uniforme de la guardia",
+        "Insignia de oficial",
+        "Silbato y grilletes",
+        "10 po"
+      ],
+      "option_b_gp": 50
+    },
+    "description": {
+      "es": "Patrullaste calles y resolviste crímenes dentro de las fuerzas del orden urbano con buen ojo para sospechosos.",
+      "en": "Patrullaste calles y resolviste crímenes dentro de las fuerzas del orden urbano con buen ojo para sospechosos."
+    },
+    "ruleset": "2024"
+  }
+]

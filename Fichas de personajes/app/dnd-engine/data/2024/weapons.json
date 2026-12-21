@@ -1,0 +1,722 @@
+[
+  {
+    "id": "club",
+    "name": {
+      "es": "Garrote",
+      "en": "club"
+    },
+    "damage": "1d4 contundente",
+    "category": "Marcial",
+    "properties": [
+      "Ligero"
+    ],
+    "weight": "1 kg",
+    "weapon_mastery": "slow",
+    "description": {
+      "es": "Garrote: Arma marcial (1d4 contundente). Maestría: Ralentizar (Reduce la velocidad del objetivo en 10 pies hasta el inicio de tu siguiente turno).",
+      "en": "Garrote weapon."
+    }
+  },
+  {
+    "id": "dagger",
+    "name": {
+      "es": "Daga",
+      "en": "dagger"
+    },
+    "damage": "1d4 perforante",
+    "category": "Marcial",
+    "properties": [
+      "Arrojadiza (alcance 6/18)",
+      "ligera",
+      "sutil"
+    ],
+    "weight": "0,5 kg",
+    "weapon_mastery": "nick",
+    "description": {
+      "es": "Daga: Arma marcial (1d4 perforante). Maestría: Mellar (El ataque extra con arma ligera se hace dentro de la acción de Atacar).",
+      "en": "Daga weapon."
+    }
+  },
+  {
+    "id": "greatclub",
+    "name": {
+      "es": "Garrote grande",
+      "en": "greatclub"
+    },
+    "damage": "1d8 contundente",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos"
+    ],
+    "weight": "5 kg",
+    "weapon_mastery": "slow",
+    "description": {
+      "es": "Garrote grande: Arma marcial (1d8 contundente). Maestría: Ralentizar (Reduce la velocidad del objetivo en 10 pies hasta el inicio de tu siguiente turno).",
+      "en": "Garrote grande weapon."
+    }
+  },
+  {
+    "id": "handaxe",
+    "name": {
+      "es": "Hacha de mano",
+      "en": "handaxe"
+    },
+    "damage": "1d6 cortante",
+    "category": "Marcial",
+    "properties": [
+      "Arrojadiza (alcance 6/18)",
+      "ligera"
+    ],
+    "weight": "1 kg",
+    "weapon_mastery": "vex",
+    "description": {
+      "es": "Hacha de mano: Arma marcial (1d6 cortante). Maestría: Hostigar (Obtienes Ventaja en tu próximo ataque contra ese objetivo antes del fin de tu siguiente turno).",
+      "en": "Hacha de mano weapon."
+    }
+  },
+  {
+    "id": "javelin",
+    "name": {
+      "es": "Jabalina",
+      "en": "javelin"
+    },
+    "damage": "1d6 perforante",
+    "category": "Marcial",
+    "properties": [
+      "Arrojadiza (alcance 9/36)"
+    ],
+    "weight": "1 kg",
+    "weapon_mastery": "slow",
+    "description": {
+      "es": "Jabalina: Arma marcial (1d6 perforante). Maestría: Ralentizar (Reduce la velocidad del objetivo en 10 pies hasta el inicio de tu siguiente turno).",
+      "en": "Jabalina weapon."
+    }
+  },
+  {
+    "id": "light_hammer",
+    "name": {
+      "es": "Martillo ligero",
+      "en": "light hammer"
+    },
+    "damage": "1d4 contundente",
+    "category": "Marcial",
+    "properties": [
+      "Arrojadizo (alcance 6/18)",
+      "ligero"
+    ],
+    "weight": "1 kg",
+    "weapon_mastery": "nick",
+    "description": {
+      "es": "Martillo ligero: Arma marcial (1d4 contundente). Maestría: Mellar (El ataque extra con arma ligera se hace dentro de la acción de Atacar).",
+      "en": "Martillo ligero weapon."
+    }
+  },
+  {
+    "id": "mace",
+    "name": {
+      "es": "Maza",
+      "en": "mace"
+    },
+    "damage": "1d6 contundente",
+    "category": "Marcial",
+    "properties": [
+      "—"
+    ],
+    "weight": "2 kg",
+    "weapon_mastery": "sap",
+    "description": {
+      "es": "Maza: Arma marcial (1d6 contundente). Maestría: Agotar (El objetivo sufre desventaja en su próximo ataque antes de tu siguiente turno).",
+      "en": "Maza weapon."
+    }
+  },
+  {
+    "id": "quarterstaff",
+    "name": {
+      "es": "Bastón",
+      "en": "quarterstaff"
+    },
+    "damage": "1d6 contundente",
+    "category": "Marcial",
+    "properties": [
+      "Versátil (1d8)"
+    ],
+    "weight": "2 kg",
+    "weapon_mastery": "topple",
+    "description": {
+      "es": "Bastón: Arma marcial (1d6 contundente). Maestría: Derribar (Objetivo debe superar salvación CON o quedar Derribado).",
+      "en": "Bastón weapon."
+    }
+  },
+  {
+    "id": "sickle",
+    "name": {
+      "es": "Hoz",
+      "en": "sickle"
+    },
+    "damage": "1d4 cortante",
+    "category": "Marcial",
+    "properties": [
+      "Ligera"
+    ],
+    "weight": "1 kg",
+    "weapon_mastery": "nick",
+    "description": {
+      "es": "Hoz: Arma marcial (1d4 cortante). Maestría: Mellar (El ataque extra con arma ligera se hace dentro de la acción de Atacar).",
+      "en": "Hoz weapon."
+    }
+  },
+  {
+    "id": "spear",
+    "name": {
+      "es": "Lanza",
+      "en": "spear"
+    },
+    "damage": "1d6 perforante",
+    "category": "Marcial",
+    "properties": [
+      "Arrojadiza (alcance 6/18)",
+      "versátil (1d8)"
+    ],
+    "weight": "1,5 kg",
+    "weapon_mastery": "sap",
+    "description": {
+      "es": "Lanza: Arma marcial (1d6 perforante). Maestría: Agotar (El objetivo sufre desventaja en su próximo ataque antes de tu siguiente turno).",
+      "en": "Lanza weapon."
+    }
+  },
+  {
+    "id": "dart",
+    "name": {
+      "es": "Dardo",
+      "en": "dart"
+    },
+    "damage": "1d4 perforante",
+    "category": "Marcial",
+    "properties": [
+      "Arrojadizo (alcance 6/18)",
+      "sutil"
+    ],
+    "weight": "125 g",
+    "weapon_mastery": "vex",
+    "description": {
+      "es": "Dardo: Arma marcial (1d4 perforante). Maestría: Hostigar (Obtienes Ventaja en tu próximo ataque contra ese objetivo antes del fin de tu siguiente turno).",
+      "en": "Dardo weapon."
+    }
+  },
+  {
+    "id": "light_crossbow",
+    "name": {
+      "es": "Ballesta ligera",
+      "en": "light crossbow"
+    },
+    "damage": "1d8 perforante",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos",
+      "munición (alcance 24/96; virote)",
+      "recarga"
+    ],
+    "weight": "2,5 kg",
+    "weapon_mastery": "slow",
+    "description": {
+      "es": "Ballesta ligera: Arma marcial (1d8 perforante). Maestría: Ralentizar (Reduce la velocidad del objetivo en 10 pies hasta el inicio de tu siguiente turno).",
+      "en": "Ballesta ligera weapon."
+    }
+  },
+  {
+    "id": "shortbow",
+    "name": {
+      "es": "Arco corto",
+      "en": "shortbow"
+    },
+    "damage": "1d6 perforante",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos",
+      "munición (alcance 24/96; flecha)"
+    ],
+    "weight": "1 kg",
+    "weapon_mastery": "vex",
+    "description": {
+      "es": "Arco corto: Arma marcial (1d6 perforante). Maestría: Hostigar (Obtienes Ventaja en tu próximo ataque contra ese objetivo antes del fin de tu siguiente turno).",
+      "en": "Arco corto weapon."
+    }
+  },
+  {
+    "id": "sling",
+    "name": {
+      "es": "Honda",
+      "en": "sling"
+    },
+    "damage": "1d4 contundente",
+    "category": "Marcial",
+    "properties": [
+      "Munición (alcance 9/36; proyectil)"
+    ],
+    "weight": "—",
+    "weapon_mastery": "slow",
+    "description": {
+      "es": "Honda: Arma marcial (1d4 contundente). Maestría: Ralentizar (Reduce la velocidad del objetivo en 10 pies hasta el inicio de tu siguiente turno).",
+      "en": "Honda weapon."
+    }
+  },
+  {
+    "id": "battleaxe",
+    "name": {
+      "es": "Hacha de guerra",
+      "en": "battleaxe"
+    },
+    "damage": "1d8 cortante",
+    "category": "Marcial",
+    "properties": [
+      "Versátil (1d10)"
+    ],
+    "weight": "2 kg",
+    "weapon_mastery": "topple",
+    "description": {
+      "es": "Hacha de guerra: Arma marcial (1d8 cortante). Maestría: Derribar (Objetivo debe superar salvación CON o quedar Derribado).",
+      "en": "Hacha de guerra weapon."
+    }
+  },
+  {
+    "id": "flail",
+    "name": {
+      "es": "Mangual",
+      "en": "flail"
+    },
+    "damage": "1d8 contundente",
+    "category": "Marcial",
+    "properties": [
+      "—"
+    ],
+    "weight": "1 kg",
+    "weapon_mastery": "sap",
+    "description": {
+      "es": "Mangual: Arma marcial (1d8 contundente). Maestría: Agotar (El objetivo sufre desventaja en su próximo ataque antes de tu siguiente turno).",
+      "en": "Mangual weapon."
+    }
+  },
+  {
+    "id": "glaive",
+    "name": {
+      "es": "Guja",
+      "en": "glaive"
+    },
+    "damage": "1d10 cortante",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos",
+      "gran alcance",
+      "pesada"
+    ],
+    "weight": "3 kg",
+    "weapon_mastery": "graze",
+    "description": {
+      "es": "Guja: Arma marcial (1d10 cortante). Maestría: Rozar (Al fallar, inflige daño igual al modificador de característica usado).",
+      "en": "Guja weapon."
+    }
+  },
+  {
+    "id": "greataxe",
+    "name": {
+      "es": "Hacha a dos manos",
+      "en": "greataxe"
+    },
+    "damage": "1d12 cortante",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos",
+      "pesada"
+    ],
+    "weight": "3,5 kg",
+    "weapon_mastery": "cleave",
+    "description": {
+      "es": "Hacha a dos manos: Arma marcial (1d12 cortante). Maestría: Hender (Segundo ataque contra enemigo adyacente a 5 pies sin sumar mod. al daño).",
+      "en": "Hacha a dos manos weapon."
+    }
+  },
+  {
+    "id": "greatsword",
+    "name": {
+      "es": "Espadón",
+      "en": "greatsword"
+    },
+    "damage": "2d6 cortante",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos",
+      "pesado"
+    ],
+    "weight": "3 kg",
+    "weapon_mastery": "graze",
+    "description": {
+      "es": "Espadón: Arma marcial (2d6 cortante). Maestría: Rozar (Al fallar, inflige daño igual al modificador de característica usado).",
+      "en": "Espadón weapon."
+    }
+  },
+  {
+    "id": "halberd",
+    "name": {
+      "es": "Alabarda",
+      "en": "halberd"
+    },
+    "damage": "1d10 cortante",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos",
+      "gran alcance",
+      "pesada"
+    ],
+    "weight": "3 kg",
+    "weapon_mastery": "cleave",
+    "description": {
+      "es": "Alabarda: Arma marcial (1d10 cortante). Maestría: Hender (Segundo ataque contra enemigo adyacente a 5 pies sin sumar mod. al daño).",
+      "en": "Alabarda weapon."
+    }
+  },
+  {
+    "id": "lance",
+    "name": {
+      "es": "Lanza de caballería",
+      "en": "lance"
+    },
+    "damage": "1d10 perforante",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos (salvo montado)",
+      "gran alcance",
+      "pesada"
+    ],
+    "weight": "3 kg",
+    "weapon_mastery": "sap",
+    "description": {
+      "es": "Lanza de caballería: Arma marcial (1d10 perforante). Maestría: Agotar (El objetivo sufre desventaja en su próximo ataque antes de tu siguiente turno).",
+      "en": "Lanza de caballería weapon."
+    }
+  },
+  {
+    "id": "longsword",
+    "name": {
+      "es": "Espada larga",
+      "en": "longsword"
+    },
+    "damage": "1d8 cortante",
+    "category": "Marcial",
+    "properties": [
+      "Versátil (1d10)"
+    ],
+    "weight": "1,5 kg",
+    "weapon_mastery": "sap",
+    "description": {
+      "es": "Espada larga: Arma marcial (1d8 cortante). Maestría: Agotar (El objetivo sufre desventaja en su próximo ataque antes de tu siguiente turno).",
+      "en": "Espada larga weapon."
+    }
+  },
+  {
+    "id": "maul",
+    "name": {
+      "es": "Maza a dos manos",
+      "en": "maul"
+    },
+    "damage": "2d6 contundente",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos",
+      "pesada"
+    ],
+    "weight": "5 kg",
+    "weapon_mastery": "sap",
+    "description": {
+      "es": "Maza a dos manos: Arma marcial (2d6 contundente). Maestría: Agotar (El objetivo sufre desventaja en su próximo ataque antes de tu siguiente turno).",
+      "en": "Maza a dos manos weapon."
+    }
+  },
+  {
+    "id": "morningstar",
+    "name": {
+      "es": "Lucero del alba",
+      "en": "morningstar"
+    },
+    "damage": "1d8 perforante",
+    "category": "Marcial",
+    "properties": [
+      "—"
+    ],
+    "weight": "2 kg",
+    "weapon_mastery": "sap",
+    "description": {
+      "es": "Lucero del alba: Arma marcial (1d8 perforante). Maestría: Agotar (El objetivo sufre desventaja en su próximo ataque antes de tu siguiente turno).",
+      "en": "Lucero del alba weapon."
+    }
+  },
+  {
+    "id": "pike",
+    "name": {
+      "es": "Pica",
+      "en": "pike"
+    },
+    "damage": "1d10 perforante",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos",
+      "gran alcance",
+      "pesada"
+    ],
+    "weight": "9 kg",
+    "weapon_mastery": "push",
+    "description": {
+      "es": "Pica: Arma marcial (1d10 perforante). Maestría: Empujar (Empuja al objetivo Grande o menor hasta 10 pies al impactar).",
+      "en": "Pica weapon."
+    }
+  },
+  {
+    "id": "rapier",
+    "name": {
+      "es": "Estoque",
+      "en": "rapier"
+    },
+    "damage": "1d8 perforante",
+    "category": "Marcial",
+    "properties": [
+      "Sutil"
+    ],
+    "weight": "1 kg",
+    "weapon_mastery": "vex",
+    "description": {
+      "es": "Estoque: Arma marcial (1d8 perforante). Maestría: Hostigar (Obtienes Ventaja en tu próximo ataque contra ese objetivo antes del fin de tu siguiente turno).",
+      "en": "Estoque weapon."
+    }
+  },
+  {
+    "id": "scimitar",
+    "name": {
+      "es": "Cimitarra",
+      "en": "scimitar"
+    },
+    "damage": "1d6 cortante",
+    "category": "Marcial",
+    "properties": [
+      "Ligera",
+      "sutil"
+    ],
+    "weight": "1,5 kg",
+    "weapon_mastery": "nick",
+    "description": {
+      "es": "Cimitarra: Arma marcial (1d6 cortante). Maestría: Mellar (El ataque extra con arma ligera se hace dentro de la acción de Atacar).",
+      "en": "Cimitarra weapon."
+    }
+  },
+  {
+    "id": "shortsword",
+    "name": {
+      "es": "Espada corta",
+      "en": "shortsword"
+    },
+    "damage": "1d6 perforante",
+    "category": "Marcial",
+    "properties": [
+      "Ligera",
+      "sutil"
+    ],
+    "weight": "1 kg",
+    "weapon_mastery": "vex",
+    "description": {
+      "es": "Espada corta: Arma marcial (1d6 perforante). Maestría: Hostigar (Obtienes Ventaja en tu próximo ataque contra ese objetivo antes del fin de tu siguiente turno).",
+      "en": "Espada corta weapon."
+    }
+  },
+  {
+    "id": "trident",
+    "name": {
+      "es": "Tridente",
+      "en": "trident"
+    },
+    "damage": "1d8 perforante",
+    "category": "Marcial",
+    "properties": [
+      "Arrojadizo (alcance 6/18)",
+      "versátil (1d10)"
+    ],
+    "weight": "2 kg",
+    "weapon_mastery": "topple",
+    "description": {
+      "es": "Tridente: Arma marcial (1d8 perforante). Maestría: Derribar (Objetivo debe superar salvación CON o quedar Derribado).",
+      "en": "Tridente weapon."
+    }
+  },
+  {
+    "id": "warhammer",
+    "name": {
+      "es": "Martillo de guerra",
+      "en": "warhammer"
+    },
+    "damage": "1d8 contundente",
+    "category": "Marcial",
+    "properties": [
+      "Versátil (1d10)"
+    ],
+    "weight": "2,5 kg",
+    "weapon_mastery": "push",
+    "description": {
+      "es": "Martillo de guerra: Arma marcial (1d8 contundente). Maestría: Empujar (Empuja al objetivo Grande o menor hasta 10 pies al impactar).",
+      "en": "Martillo de guerra weapon."
+    }
+  },
+  {
+    "id": "war_pick",
+    "name": {
+      "es": "Pico de guerra",
+      "en": "war pick"
+    },
+    "damage": "1d8 perforante",
+    "category": "Marcial",
+    "properties": [
+      "Versátil (1d10)"
+    ],
+    "weight": "1 kg",
+    "weapon_mastery": "sap",
+    "description": {
+      "es": "Pico de guerra: Arma marcial (1d8 perforante). Maestría: Agotar (El objetivo sufre desventaja en su próximo ataque antes de tu siguiente turno).",
+      "en": "Pico de guerra weapon."
+    }
+  },
+  {
+    "id": "whip",
+    "name": {
+      "es": "Látigo",
+      "en": "whip"
+    },
+    "damage": "1d4 cortante",
+    "category": "Marcial",
+    "properties": [
+      "Gran alcance",
+      "sutil"
+    ],
+    "weight": "1,5 kg",
+    "weapon_mastery": "slow",
+    "description": {
+      "es": "Látigo: Arma marcial (1d4 cortante). Maestría: Ralentizar (Reduce la velocidad del objetivo en 10 pies hasta el inicio de tu siguiente turno).",
+      "en": "Látigo weapon."
+    }
+  },
+  {
+    "id": "blowgun",
+    "name": {
+      "es": "Cerbatana",
+      "en": "blowgun"
+    },
+    "damage": "1 perforante",
+    "category": "Marcial",
+    "properties": [
+      "Munición (alcance 7",
+      "5/30; dardo)",
+      "recarga"
+    ],
+    "weight": "0,5 kg",
+    "weapon_mastery": "vex",
+    "description": {
+      "es": "Cerbatana: Arma marcial (1 perforante). Maestría: Hostigar (Obtienes Ventaja en tu próximo ataque contra ese objetivo antes del fin de tu siguiente turno).",
+      "en": "Cerbatana weapon."
+    }
+  },
+  {
+    "id": "hand_crossbow",
+    "name": {
+      "es": "Ballesta de mano",
+      "en": "hand crossbow"
+    },
+    "damage": "1d6 perforante",
+    "category": "Marcial",
+    "properties": [
+      "Ligera",
+      "munición (alcance 9/36; virote)",
+      "recarga"
+    ],
+    "weight": "1,5 kg",
+    "weapon_mastery": "vex",
+    "description": {
+      "es": "Ballesta de mano: Arma marcial (1d6 perforante). Maestría: Hostigar (Obtienes Ventaja en tu próximo ataque contra ese objetivo antes del fin de tu siguiente turno).",
+      "en": "Ballesta de mano weapon."
+    }
+  },
+  {
+    "id": "heavy_crossbow",
+    "name": {
+      "es": "Ballesta pesada",
+      "en": "heavy crossbow"
+    },
+    "damage": "1d10 perforante",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos",
+      "munición (alcance 30/120; virote)",
+      "pesada",
+      "recarga"
+    ],
+    "weight": "9 kg",
+    "weapon_mastery": "push",
+    "description": {
+      "es": "Ballesta pesada: Arma marcial (1d10 perforante). Maestría: Empujar (Empuja al objetivo Grande o menor hasta 10 pies al impactar).",
+      "en": "Ballesta pesada weapon."
+    }
+  },
+  {
+    "id": "longbow",
+    "name": {
+      "es": "Arco largo",
+      "en": "longbow"
+    },
+    "damage": "1d8 perforante",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos",
+      "munición (alcance 45/180; flecha)",
+      "pesado"
+    ],
+    "weight": "1 kg",
+    "weapon_mastery": "slow",
+    "description": {
+      "es": "Arco largo: Arma marcial (1d8 perforante). Maestría: Ralentizar (Reduce la velocidad del objetivo en 10 pies hasta el inicio de tu siguiente turno).",
+      "en": "Arco largo weapon."
+    }
+  },
+  {
+    "id": "musket",
+    "name": {
+      "es": "Mosquete",
+      "en": "musket"
+    },
+    "damage": "1d12 perforante",
+    "category": "Marcial",
+    "properties": [
+      "A dos manos",
+      "munición (alcance 12/36; bala)",
+      "recarga"
+    ],
+    "weight": "5 kg",
+    "weapon_mastery": "slow",
+    "description": {
+      "es": "Mosquete: Arma marcial (1d12 perforante). Maestría: Ralentizar (Reduce la velocidad del objetivo en 10 pies hasta el inicio de tu siguiente turno).",
+      "en": "Mosquete weapon."
+    }
+  },
+  {
+    "id": "pistol",
+    "name": {
+      "es": "Pistola",
+      "en": "pistol"
+    },
+    "damage": "1d10 perforante",
+    "category": "Marcial",
+    "properties": [
+      "Munición (alcance 9/27; bala)",
+      "recarga"
+    ],
+    "weight": "1,5 kg",
+    "weapon_mastery": "vex",
+    "description": {
+      "es": "Pistola: Arma marcial (1d10 perforante). Maestría: Hostigar (Obtienes Ventaja en tu próximo ataque contra ese objetivo antes del fin de tu siguiente turno).",
+      "en": "Pistola weapon."
+    }
+  }
+]

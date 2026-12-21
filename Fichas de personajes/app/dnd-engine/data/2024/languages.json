@@ -1,0 +1,31 @@
+{
+  "ruleset": "2024",
+  "starting_rule": {
+    "es": "Todo personaje empieza con Común más 2 idiomas adicionales de categoría Estándar.",
+    "en": "Every character starts with Common plus 2 additional languages from the Standard category."
+  },
+  "standard": [
+    { "id": "common", "name": { "es": "Común", "en": "Common" }, "script": "Common" },
+    { "id": "common_sign", "name": { "es": "Lengua de Signos Común", "en": "Common Sign Language" }, "script": "None" },
+    { "id": "draconic", "name": { "es": "Dracónico", "en": "Draconic" }, "script": "Draconic" },
+    { "id": "dwarvish", "name": { "es": "Enano", "en": "Dwarvish" }, "script": "Dwarvish" },
+    { "id": "elvish", "name": { "es": "Élfico", "en": "Elvish" }, "script": "Elvish" },
+    { "id": "giant", "name": { "es": "Gigante", "en": "Giant" }, "script": "Dwarvish" },
+    { "id": "gnomish", "name": { "es": "Gnomo", "en": "Gnomish" }, "script": "Dwarvish" },
+    { "id": "goblin", "name": { "es": "Goblin", "en": "Goblin" }, "script": "Dwarvish" },
+    { "id": "halfling", "name": { "es": "Mediano", "en": "Halfling" }, "script": "Common" },
+    { "id": "orc", "name": { "es": "Orco", "en": "Orc" }, "script": "Dwarvish" }
+  ],
+  "rare": [
+    { "id": "abyssal", "name": { "es": "Abisal", "en": "Abyssal" }, "script": "Infernal" },
+    { "id": "celestial", "name": { "es": "Celestial", "en": "Celestial" }, "script": "Celestial" },
+    { "id": "deep_speech", "name": { "es": "Habla Profunda", "en": "Deep Speech" }, "script": "None" },
+    { "id": "druidic", "name": { "es": "Druídico", "en": "Druidic" }, "script": "Druidic (Secret)" },
+    { "id": "infernal", "name": { "es": "Infernal", "en": "Infernal" }, "script": "Infernal" },
+    { "id": "primordial", "name": { "es": "Primordial", "en": "Primordial" }, "script": "Dwarvish" },
+    { "id": "sylvan", "name": { "es": "Silvano", "en": "Sylvan" }, "script": "Elvish" },
+    { "id": "thieves_cant", "name": { "es": "Jerga de Ladrones", "en": "Thieves' Cant" }, "script": "Secret Code" },
+    { "id": "undercommon", "name": { "es": "Infra-común", "en": "Undercommon" }, "script": "Elvish" }
+  ]
+}
+

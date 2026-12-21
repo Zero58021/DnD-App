@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SpeciesOrRace",
+  "type": "object",
+  "required": ["id", "name", "ruleset", "speed_ft"],
+  "properties": {
+    "id": { "type": "string" },
+    "ruleset": { "type": "string", "enum": ["2014", "2024"] },
+    "name": {
+      "type": "object",
+      "required": ["es", "en"],
+      "properties": {
+        "es": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "creature_type": { "type": "string", "default": "Humanoid" },
+    "size_options": {
+      "type": "array",
+      "items": { "type": "string", "enum": ["Small", "Medium", "Large"] }
+    },
+    "speed_ft": { "type": "integer" },
+    "darkvision_ft": { "type": "integer", "default": 0 },
+    "passive_traits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "desc"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": {
+            "type": "object",
+            "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+          },
+          "desc": {
+            "type": "object",
+            "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+          },
+          "uses_equal_proficiency_bonus": { "type": "boolean" },
+          "recharge": { "type": "string", "enum": ["short_rest", "long_rest", "special"] }
+        }
+      }
+    },
+    "lineages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": {
+            "type": "object",
+            "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+          },
+          "darkvision_override_ft": { "type": "integer" },
+          "spellcasting_ability_options": {
+            "type": "array",
+            "items": { "type": "string", "enum": ["INT", "WIS", "CHA"] }
+          },
+          "spells_by_level": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "required": ["spell_id"],
+              "properties": {
+                "spell_id": { "type": "string" },
+                "always_prepared": { "type": "boolean" },
+                "free_casts_long_rest": { "type": "integer" }
+              }
+            }
+          },
+          "passive_traits": { "type": "array" }
+        }
+      }
+    },
+    "ability_score_increases": {
+      "description": "Used in 2014 ruleset; in 2024 ASIs are tied to backgrounds",
+      "type": "object"
+    },
+    "languages": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}
+

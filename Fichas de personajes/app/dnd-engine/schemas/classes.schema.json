@@ -1,0 +1,133 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Class",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "ruleset",
+    "hit_die",
+    "primary_abilities",
+    "saving_throws",
+    "subclass_unlock_level",
+    "progression_table"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "ruleset": { "type": "string", "enum": ["2014", "2024"] },
+    "name": {
+      "type": "object",
+      "required": ["es", "en"],
+      "properties": {
+        "es": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "description": {
+      "type": "object",
+      "properties": {
+        "es": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "hit_die": { "type": "string", "enum": ["1d6", "1d8", "1d10", "1d12"] },
+    "primary_abilities": {
+      "type": "array",
+      "items": { "type": "string", "enum": ["STR", "DEX", "CON", "INT", "WIS", "CHA"] }
+    },
+    "saving_throws": {
+      "type": "array",
+      "items": { "type": "string", "enum": ["STR", "DEX", "CON", "INT", "WIS", "CHA"] }
+    },
+    "subclass_unlock_level": { "type": "integer" },
+    "weapon_mastery_count_lv1": { "type": "integer", "default": 0 },
+    "proficiencies": {
+      "type": "object",
+      "properties": {
+        "armor": { "type": "array", "items": { "type": "string" } },
+        "weapons": { "type": "array", "items": { "type": "string" } },
+        "tools": { "type": "array", "items": { "type": "string" } },
+        "skills": {
+          "type": "object",
+          "properties": {
+            "choose": { "type": "integer" },
+            "from": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "spellcasting": {
+      "type": "object",
+      "properties": {
+        "ability": { "type": "string", "enum": ["INT", "WIS", "CHA"] },
+        "prepare_from_level": { "type": "integer" },
+        "ritual_casting": { "type": "boolean" },
+        "always_prepared_features": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "level": { "type": "integer" },
+              "spell_id": { "type": "string" },
+              "free_casts_long_rest": { "type": "integer" }
+            }
+          }
+        }
+      }
+    },
+    "class_choices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "level", "name", "options"],
+        "properties": {
+          "id": { "type": "string" },
+          "level": { "type": "integer" },
+          "name": {
+            "type": "object",
+            "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": { "type": "string" },
+                "name": {
+                  "type": "object",
+                  "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+                },
+                "desc": {
+                  "type": "object",
+                  "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "progression_table": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": ["level", "proficiency_bonus", "features"],
+        "properties": {
+          "level": { "type": "integer" },
+          "proficiency_bonus": { "type": "integer" },
+          "features": { "type": "array", "items": { "type": "string" } },
+          "resources": { "type": "object" },
+          "spell_slots": {
+            "type": "object",
+            "additionalProperties": { "type": "integer" }
+          },
+          "cantrips_known": { "type": "integer" },
+          "prepared_spells_count": { "type": "integer" }
+        }
+      }
+    }
+  }
+}
+

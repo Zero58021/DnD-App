@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply m-0 p-0 font-sans bg-neutral-900 text-neutral-100;
+  }
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+/* Select & Option consistent contrast across all operating systems and browsers */
+select {
+  color-scheme: dark;
+}
+
+select option {
+  background-color: #18181b !important;
+  color: #f4f4f5 !important;
+}
+
+.theme-light select,
+[data-theme="light"] select,
+[data-theme="celestial"] select,
+[data-theme="fey"] select {
+  color-scheme: light;
+}
+
+.theme-light select option,
+[data-theme="light"] select option,
+[data-theme="celestial"] select option,
+[data-theme="fey"] select option {
+  background-color: #ffffff !important;
+  color: #1c1917 !important;
+}
+
+/* Background themes */
+.bg-pattern-druid {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M54.627 0l.83.83-30.83 30.83-4.16-4.16L54.627 0zM30 60L0 30l4.16-4.16L34.16 55.84 30 60zM0 0l30 30-4.16 4.16L0 4.16V0zm60 60L30 30l4.16-4.16L60 55.84V60z' fill='%234ade80' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.bg-pattern-arcane {
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23a5b4fc' fill-opacity='0.05' fill-rule='evenodd'%3E%3Ccircle cx='3' cy='3' r='3'/%3E%3Ccircle cx='13' cy='13' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.bg-pattern-blood {
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 20.5V18H0v-2h20v-2.5l10 3.5-10 3.5zM30 20.5V18H40v-2H30v-2.5l-10 3.5 10 3.5zM20 0v20h20V0H20zm-20 0v20h20V0H0z' fill='%23ef4444' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.bg-pattern-celestial {
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23f59e0b' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.bg-pattern-light {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.12'/%3E%3C/svg%3E");
+}
+
+.bg-pattern-fey {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 25c-2.5 0-5-2.5-5-5s2.5-5 5-5 5 2.5 5 5-2.5 5-5 5zm0 10c-2.5 0-5 2.5-5 5s2.5 5 5 5 5-2.5 5-5-2.5-5-5-5zm-10-5c0 2.5-2.5 5-5 5s-5-2.5-5-5 2.5-5 5-5 5 2.5 5 5zm20 0c0-2.5 2.5-5 5-5s5 2.5 5 5-2.5 5-5 5-5-2.5-5-5zM30 32c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z' fill='%23d946ef' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+@keyframes hallucinate {
+  0% {
+    filter: hue-rotate(0deg) blur(0px) contrast(1);
+    transform: scale(1);
+  }
+
+  25% {
+    filter: hue-rotate(90deg) blur(2px) contrast(1.2);
+    transform: scale(1.02) skewX(2deg);
+  }
+
+  50% {
+    filter: hue-rotate(180deg) blur(4px) contrast(1.5);
+    transform: scale(0.98) skewX(-2deg);
+  }
+
+  75% {
+    filter: hue-rotate(270deg) blur(2px) contrast(1.2);
+    transform: scale(1.01) skewX(1deg);
+  }
+
+  100% {
+    filter: hue-rotate(360deg) blur(0px) contrast(1);
+    transform: scale(1);
+  }
+}
+
+.animate-hallucination {
+  animation: hallucinate 5s ease-in-out;
+}
+
+@keyframes bounce-short {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-bounce-short {
+  animation: bounce-short 0.5s ease-out 2;
+}
+
+/* Brawl-style floating emote pins */
+@keyframes brawl-emote-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.3) rotate(-12deg);
+  }
+  18% {
+    opacity: 1;
+    transform: translateY(-6px) scale(1.14) rotate(4deg);
+  }
+  30% {
+    transform: translateY(0) scale(0.96) rotate(-2deg);
+  }
+  42% {
+    transform: translateY(-3px) scale(1.02) rotate(1deg);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-18px) scale(0.85) rotate(0deg);
+  }
+}
+
+.brawl-emote-toast {
+  animation: brawl-emote-pop 3.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.brawl-pin-mini {
+  animation: brawl-emote-pop 3.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}

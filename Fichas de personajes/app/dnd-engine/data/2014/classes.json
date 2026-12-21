@@ -1,0 +1,5678 @@
+[
+  {
+    "id": "artificer",
+    "ruleset": "2014",
+    "name": {
+      "es": "Artífice",
+      "en": "Artificer"
+    },
+    "description": {
+      "es": "Maestro de la invención que infunde objetos cotidianos con magia arcana, construye artilugios, alquimia y armaduras arcanas (Tasha / Eberron).",
+      "en": "Master of invention who infuses everyday objects with arcane magic."
+    },
+    "hit_die": "1d8",
+    "primary_abilities": [
+      "INT"
+    ],
+    "saving_throws": [
+      "CON",
+      "INT"
+    ],
+    "subclass_unlock_level": 3,
+    "proficiencies": {
+      "armor": [
+        "Light armor",
+        "Medium armor",
+        "Shields"
+      ],
+      "weapons": [
+        "Simple weapons",
+        "Firearms (optional)"
+      ],
+      "tools": [
+        "thieves_tools",
+        "tinkers_tools",
+        "artisans_tools"
+      ],
+      "skills": {
+        "choose": 2,
+        "from": [
+          "Arcana",
+          "History",
+          "Investigation",
+          "Medicine",
+          "Nature",
+          "Perception",
+          "Sleight of Hand"
+        ]
+      }
+    },
+    "class_choices": [],
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Chapuza Mágica (Magical Tinkering)",
+            "en": "Chapuza Mágica (Magical Tinkering)"
+          },
+          {
+            "es": "Lanzamiento de Conjuros (Artífice)",
+            "en": "Lanzamiento de Conjuros (Artífice)"
+          }
+        ],
+        "spell_slots": {
+          "1": 2
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Infundir Objeto (Infusions)",
+            "en": "Infundir Objeto (Infusions)"
+          }
+        ],
+        "spell_slots": {
+          "1": 2
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Especialidad de Artífice (Subclase)",
+            "en": "Especialidad de Artífice (Subclase)"
+          },
+          {
+            "es": "La Herramienta Adecuada para el Trabajo",
+            "en": "La Herramienta Adecuada para el Trabajo"
+          }
+        ],
+        "spell_slots": {
+          "1": 3
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Mejora de Característica / Dote"
+          }
+        ],
+        "spell_slots": {
+          "1": 3
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Rasgo de Subclase"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Pericia con Herramientas (Tool Expertise)",
+            "en": "Pericia con Herramientas (Tool Expertise)"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Destello de Genio (+INT a pruebas/salvaciones)",
+            "en": "Destello de Genio (+INT a pruebas/salvaciones)"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Mejora de Característica / Dote"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Rasgo de Subclase"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Adepto en Objetos Mágicos (4 sintonizaciones)",
+            "en": "Adepto en Objetos Mágicos (4 sintonizaciones)"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Objeto que Guarda Conjuros (Spell-Storing Item)",
+            "en": "Objeto que Guarda Conjuros (Spell-Storing Item)"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Mejora de Característica / Dote"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Lanzamiento Avanzado (Conjuros Nvl 4)",
+            "en": "Lanzamiento Avanzado (Conjuros Nvl 4)"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 1
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Savant en Objetos Mágicos (5 sintonizaciones, ignora requisitos)",
+            "en": "Savant en Objetos Mágicos (5 sintonizaciones, ignora requisitos)"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 1
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Rasgo de Subclase"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 2
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Mejora de Característica / Dote"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 2
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Lanzamiento Maestro (Conjuros Nvl 5)",
+            "en": "Lanzamiento Maestro (Conjuros Nvl 5)"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 1
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Maestro en Objetos Mágicos (6 sintonizaciones)",
+            "en": "Maestro en Objetos Mágicos (6 sintonizaciones)"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 1
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Don Épico",
+            "en": "Don Épico"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Alma de Artífice (+1 salvaciones por cada objeto sintonizado)",
+            "en": "Alma de Artífice (+1 salvaciones por cada objeto sintonizado)"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "barbarian",
+    "ruleset": "2014",
+    "name": {
+      "es": "Bárbaro",
+      "en": "Barbarian"
+    },
+    "hit_die": "1d12",
+    "primary_abilities": [
+      "STR"
+    ],
+    "saving_throws": [
+      "STR",
+      "CON"
+    ],
+    "subclass_unlock_level": 3,
+    "weapon_mastery_count_lv1": 0,
+    "proficiencies": {
+      "armor": [
+        "Light armor",
+        "Medium armor",
+        "Shields"
+      ],
+      "weapons": [
+        "Simple weapons",
+        "Martial weapons"
+      ],
+      "tools": [],
+      "skills": {
+        "choose": 2,
+        "from": [
+          "Animal Handling",
+          "Athletics",
+          "Intimidation",
+          "Nature",
+          "Perception",
+          "Survival"
+        ]
+      }
+    },
+    "class_choices": [],
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Furia",
+            "en": "Rage"
+          },
+          {
+            "es": "Defensa sin Armadura",
+            "en": "Unarmored Defense"
+          }
+        ],
+        "resources": {
+          "rages_max": 2,
+          "rage_damage": 2
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Sentido del Peligro",
+            "en": "Danger Sense"
+          },
+          {
+            "es": "Ataque Temerario",
+            "en": "Reckless Attack"
+          }
+        ],
+        "resources": {
+          "rages_max": 2,
+          "rage_damage": 2
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Senda Primordial (Subclase)",
+            "en": "Primal Path (Subclass)"
+          },
+          {
+            "es": "Conocimiento Primordial",
+            "en": "Primal Knowledge"
+          }
+        ],
+        "resources": {
+          "rages_max": 3,
+          "rage_damage": 2
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "rages_max": 3,
+          "rage_damage": 2
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Ataque Adicional",
+            "en": "Extra Attack"
+          },
+          {
+            "es": "Movimiento Rápido",
+            "en": "Fast Movement"
+          }
+        ],
+        "resources": {
+          "rages_max": 3,
+          "rage_damage": 2
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "rages_max": 4,
+          "rage_damage": 2
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Instinto Salvaje",
+            "en": "Feral Instinct"
+          },
+          {
+            "es": "Salto Instintivo",
+            "en": "Instinctive Pounce"
+          }
+        ],
+        "resources": {
+          "rages_max": 4,
+          "rage_damage": 2
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "rages_max": 4,
+          "rage_damage": 2
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [],
+        "resources": {
+          "rages_max": 4,
+          "rage_damage": 3
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "rages_max": 4,
+          "rage_damage": 3
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Furia Implacable",
+            "en": "Relentless Rage"
+          }
+        ],
+        "resources": {
+          "rages_max": 4,
+          "rage_damage": 3
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "rages_max": 5,
+          "rage_damage": 3
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [],
+        "resources": {
+          "rages_max": 5,
+          "rage_damage": 3
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "rages_max": 5,
+          "rage_damage": 3
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Furia Persistente",
+            "en": "Persistent Rage"
+          }
+        ],
+        "resources": {
+          "rages_max": 5,
+          "rage_damage": 3
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "rages_max": 5,
+          "rage_damage": 4
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [],
+        "resources": {
+          "rages_max": 6,
+          "rage_damage": 4
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Poderío Indomable",
+            "en": "Indomitable Might"
+          }
+        ],
+        "resources": {
+          "rages_max": 6,
+          "rage_damage": 4
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "rages_max": 6,
+          "rage_damage": 4
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Campeón Primordial (+4 FUE, +4 CON)",
+            "en": "Primal Champion (+4 STR, +4 CON)"
+          }
+        ],
+        "resources": {
+          "rages_max": 999,
+          "rage_damage": 4
+        }
+      }
+    ],
+    "description": {
+      "es": "Un feroz guerrero de origen primitivo que puede entrar en una Furia de batalla imparable. Combina fuerza física devastadora, aguante sobrenatural y golpes brutales.",
+      "en": "Barbarian"
+    }
+  },
+  {
+    "id": "bard",
+    "ruleset": "2014",
+    "name": {
+      "es": "Bardo",
+      "en": "Bard"
+    },
+    "hit_die": "1d8",
+    "primary_abilities": [
+      "CHA"
+    ],
+    "saving_throws": [
+      "DEX",
+      "CHA"
+    ],
+    "subclass_unlock_level": 3,
+    "spellcasting": {
+      "ability": "CHA",
+      "prepare_from_level": 1,
+      "ritual_casting": true
+    },
+    "proficiencies": {
+      "armor": [
+        "Light armor"
+      ],
+      "weapons": [
+        "Simple weapons"
+      ],
+      "tools": [
+        "Three musical instruments"
+      ],
+      "skills": {
+        "choose": 3,
+        "from": [
+          "Any 3 skills"
+        ]
+      }
+    },
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Inspiración Bárdica",
+            "en": "Bardic Inspiration"
+          },
+          {
+            "es": "Lanzamiento de Conjuros",
+            "en": "Spellcasting"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d6"
+        },
+        "spell_slots": {
+          "1": 2
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Pericia",
+            "en": "Expertise"
+          },
+          {
+            "es": "Aprendiz de Todo",
+            "en": "Jack of All Trades"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d6"
+        },
+        "spell_slots": {
+          "1": 3
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Colegio Bárdico (Subclase)",
+            "en": "Bard College (Subclass)"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d6"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d6"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Fuente de Inspiración",
+            "en": "Font of Inspiration"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d8"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Contraencantamiento",
+            "en": "Countercharm"
+          },
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d8"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d8"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 1
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d8"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 2
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d8"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 1
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Secretos Mágicos",
+            "en": "Magical Secrets"
+          },
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d10"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d10"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d10"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d10"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d10"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d12"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d12"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d12"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Inspiración Superior",
+            "en": "Superior Inspiration"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d12"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d12"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 2,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Palabras de Creación",
+            "en": "Words of Creation"
+          }
+        ],
+        "resources": {
+          "bardic_inspiration_die": "1d12"
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 2,
+          "7": 2,
+          "8": 1,
+          "9": 1
+        }
+      }
+    ],
+    "weapon_mastery_count_lv1": 0,
+    "class_choices": [],
+    "description": {
+      "es": "Un artista e invocador inspirador cuyo poder resuena en la música de la creación. Domina el apoyo a aliados, la versatilidad de habilidades y el lanzamiento de conjuros arcanos.",
+      "en": "Bard"
+    }
+  },
+  {
+    "id": "warlock",
+    "ruleset": "2014",
+    "name": {
+      "es": "Brujo",
+      "en": "Warlock"
+    },
+    "hit_die": "1d8",
+    "primary_abilities": [
+      "CHA"
+    ],
+    "saving_throws": [
+      "WIS",
+      "CHA"
+    ],
+    "subclass_unlock_level": 1,
+    "spellcasting": {
+      "ability": "CHA",
+      "prepare_from_level": 1,
+      "ritual_casting": true
+    },
+    "class_choices": [],
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Invocaciones Sobrenaturales (1)",
+            "en": "Eldritch Invocations (1)"
+          },
+          {
+            "es": "Magia del Pacto",
+            "en": "Pact Magic"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 1,
+          "pact_slot_level": 1,
+          "invocations_known": 1
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Astucia Mágica (Recuperación rápida de espacios)",
+            "en": "Magical Cunning (Short rest slot recovery)"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 2,
+          "pact_slot_level": 1,
+          "invocations_known": 2
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Patrón Sobrenatural (Subclase)",
+            "en": "Warlock Subclass"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 2,
+          "pact_slot_level": 2,
+          "invocations_known": 3
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 2,
+          "pact_slot_level": 2,
+          "invocations_known": 4
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Nuevas Invocaciones Sobrenaturales",
+            "en": "Invocations Increase"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 2,
+          "pact_slot_level": 3,
+          "invocations_known": 5
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 2,
+          "pact_slot_level": 3,
+          "invocations_known": 5
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Nuevas Invocaciones Sobrenaturales",
+            "en": "Invocations Increase"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 2,
+          "pact_slot_level": 4,
+          "invocations_known": 6
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 2,
+          "pact_slot_level": 4,
+          "invocations_known": 6
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Contactar al Patrón",
+            "en": "Contact Patron"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 2,
+          "pact_slot_level": 5,
+          "invocations_known": 7
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 2,
+          "pact_slot_level": 5,
+          "invocations_known": 7
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Arcanum Místico (Conjuro de Nivel 6)",
+            "en": "Mystic Arcanum (Level 6 Spell)"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 3,
+          "pact_slot_level": 5,
+          "invocations_known": 7
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 3,
+          "pact_slot_level": 5,
+          "invocations_known": 8
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Arcanum Místico (Conjuro de Nivel 7)",
+            "en": "Mystic Arcanum (Level 7 Spell)"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 3,
+          "pact_slot_level": 5,
+          "invocations_known": 8
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 3,
+          "pact_slot_level": 5,
+          "invocations_known": 8
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Arcanum Místico (Conjuro de Nivel 8)",
+            "en": "Mystic Arcanum (Level 8 Spell)"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 3,
+          "pact_slot_level": 5,
+          "invocations_known": 9
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 3,
+          "pact_slot_level": 5,
+          "invocations_known": 9
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Arcanum Místico (Conjuro de Nivel 9)",
+            "en": "Mystic Arcanum (Level 9 Spell)"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 4,
+          "pact_slot_level": 5,
+          "invocations_known": 9
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Nuevas Invocaciones Sobrenaturales",
+            "en": "Invocations Increase"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 4,
+          "pact_slot_level": 5,
+          "invocations_known": 10
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 4,
+          "pact_slot_level": 5,
+          "invocations_known": 10
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Maestro Sobrenatural (Recupera todos los espacios en 1 min)",
+            "en": "Eldritch Master (Regain all pact slots in 1 minute)"
+          }
+        ],
+        "resources": {
+          "pact_slots_max": 4,
+          "pact_slot_level": 5,
+          "invocations_known": 10
+        }
+      }
+    ],
+    "weapon_mastery_count_lv1": 0,
+    "description": {
+      "es": "Un buscador de conocimiento prohibido vinculado por un pacto a una entidad extraplanar (Archifeérico, Infernal, Celestial o Primigenio) que le otorga invocaciones y magia oscura.",
+      "en": "Warlock"
+    }
+  },
+  {
+    "id": "blood_hunter",
+    "ruleset": "2014",
+    "name": {
+      "es": "Cazador de Sangre",
+      "en": "Blood Hunter"
+    },
+    "description": {
+      "es": "Cazador implacable de monstruos dispuesto a sacrificar su propia vitalidad mediante hemomancia (Rito Carmesí y Maldiciones de Sangre) para destruir a la oscuridad (Critical Role / Wikidot).",
+      "en": "Relentless monster hunter sacrificing vitality via hemocraft to combat darkness."
+    },
+    "hit_die": "1d10",
+    "primary_abilities": [
+      "STR",
+      "DEX",
+      "INT"
+    ],
+    "saving_throws": [
+      "DEX",
+      "INT"
+    ],
+    "subclass_unlock_level": 3,
+    "proficiencies": {
+      "armor": [
+        "Light armor",
+        "Medium armor",
+        "Shields"
+      ],
+      "weapons": [
+        "Simple weapons",
+        "Martial weapons"
+      ],
+      "tools": [
+        "alchemists_supplies"
+      ],
+      "skills": {
+        "choose": 3,
+        "from": [
+          "Acrobatics",
+          "Arcana",
+          "Athletics",
+          "History",
+          "Insight",
+          "Investigation",
+          "Religion",
+          "Survival"
+        ]
+      }
+    },
+    "class_choices": [],
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Perdición de Cazador (Hunter's Bane)",
+            "en": "Perdición de Cazador (Hunter's Bane)"
+          },
+          {
+            "es": "Maledictum de Sangre (Maldición de Sangre)",
+            "en": "Maledictum de Sangre (Maldición de Sangre)"
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Estilo de Combate",
+            "en": "Estilo de Combate"
+          },
+          {
+            "es": "Rito Carmesí (Crimson Rite - d4)",
+            "en": "Rito Carmesí (Crimson Rite - d4)"
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Orden del Cazador de Sangre (Subclase)",
+            "en": "Orden del Cazador de Sangre (Subclase)"
+          }
+        ]
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Mejora de Característica / Dote"
+          }
+        ]
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Ataque Adicional",
+            "en": "Ataque Adicional"
+          },
+          {
+            "es": "Dado de Hemocraft (1d6)",
+            "en": "Dado de Hemocraft (1d6)"
+          }
+        ]
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Marca de Castigo (Brand of Castigation)",
+            "en": "Marca de Castigo (Brand of Castigation)"
+          },
+          {
+            "es": "Maldición de Sangre adicional",
+            "en": "Maldición de Sangre adicional"
+          }
+        ]
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Rasgo de Orden de Subclase",
+            "en": "Rasgo de Orden de Subclase"
+          }
+        ]
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Mejora de Característica / Dote"
+          }
+        ]
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Psicometría Oscura (Grim Psychometry)",
+            "en": "Psicometría Oscura (Grim Psychometry)"
+          }
+        ]
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aumento Oscuro (+vel y ventaja salvaciones FUE/DES/CON)",
+            "en": "Aumento Oscuro (+vel y ventaja salvaciones FUE/DES/CON)"
+          }
+        ]
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Rasgo de Orden de Subclase",
+            "en": "Rasgo de Orden de Subclase"
+          },
+          {
+            "es": "Dado de Hemocraft (1d8)",
+            "en": "Dado de Hemocraft (1d8)"
+          }
+        ]
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Mejora de Característica / Dote"
+          }
+        ]
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Marca de Tiranía (Brand of Tethering)",
+            "en": "Marca de Tiranía (Brand of Tethering)"
+          }
+        ]
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rito Esotérico (Esoteric Rite)",
+            "en": "Rito Esotérico (Esoteric Rite)"
+          },
+          {
+            "es": "Alma Endurecida (Inmunidad a miedo/hechizo temporal)",
+            "en": "Alma Endurecida (Inmunidad a miedo/hechizo temporal)"
+          }
+        ]
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Orden de Subclase",
+            "en": "Rasgo de Orden de Subclase"
+          }
+        ]
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Mejora de Característica / Dote"
+          }
+        ]
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Dado de Hemocraft (1d10)",
+            "en": "Dado de Hemocraft (1d10)"
+          }
+        ]
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Rasgo de Orden de Subclase",
+            "en": "Rasgo de Orden de Subclase"
+          }
+        ]
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Don Épico",
+            "en": "Don Épico"
+          }
+        ]
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Dominio Sanguíneo (Sanguine Mastery: recupera usos en crítico)",
+            "en": "Dominio Sanguíneo (Sanguine Mastery: recupera usos en crítico)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cleric",
+    "ruleset": "2014",
+    "name": {
+      "es": "Clérigo",
+      "en": "Cleric"
+    },
+    "hit_die": "1d8",
+    "primary_abilities": [
+      "WIS"
+    ],
+    "saving_throws": [
+      "WIS",
+      "CHA"
+    ],
+    "subclass_unlock_level": 1,
+    "spellcasting": {
+      "ability": "WIS",
+      "prepare_from_level": 1,
+      "ritual_casting": true
+    },
+    "class_choices": [],
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Lanzamiento de Conjuros",
+            "en": "Spellcasting"
+          },
+          {
+            "es": "Orden Divina",
+            "en": "Divine Order"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 0
+        },
+        "spell_slots": {
+          "1": 2
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Canalizar Divinidad (Expulsar No-muertos, Chispa Divina)",
+            "en": "Channel Divinity (Turn Undead, Divine Spark)"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 2
+        },
+        "spell_slots": {
+          "1": 3
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Dominio Divino (Subclase)",
+            "en": "Cleric Subclass"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 2
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 2
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Abrasar No-muertos",
+            "en": "Smite Undead"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 2
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Golpes Benditos",
+            "en": "Blessed Strikes"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 1
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 2
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 1
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Intervención Divina",
+            "en": "Divine Intervention"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Golpes Benditos Mejorados",
+            "en": "Improved Blessed Strikes"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Canalizar Divinidad (4/descanso)",
+            "en": "Channel Divinity (4/rest)"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 4
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 4
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 2,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Intervención Divina Mayor (Deseo automático)",
+            "en": "Greater Divine Intervention (Auto-cast Wish)"
+          }
+        ],
+        "resources": {
+          "channel_divinity_max": 4
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 2,
+          "7": 2,
+          "8": 1,
+          "9": 1
+        }
+      }
+    ],
+    "weapon_mastery_count_lv1": 0,
+    "description": {
+      "es": "Un campeón sacerdotal que esgrime magia divina al servicio de un poder superior. Sana aliados, expulsa no-muertos e invoca milagros de su deidad.",
+      "en": "Cleric"
+    }
+  },
+  {
+    "id": "druid",
+    "ruleset": "2014",
+    "name": {
+      "es": "Druida",
+      "en": "Druid"
+    },
+    "hit_die": "1d8",
+    "primary_abilities": [
+      "WIS"
+    ],
+    "saving_throws": [
+      "INT",
+      "WIS"
+    ],
+    "subclass_unlock_level": 2,
+    "spellcasting": {
+      "ability": "WIS",
+      "prepare_from_level": 1,
+      "ritual_casting": true
+    },
+    "class_choices": [],
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Druídico",
+            "en": "Druidic"
+          },
+          {
+            "es": "Lanzamiento de Conjuros",
+            "en": "Spellcasting"
+          },
+          {
+            "es": "Orden Primordial",
+            "en": "Primal Order"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 0
+        },
+        "spell_slots": {
+          "1": 2
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Forma Salvaje",
+            "en": "Wild Shape"
+          },
+          {
+            "es": "Compañero Salvaje",
+            "en": "Wild Companion"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 2
+        },
+        "spell_slots": {
+          "1": 3
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Círculo Druídico (Subclase)",
+            "en": "Druid Subclass"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 2
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 2
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Resurgimiento Salvaje",
+            "en": "Wild Resurgence"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 2
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Furia Elemental",
+            "en": "Elemental Fury"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 1
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 2
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 1
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 4
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Conjuros de Bestia",
+            "en": "Beast Spells"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 4
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 4
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 2,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Archidruida (Forma Salvaje ilimitada)",
+            "en": "Archdruid (Unlimited Wild Shape)"
+          }
+        ],
+        "resources": {
+          "wild_shape_max": 999
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 2,
+          "7": 2,
+          "8": 1,
+          "9": 1
+        }
+      }
+    ],
+    "weapon_mastery_count_lv1": 0,
+    "description": {
+      "es": "Un sacerdote de la Antigua Fe que empuña los poderes de la naturaleza (luz lunar, fuego, viento) y adopta formas animales salvajes.",
+      "en": "Druid"
+    }
+  },
+  {
+    "id": "ranger",
+    "ruleset": "2014",
+    "name": {
+      "es": "Explorador",
+      "en": "Ranger"
+    },
+    "hit_die": "1d10",
+    "primary_abilities": [
+      "DEX",
+      "WIS"
+    ],
+    "saving_throws": [
+      "STR",
+      "DEX"
+    ],
+    "subclass_unlock_level": 3,
+    "weapon_mastery_count_lv1": 0,
+    "spellcasting": {
+      "ability": "WIS",
+      "prepare_from_level": 1,
+      "always_prepared_features": [
+        {
+          "level": 1,
+          "spell_id": "hunters_mark",
+          "free_casts_long_rest": 2
+        }
+      ]
+    },
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Lanzamiento de Conjuros",
+            "en": "Spellcasting"
+          },
+          {
+            "es": "Enemigo Predilecto (Marca del Cazador)",
+            "en": "Favored Enemy (Hunter's Mark)"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 2
+        },
+        "spell_slots": {
+          "1": 2
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Explorador Hábil",
+            "en": "Deft Explorer"
+          },
+          {
+            "es": "Estilo de Combate",
+            "en": "Fighting Style"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 2
+        },
+        "spell_slots": {
+          "1": 2
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Arquetipo de Explorador (Subclase)",
+            "en": "Ranger Subclass"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 2
+        },
+        "spell_slots": {
+          "1": 3
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 2
+        },
+        "spell_slots": {
+          "1": 3
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Ataque Adicional",
+            "en": "Extra Attack"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Vagabundo (+10 pies vel., trepar y nadar)",
+            "en": "Roving (+10 ft speed, climb/swim speeds)"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 4
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Incansable (PG temporales, reduce agotamiento)",
+            "en": "Tireless (Temp HP, reduce exhaustion)"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 4
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 4
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 4
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Cazador Implacable",
+            "en": "Relentless Hunter"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 5
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 1
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Velo de la Naturaleza (Invisibilidad adicional)",
+            "en": "Nature's Veil (Bonus action Invisibility)"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 5
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 1
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 5
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 2
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 5
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 2
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          },
+          {
+            "es": "Cazador Preciso",
+            "en": "Precise Hunter"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 6
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 1
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Sentidos Salvajes",
+            "en": "Feral Senses"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 6
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 1
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 6
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Matador de Enemigos",
+            "en": "Foe Slayer"
+          }
+        ],
+        "resources": {
+          "hunters_mark_free_casts": 6
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        }
+      }
+    ],
+    "class_choices": [],
+    "description": {
+      "es": "Un cazador y rastreador infalible que patrulla los confines salvajes, combinando destreza marcial, trampas naturales y magia primordial.",
+      "en": "Ranger"
+    }
+  },
+  {
+    "id": "fighter",
+    "ruleset": "2014",
+    "name": {
+      "es": "Guerrero",
+      "en": "Fighter"
+    },
+    "hit_die": "1d10",
+    "primary_abilities": [
+      "STR",
+      "DEX"
+    ],
+    "saving_throws": [
+      "STR",
+      "CON"
+    ],
+    "subclass_unlock_level": 3,
+    "weapon_mastery_count_lv1": 0,
+    "proficiencies": {
+      "armor": [
+        "All armor",
+        "Shields"
+      ],
+      "weapons": [
+        "Simple weapons",
+        "Martial weapons"
+      ],
+      "tools": [],
+      "skills": {
+        "choose": 2,
+        "from": [
+          "Acrobatics",
+          "Animal Handling",
+          "Athletics",
+          "History",
+          "Insight",
+          "Intimidation",
+          "Perception",
+          "Survival"
+        ]
+      }
+    },
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Estilo de Combate",
+            "en": "Fighting Style"
+          },
+          {
+            "es": "Tomar Aliento",
+            "en": "Second Wind"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 2,
+          "weapon_mastery_count": 3
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Acción Súbita (1 uso)",
+            "en": "Action Surge (1 use)"
+          },
+          {
+            "es": "Mente Táctica",
+            "en": "Tactical Mind"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 2,
+          "weapon_mastery_count": 3
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Arquetipo Marcial (Subclase)",
+            "en": "Fighter Subclass"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 2,
+          "weapon_mastery_count": 3
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 3,
+          "weapon_mastery_count": 4
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Ataque Adicional (2 ataques)",
+            "en": "Extra Attack (1)"
+          },
+          {
+            "es": "Desplazamiento Táctico",
+            "en": "Tactical Shift"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 3,
+          "weapon_mastery_count": 4
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 3,
+          "weapon_mastery_count": 4
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 3,
+          "weapon_mastery_count": 4
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 3,
+          "weapon_mastery_count": 4
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Indomable (1 uso)",
+            "en": "Indomitable (1 use)"
+          },
+          {
+            "es": "Maestro Táctico",
+            "en": "Tactical Master"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 3,
+          "weapon_mastery_count": 4
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 4,
+          "weapon_mastery_count": 5
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Ataque Adicional (3 ataques totales)",
+            "en": "Extra Attack (2 - Three attacks total)"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 4,
+          "weapon_mastery_count": 5
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 4,
+          "weapon_mastery_count": 5
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Indomable (2 usos)",
+            "en": "Indomitable (2 uses)"
+          },
+          {
+            "es": "Ataques Estudiados",
+            "en": "Studied Attacks"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 4,
+          "weapon_mastery_count": 5
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 4,
+          "weapon_mastery_count": 5
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 4,
+          "weapon_mastery_count": 5
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 4,
+          "weapon_mastery_count": 6
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Acción Súbita (2 usos)",
+            "en": "Action Surge (2 uses)"
+          },
+          {
+            "es": "Indomitable (3 usos)",
+            "en": "Indomitable (3 uses)"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 4,
+          "weapon_mastery_count": 6
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 4,
+          "weapon_mastery_count": 6
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 4,
+          "weapon_mastery_count": 6
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Ataque Adicional (4 ataques totales)",
+            "en": "Extra Attack (3 - Four attacks total)"
+          }
+        ],
+        "resources": {
+          "second_wind_max": 4,
+          "weapon_mastery_count": 6
+        }
+      }
+    ],
+    "class_choices": [],
+    "description": {
+      "es": "Un maestro del combate marcial experto con toda clase de armas y armaduras. Destaca por su precisión táctica, múltiples ataques y Acción Súbita.",
+      "en": "Fighter"
+    }
+  },
+  {
+    "id": "sorcerer",
+    "ruleset": "2014",
+    "name": {
+      "es": "Hechicero",
+      "en": "Sorcerer"
+    },
+    "hit_die": "1d6",
+    "primary_abilities": [
+      "CHA"
+    ],
+    "saving_throws": [
+      "CON",
+      "CHA"
+    ],
+    "subclass_unlock_level": 1,
+    "spellcasting": {
+      "ability": "CHA",
+      "prepare_from_level": 1,
+      "ritual_casting": false
+    },
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Hechicería Innata (Ventaja y +1 CD de conjuros)",
+            "en": "Innate Sorcery (Advantage & DC boost)"
+          },
+          {
+            "es": "Lanzamiento de Conjuros",
+            "en": "Spellcasting"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 1
+        },
+        "spell_slots": {
+          "1": 2
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Fuente de Magia (Puntos de Hechicería)",
+            "en": "Font of Magic (Sorcery Points)"
+          },
+          {
+            "es": "Metamagia",
+            "en": "Metamagic"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 2
+        },
+        "spell_slots": {
+          "1": 3
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Origen Hechicero (Subclase)",
+            "en": "Sorcerer Subclass"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 3
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 4
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Restauración Hechicera",
+            "en": "Sorcerous Restoration"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 5
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 6
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          },
+          {
+            "es": "Hechicería Encarnada",
+            "en": "Sorcery Incarnate"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 7
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 1
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 8
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 2
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 9
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 1
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Opción de Metamagia adicional",
+            "en": "Metamagic Option"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 10
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 11
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 12
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 13
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 14
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 15
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 16
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Opción de Metamagia adicional",
+            "en": "Metamagic Option"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 17
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 18
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 19
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 2,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Apoteosis Arcana (Metamagia gratuita en Hechicería Innata)",
+            "en": "Arcane Apotheosis (Free Metamagic in Innate Sorcery)"
+          }
+        ],
+        "resources": {
+          "sorcery_points_max": 20
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 2,
+          "7": 2,
+          "8": 1,
+          "9": 1
+        }
+      }
+    ],
+    "weapon_mastery_count_lv1": 0,
+    "class_choices": [],
+    "description": {
+      "es": "Un lanzador de conjuros que porta la magia innata en su sangre o alma, capaz de retorcer y potenciar sus sortilegios mediante Metamagia.",
+      "en": "Sorcerer"
+    }
+  },
+  {
+    "id": "wizard",
+    "ruleset": "2014",
+    "name": {
+      "es": "Mago",
+      "en": "Wizard"
+    },
+    "hit_die": "1d6",
+    "primary_abilities": [
+      "INT"
+    ],
+    "saving_throws": [
+      "INT",
+      "WIS"
+    ],
+    "subclass_unlock_level": 2,
+    "spellcasting": {
+      "ability": "INT",
+      "prepare_from_level": 1,
+      "ritual_casting": true
+    },
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Recuperación Arcana",
+            "en": "Arcane Recovery"
+          },
+          {
+            "es": "Lanzamiento de Conjuros",
+            "en": "Spellcasting"
+          },
+          {
+            "es": "Adepto de Rituales",
+            "en": "Ritual Adept"
+          }
+        ],
+        "spell_slots": {
+          "1": 2
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Erudito (Pericia en C. Arcano, Historia, Naturaleza, Religión o Medicina)",
+            "en": "Scholar (Expertise in Arcana, History, Nature, Religion or Medicine)"
+          }
+        ],
+        "spell_slots": {
+          "1": 3
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Tradición Arcana (Subclase)",
+            "en": "Wizard Subclass"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Memorizar Conjuro",
+            "en": "Memorize Spell"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 1
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 2
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 1
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Maestría de Conjuros (Nvl 1 y 2 a voluntad)",
+            "en": "Spell Mastery (Choose 1st & 2nd level spells at-will)"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Conjuros Distintivos (Dos de nvl 3 siempre preparados + 1 uso gratis)",
+            "en": "Signature Spells (Two 3rd-level spells always prepared + free cast)"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 2,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Conjuros Distintivos",
+            "en": "Signature Spells Improvement"
+          }
+        ],
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 2,
+          "7": 2,
+          "8": 1,
+          "9": 1
+        }
+      }
+    ],
+    "weapon_mastery_count_lv1": 0,
+    "class_choices": [],
+    "description": {
+      "es": "Un erudito estudioso de los entramados arcanos que domina el grimorio más extenso e influyente de todos los planos.",
+      "en": "Wizard"
+    }
+  },
+  {
+    "id": "mystic",
+    "ruleset": "2014",
+    "name": {
+      "es": "Místico",
+      "en": "Mystic"
+    },
+    "description": {
+      "es": "Adepto psiónico que moldea la realidad mediante el poder de su mente, acumulando Puntos Psi y dominando Disciplinas Psiónicas de telepatía, avatar o transmigración (Wikidot / UA).",
+      "en": "Psionic adept shaping reality with Psi Points and Psionic Disciplines."
+    },
+    "hit_die": "1d8",
+    "primary_abilities": [
+      "INT"
+    ],
+    "saving_throws": [
+      "INT",
+      "WIS"
+    ],
+    "subclass_unlock_level": 1,
+    "proficiencies": {
+      "armor": [
+        "Light armor"
+      ],
+      "weapons": [
+        "Simple weapons"
+      ],
+      "tools": [],
+      "skills": {
+        "choose": 2,
+        "from": [
+          "Arcana",
+          "History",
+          "Insight",
+          "Medicine",
+          "Nature",
+          "Perception",
+          "Religion"
+        ]
+      }
+    },
+    "class_choices": [],
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Psiónica (Puntos Psi y Talentos)",
+            "en": "Psiónica (Puntos Psi y Talentos)"
+          },
+          {
+            "es": "Orden Mística (Subclase)",
+            "en": "Orden Mística (Subclase)"
+          }
+        ],
+        "resources": {
+          "psi_points": 4
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Recuperación Mística",
+            "en": "Recuperación Mística"
+          },
+          {
+            "es": "Telepatía (36 m)",
+            "en": "Telepatía (36 m)"
+          }
+        ],
+        "resources": {
+          "psi_points": 6
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Rasgo de Orden Mística (Límite Psi 3)",
+            "en": "Rasgo de Orden Mística (Límite Psi 3)"
+          }
+        ],
+        "resources": {
+          "psi_points": 14
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Mejora de Característica / Dote"
+          },
+          {
+            "es": "Fuerza de Mente (Cambia competencia de salvación al descansar)",
+            "en": "Fuerza de Mente (Cambia competencia de salvación al descansar)"
+          }
+        ],
+        "resources": {
+          "psi_points": 17
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Disciplinas Psiónicas adicionales (Límite Psi 5)",
+            "en": "Disciplinas Psiónicas adicionales (Límite Psi 5)"
+          }
+        ],
+        "resources": {
+          "psi_points": 27
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Rasgo de Orden Mística",
+            "en": "Rasgo de Orden Mística"
+          }
+        ],
+        "resources": {
+          "psi_points": 32
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Disciplinas Psiónicas adicionales (Límite Psi 6)",
+            "en": "Disciplinas Psiónicas adicionales (Límite Psi 6)"
+          }
+        ],
+        "resources": {
+          "psi_points": 38
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Mejora de Característica / Dote"
+          },
+          {
+            "es": "Golpes Potentes (+1d8 psíquico)",
+            "en": "Golpes Potentes (+1d8 psíquico)"
+          }
+        ],
+        "resources": {
+          "psi_points": 44
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Maestría Psiónica (Límite Psi 7)",
+            "en": "Maestría Psiónica (Límite Psi 7)"
+          }
+        ],
+        "resources": {
+          "psi_points": 57
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Consumición Psiónica (Lanza disciplinas con PG en emergencia)",
+            "en": "Consumición Psiónica (Lanza disciplinas con PG en emergencia)"
+          }
+        ],
+        "resources": {
+          "psi_points": 64
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Maestría Psiónica (Concentración dual parcial)",
+            "en": "Maestría Psiónica (Concentración dual parcial)"
+          }
+        ],
+        "resources": {
+          "psi_points": 64
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Mejora de Característica / Dote"
+          }
+        ],
+        "resources": {
+          "psi_points": 64
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Dominio Mental (Límite Psi 7)",
+            "en": "Dominio Mental (Límite Psi 7)"
+          }
+        ],
+        "resources": {
+          "psi_points": 64
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Orden Mística",
+            "en": "Rasgo de Orden Mística"
+          }
+        ],
+        "resources": {
+          "psi_points": 64
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Disciplina Suprema",
+            "en": "Disciplina Suprema"
+          }
+        ],
+        "resources": {
+          "psi_points": 64
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Mejora de Característica / Dote"
+          }
+        ],
+        "resources": {
+          "psi_points": 64
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Perfección Psiónica",
+            "en": "Perfección Psiónica"
+          }
+        ],
+        "resources": {
+          "psi_points": 64
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Disciplinas adicionales",
+            "en": "Disciplinas adicionales"
+          }
+        ],
+        "resources": {
+          "psi_points": 71
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Don Épico",
+            "en": "Don Épico"
+          }
+        ],
+        "resources": {
+          "psi_points": 71
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Cuerpo Psiónico (Resistencia a daño de armas, inmunidad a veneno/enfermedad y revive si muere)",
+            "en": "Cuerpo Psiónico (Resistencia a daño de armas, inmunidad a veneno/enfermedad y revive si muere)"
+          }
+        ],
+        "resources": {
+          "psi_points": 71
+        }
+      }
+    ]
+  },
+  {
+    "id": "monk",
+    "ruleset": "2014",
+    "name": {
+      "es": "Monje",
+      "en": "Monk"
+    },
+    "hit_die": "1d8",
+    "primary_abilities": [
+      "DEX",
+      "WIS"
+    ],
+    "saving_throws": [
+      "STR",
+      "DEX"
+    ],
+    "subclass_unlock_level": 3,
+    "proficiencies": {
+      "armor": [],
+      "weapons": [
+        "Simple weapons",
+        "Martial weapons with Light property"
+      ],
+      "tools": [
+        "One artisan's tool or musical instrument"
+      ],
+      "skills": {
+        "choose": 2,
+        "from": [
+          "Acrobatics",
+          "Athletics",
+          "History",
+          "Insight",
+          "Religion",
+          "Stealth"
+        ]
+      }
+    },
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Artes Marciales",
+            "en": "Martial Arts"
+          },
+          {
+            "es": "Defensa sin Armadura",
+            "en": "Unarmored Defense"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 1,
+          "martial_arts_die": "1d6",
+          "unarmored_movement_ft": 0
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Concentración del Monje (Ráfaga de Golpes, Defensa Paciente, Paso del Viento)",
+            "en": "Monk's Focus (Flurry of Blows, Patient Defense, Step of the Wind)"
+          },
+          {
+            "es": "Movimiento sin Armadura (+10 pies)",
+            "en": "Unarmored Movement (+10 ft)"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 2,
+          "martial_arts_die": "1d6",
+          "unarmored_movement_ft": 10
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Tradición Monástica (Subclase)",
+            "en": "Monk Subclass"
+          },
+          {
+            "es": "Desviar Ataques",
+            "en": "Deflect Attacks"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 3,
+          "martial_arts_die": "1d6",
+          "unarmored_movement_ft": 10
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          },
+          {
+            "es": "Caída Lenta",
+            "en": "Slow Fall"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 4,
+          "martial_arts_die": "1d6",
+          "unarmored_movement_ft": 10
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Ataque Adicional",
+            "en": "Extra Attack"
+          },
+          {
+            "es": "Golpe Aturdidor",
+            "en": "Stunning Strike"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 5,
+          "martial_arts_die": "1d8",
+          "unarmored_movement_ft": 10
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Golpes Potenciados",
+            "en": "Empowered Strikes"
+          },
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 6,
+          "martial_arts_die": "1d8",
+          "unarmored_movement_ft": 15
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Evasión",
+            "en": "Evasion"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 7,
+          "martial_arts_die": "1d8",
+          "unarmored_movement_ft": 15
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 8,
+          "martial_arts_die": "1d8",
+          "unarmored_movement_ft": 15
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Movimiento Acrobático",
+            "en": "Acrobatic Movement"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 9,
+          "martial_arts_die": "1d8",
+          "unarmored_movement_ft": 15
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Concentración Elevada",
+            "en": "Heightened Focus"
+          },
+          {
+            "es": "Autorrestauración",
+            "en": "Self-Restoration"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 10,
+          "martial_arts_die": "1d8",
+          "unarmored_movement_ft": 20
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 11,
+          "martial_arts_die": "1d10",
+          "unarmored_movement_ft": 20
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 12,
+          "martial_arts_die": "1d10",
+          "unarmored_movement_ft": 20
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Desviar Energía",
+            "en": "Deflect Energy"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 13,
+          "martial_arts_die": "1d10",
+          "unarmored_movement_ft": 20
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Superviviente Disciplinado (Competencia en todas las salvaciones)",
+            "en": "Disciplined Survivor (Proficiency in all saves)"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 14,
+          "martial_arts_die": "1d10",
+          "unarmored_movement_ft": 25
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Concentración Perfecta",
+            "en": "Perfect Focus"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 15,
+          "martial_arts_die": "1d10",
+          "unarmored_movement_ft": 25
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 16,
+          "martial_arts_die": "1d10",
+          "unarmored_movement_ft": 25
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 17,
+          "martial_arts_die": "1d12",
+          "unarmored_movement_ft": 25
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Defensa Superior",
+            "en": "Superior Defense"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 18,
+          "martial_arts_die": "1d12",
+          "unarmored_movement_ft": 30
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 19,
+          "martial_arts_die": "1d12",
+          "unarmored_movement_ft": 30
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Cuerpo y Mente (+4 DES, +4 SAB)",
+            "en": "Body and Mind (+4 DEX, +4 WIS)"
+          }
+        ],
+        "resources": {
+          "focus_points_max": 20,
+          "martial_arts_die": "1d12",
+          "unarmored_movement_ft": 30
+        }
+      }
+    ],
+    "weapon_mastery_count_lv1": 0,
+    "class_choices": [],
+    "description": {
+      "es": "Un maestro de las artes marciales que canaliza la energía mística de su cuerpo (Concentración / Ki) para desatar ráfagas de golpes y proezas acrobáticas.",
+      "en": "Monk"
+    }
+  },
+  {
+    "id": "paladin",
+    "ruleset": "2014",
+    "name": {
+      "es": "Paladín",
+      "en": "Paladin"
+    },
+    "hit_die": "1d10",
+    "primary_abilities": [
+      "STR",
+      "CHA"
+    ],
+    "saving_throws": [
+      "WIS",
+      "CHA"
+    ],
+    "subclass_unlock_level": 3,
+    "weapon_mastery_count_lv1": 0,
+    "spellcasting": {
+      "ability": "CHA",
+      "prepare_from_level": 1,
+      "always_prepared_features": [
+        {
+          "level": 2,
+          "spell_id": "divine_smite",
+          "free_casts_long_rest": 1
+        },
+        {
+          "level": 5,
+          "spell_id": "find_steed",
+          "free_casts_long_rest": 1
+        }
+      ]
+    },
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Imponer las Manos",
+            "en": "Lay on Hands"
+          },
+          {
+            "es": "Lanzamiento de Conjuros",
+            "en": "Spellcasting"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 5
+        },
+        "spell_slots": {
+          "1": 2
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Estilo de Combate",
+            "en": "Fighting Style"
+          },
+          {
+            "es": "Castigo del Paladín (Castigo Divino gratuito)",
+            "en": "Paladin's Smite (Divine Smite free cast)"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 10
+        },
+        "spell_slots": {
+          "1": 2
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Juramento Sagrado (Subclase)",
+            "en": "Paladin Subclass"
+          },
+          {
+            "es": "Canalizar Divinidad",
+            "en": "Channel Divinity"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 15
+        },
+        "spell_slots": {
+          "1": 3
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 20
+        },
+        "spell_slots": {
+          "1": 3
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Ataque Adicional",
+            "en": "Extra Attack"
+          },
+          {
+            "es": "Corcel Fiel (Convocar Corcel gratuito)",
+            "en": "Faithful Steed (Find Steed free cast)"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 25
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Aura de Protección",
+            "en": "Aura of Protection"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 30
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 35
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 40
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Abjurar Enemigos",
+            "en": "Abjure Foes"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 45
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Aura de Coraje",
+            "en": "Aura of Courage"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 50
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Golpes Radiantes (+1d8 radiante al impactar)",
+            "en": "Radiant Strikes (+1d8 radiant on weapon hits)"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 55
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 60
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 65
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 1
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Toque Restaurador",
+            "en": "Restoring Touch"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 70
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 1
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 75
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 2
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 80
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 2
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Aumento de Conjuros Preparados",
+            "en": "Prepared Spells Increase"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 85
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 1
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Expansión del Aura (30 pies)",
+            "en": "Aura Expansion (30 ft)"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 90
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 1
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 95
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Culminación de Subclase",
+            "en": "Subclass Capstone"
+          }
+        ],
+        "resources": {
+          "lay_on_hands_pool": 100
+        },
+        "spell_slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        }
+      }
+    ],
+    "class_choices": [],
+    "description": {
+      "es": "Un guerrero sagrado ligado por un juramento solemne que combate el mal con Castigo Divino, auras protectoras y magia sagrada.",
+      "en": "Paladin"
+    }
+  },
+  {
+    "id": "rogue",
+    "ruleset": "2014",
+    "name": {
+      "es": "Pícaro",
+      "en": "Rogue"
+    },
+    "hit_die": "1d8",
+    "primary_abilities": [
+      "DEX"
+    ],
+    "saving_throws": [
+      "DEX",
+      "INT"
+    ],
+    "subclass_unlock_level": 3,
+    "weapon_mastery_count_lv1": 0,
+    "class_choices": [],
+    "progression_table": [
+      {
+        "level": 1,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Pericia",
+            "en": "Expertise"
+          },
+          {
+            "es": "Ataque Furtivo (1d6)",
+            "en": "Sneak Attack (1d6)"
+          },
+          {
+            "es": "Jerga de Ladrones",
+            "en": "Thieves' Cant"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "1d6"
+        }
+      },
+      {
+        "level": 2,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Acción Astuta",
+            "en": "Cunning Action"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "1d6"
+        }
+      },
+      {
+        "level": 3,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Arquetipo de Pícaro (Subclase)",
+            "en": "Rogue Subclass"
+          },
+          {
+            "es": "Apuntar Fijo",
+            "en": "Steady Aim"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "2d6"
+        }
+      },
+      {
+        "level": 4,
+        "proficiency_bonus": 2,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "2d6"
+        }
+      },
+      {
+        "level": 5,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Esquiva Asombrosa",
+            "en": "Uncanny Dodge"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "3d6"
+        }
+      },
+      {
+        "level": 6,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Pericia",
+            "en": "Expertise"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "3d6"
+        }
+      },
+      {
+        "level": 7,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Evasión",
+            "en": "Evasion"
+          },
+          {
+            "es": "Talento Fiable",
+            "en": "Reliable Talent"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "4d6"
+        }
+      },
+      {
+        "level": 8,
+        "proficiency_bonus": 3,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "4d6"
+        }
+      },
+      {
+        "level": 9,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "5d6"
+        }
+      },
+      {
+        "level": 10,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "5d6"
+        }
+      },
+      {
+        "level": 11,
+        "proficiency_bonus": 4,
+        "features": [],
+        "resources": {
+          "sneak_attack_dice": "6d6"
+        }
+      },
+      {
+        "level": 12,
+        "proficiency_bonus": 4,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "6d6"
+        }
+      },
+      {
+        "level": 13,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "7d6"
+        }
+      },
+      {
+        "level": 14,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Golpes Pérfidos (Atontar, Noquear, Oscurecer)",
+            "en": "Devious Strikes (Daze, Knock Out, Obscure)"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "7d6"
+        }
+      },
+      {
+        "level": 15,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mente Escurridiza (Competencia en salvaciones de SAB y CAR)",
+            "en": "Slippery Mind (Proficiency in WIS & CHA saves)"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "8d6"
+        }
+      },
+      {
+        "level": 16,
+        "proficiency_bonus": 5,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "8d6"
+        }
+      },
+      {
+        "level": 17,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Rasgo de Subclase",
+            "en": "Subclass Feature"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "9d6"
+        }
+      },
+      {
+        "level": 18,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Elusivo",
+            "en": "Elusive"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "9d6"
+        }
+      },
+      {
+        "level": 19,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Mejora de Característica / Dote",
+            "en": "Ability Score Improvement"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "10d6"
+        }
+      },
+      {
+        "level": 20,
+        "proficiency_bonus": 6,
+        "features": [
+          {
+            "es": "Golpe de Suerte",
+            "en": "Stroke of Luck"
+          }
+        ],
+        "resources": {
+          "sneak_attack_dice": "10d6"
+        }
+      }
+    ],
+    "description": {
+      "es": "Un especialista en sigilo, astucia y golpes quirúrgicos (Ataque Furtivo) que explota las debilidades enemigas y domina infinidad de habilidades.",
+      "en": "Rogue"
+    }
+  }
+]

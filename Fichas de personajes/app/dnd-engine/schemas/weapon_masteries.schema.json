@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WeaponMastery",
+  "type": "object",
+  "required": ["id", "name", "description", "weapons_eligible"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "enum": ["cleave", "graze", "nick", "push", "sap", "slow", "topple", "vex"]
+    },
+    "name": {
+      "type": "object",
+      "required": ["es", "en"],
+      "properties": {
+        "es": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "description": {
+      "type": "object",
+      "required": ["es", "en"],
+      "properties": {
+        "es": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "mechanical_summary": {
+      "type": "object",
+      "properties": {
+        "es": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "weapons_eligible": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}
+

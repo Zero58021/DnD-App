@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Spell",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "ruleset",
+    "level",
+    "school",
+    "casting_time",
+    "range",
+    "components",
+    "duration",
+    "description",
+    "classes"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "ruleset": { "type": "string", "enum": ["2014", "2024"] },
+    "name": {
+      "type": "object",
+      "required": ["es", "en"],
+      "properties": {
+        "es": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "level": { "type": "integer", "minimum": 0, "maximum": 9 },
+    "school": {
+      "type": "string",
+      "enum": [
+        "Abjuration",
+        "Conjuration",
+        "Divination",
+        "Enchantment",
+        "Evocation",
+        "Illusion",
+        "Necromancy",
+        "Transmutation"
+      ]
+    },
+    "casting_time": {
+      "type": "object",
+      "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "range": {
+      "type": "object",
+      "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "components": {
+      "type": "object",
+      "properties": {
+        "verbal": { "type": "boolean" },
+        "somatic": { "type": "boolean" },
+        "material": { "type": "boolean" },
+        "material_description": {
+          "type": "object",
+          "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+        }
+      }
+    },
+    "duration": {
+      "type": "object",
+      "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "concentration": { "type": "boolean", "default": false },
+    "ritual": { "type": "boolean", "default": false },
+    "description": {
+      "type": "object",
+      "required": ["es", "en"],
+      "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "higher_levels": {
+      "type": "object",
+      "properties": { "es": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "classes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "always_prepared": { "type": "boolean", "default": false },
+    "free_casts_long_rest": { "type": "integer", "default": 0 }
+  }
+}
+

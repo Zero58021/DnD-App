@@ -1,0 +1,167 @@
+[
+  {
+    "id": "blinded",
+    "name": {
+      "es": "Cegado",
+      "en": "blinded"
+    },
+    "description": {
+      "es": "\n\n\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "charmed",
+    "name": {
+      "es": "Hechizado",
+      "en": "charmed"
+    },
+    "description": {
+      "es": "\n\n\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "deafened",
+    "name": {
+      "es": "Ensordecido",
+      "en": "deafened"
+    },
+    "description": {
+      "es": "\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "exhaustion",
+    "name": {
+      "es": "Cansancio",
+      "en": "exhaustion"
+    },
+    "description": {
+      "es": "\n\n\n\n\n\n\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "frightened",
+    "name": {
+      "es": "Asustado",
+      "en": "frightened"
+    },
+    "description": {
+      "es": "\n\n\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "grappled",
+    "name": {
+      "es": "Agarrado",
+      "en": "grappled"
+    },
+    "description": {
+      "es": "\n\n\n\n\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "incapacitated",
+    "name": {
+      "es": "Incapacitado",
+      "en": "incapacitated"
+    },
+    "description": {
+      "es": "\n\n\n\n\n\n\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "invisible",
+    "name": {
+      "es": "Invisible",
+      "en": "invisible"
+    },
+    "description": {
+      "es": "\n\n\n\n\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "paralyzed",
+    "name": {
+      "es": "Paralizado",
+      "en": "paralyzed"
+    },
+    "description": {
+      "es": "\n\n\n\n\n\n\n\n\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "petrified",
+    "name": {
+      "es": "Petrificado",
+      "en": "petrified"
+    },
+    "description": {
+      "es": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "poisoned",
+    "name": {
+      "es": "Envenenado",
+      "en": "poisoned"
+    },
+    "description": {
+      "es": "\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "prone",
+    "name": {
+      "es": "Derribado",
+      "en": "prone"
+    },
+    "description": {
+      "es": "\n\n\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "restrained",
+    "name": {
+      "es": "Apresado",
+      "en": "restrained"
+    },
+    "description": {
+      "es": "\n\n\n\n\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "stunned",
+    "name": {
+      "es": "Aturdido",
+      "en": "stunned"
+    },
+    "description": {
+      "es": "\n\n\n\n\n\n",
+      "en": ""
+    }
+  },
+  {
+    "id": "unconscious",
+    "name": {
+      "es": "Inconsciente",
+      "en": "unconscious"
+    },
+    "description": {
+      "es": "\n\n\n\n\n\n\n\n\n\n\n\n",
+      "en": ""
+    }
+  }
+]

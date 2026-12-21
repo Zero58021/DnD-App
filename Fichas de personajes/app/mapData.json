@@ -1,0 +1,167 @@
+{
+    "playerPositions": {
+        "p2": {
+            "x": 22.990654205607477,
+            "y": 39.15887850467289
+        },
+        "p1781025843622": {
+            "x": 67.5,
+            "y": 32.5,
+            "statuses": {}
+        },
+        "p4": {
+            "x": 39.3992078532206,
+            "y": 32.03964314592175
+        },
+        "p3": {
+            "x": 18.363550976830762,
+            "y": 24.840774617065335,
+            "statuses": {}
+        },
+        "p1781276800757": {
+            "x": 35.822306238185256,
+            "y": 57.088846880907376,
+            "statuses": {
+                "asustado": 1
+            }
+        },
+        "p1781276599404": {
+            "x": 52.93005671077504,
+            "y": 62.66540642722117,
+            "statuses": {
+                "envenenado": 1
+            }
+        },
+        "p1781276889625": {
+            "x": 67.67485822306239,
+            "y": 56.14366729678639,
+            "statuses": {
+                "petrificado": 1
+            }
+        },
+        "p1793618435986": {
+            "x": 42.1875,
+            "y": 43.75
+        },
+        "p1793703727498": {
+            "x": 42.1875,
+            "y": 52.083333333333336,
+            "statuses": {}
+        },
+        "p1793703545258": {
+            "x": 54.6875,
+            "y": 43.75,
+            "statuses": {}
+        },
+        "p1793622659283": {
+            "x": 54.6875,
+            "y": 52.083333333333336
+        }
+    },
+    "npcTokens": [],
+    "mapImage": "mapa_mercado.webp",
+    "stickers": [],
+    "lines": [],
+    "lockedKingdoms": [
+        1,
+        2,
+        9,
+        6,
+        4,
+        3,
+        5,
+        7,
+        8,
+        11
+    ],
+    "groupNotes": {
+        "Error 418": "almudena gay Hola xd\ndoctor who\nhola\ncaca\ncacatua\ncacatua\ncaca\npapa\nputa",
+        "Los muertos borrachos de la Junta de Andalucía": "don lucindo y la princesa preparan un bando para reponer la calma en la ciudad para la recuperación de la corona campamento militar: \"A quien la luz aún no haya abandonado: El Rey no está enfermo por el invierno. Está siendo devorado desde dentro. La sangre del trono es falsa. Lord Luscindo y la Princesa Adelaide han sellado un pacto en las sombras del Eclipse. No son humanos; han entregado su humanidad a cambio de un poder profano. El verdadero heredero de la corona aún respira, ignorante de su Linaje, sirviendo como un simple soldado en las heladas trincheras del Fuerte del Sol Poniente. Debes encontrar antes de que los Sabuesos Negros de Luscindo lo hagan. Solo ella conoce el secreto del acero capaz de herir a los Ascendidos.\n\n\n\n",
+        "Temporal": "",
+        "Los Dioses del Mewing en Español Castellano": ""
+    },
+    "groupNotesStickers": {
+        "Error 418": [
+            {
+                "id": "stk_1781123758453_311",
+                "emoji": "🗡️",
+                "x": 77.15170085418262,
+                "y": 10.524587128573232,
+                "rotate": 15.83913176992948,
+                "scale": 1.061333345968684
+            },
+            {
+                "id": "stk_1781177606222_828",
+                "emoji": "🛡️",
+                "x": 8.60914631791127,
+                "y": 59.27994769093867,
+                "rotate": -2.4785780251894316,
+                "scale": 1.2067563712270646
+            }
+        ],
+        "Los muertos borrachos de la Junta de Andalucía": [
+            {
+                "id": "stk_1781888932779_61",
+                "emoji": "📜",
+                "x": -3.8736302927319235,
+                "y": 2.823912976352812,
+                "rotate": 15.275776713265103,
+                "scale": 1.6863772865626623
+            }
+        ],
+        "Temporal": [
+            {
+                "id": "stk_1793618616615_633",
+                "emoji": "🔥",
+                "x": 21.0027492482551,
+                "y": 17.757229661844978,
+                "rotate": -14.654537622219124,
+                "scale": 1.3345735476615235
+            }
+        ],
+        "Los Dioses del Mewing en Español Castellano": []
+    },
+    "initiatives": {},
+    "boss": {
+        "name": "Azrrael",
+        "hp": 100,
+        "maxHp": 100,
+        "image": "49b.jpg",
+        "isVisible": false,
+        "x": 83.50866054372936,
+        "y": 15.110741377419709
+    },
+    "mapConfigs": {
+        "mapa_cesped.png": {
+            "blockedCells": [
+                "14,6",
+                "14,7",
+                "15,7",
+                "15,8",
+                "15,9",
+                "15,10",
+                "14,10",
+                "13,10",
+                "12,10",
+                "11,10",
+                "11,9",
+                "6,7",
+                "7,7",
+                "8,7",
+                "9,7",
+                "10,7",
+                "10,8",
+                "8,9",
+                "8,10"
+            ],
+            "cols": 20,
+            "rows": 20
+        },
+        "mapa_taberna.webp": {
+            "cols": 20,
+            "rows": 20,
+            "showGrid": false,
+            "snapToGrid": true
+        }
+    }
+}

@@ -1,0 +1,10 @@
+1- Arrancar todo con: arrancar_servidor.bat
+   (Inicia Servidor D&D en localhost:5174 + Tunel Cloudflare)
+
+2- Copiar el enlace HTTPS que aparece en la ventana "Tunel Cloudflare":
+   https://xxxx.trycloudflare.com
+
+3- Compartir ese enlace con los jugadores y jugar.
+
+ENLACE LOCAL (DM):
+http://localhost:5174

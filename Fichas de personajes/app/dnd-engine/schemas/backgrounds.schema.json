@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Background",
+  "type": "object",
+  "required": ["id", "name", "ruleset"],
+  "properties": {
+    "id": { "type": "string" },
+    "ruleset": { "type": "string", "enum": ["2014", "2024"] },
+    "name": {
+      "type": "object",
+      "required": ["es", "en"],
+      "properties": {
+        "es": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "description": {
+      "type": "object",
+      "properties": {
+        "es": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "allowed_ability_increases": {
+      "type": "array",
+      "items": { "type": "string", "enum": ["STR", "DEX", "CON", "INT", "WIS", "CHA"] },
+      "description": "3 eligible abilities to increase (+2/+1 or +1/+1/+1) in 2024"
+    },
+    "granted_origin_feat_id": {
+      "type": "string",
+      "description": "Origin feat granted at level 1 in 2024"
+    },
+    "skill_proficiencies": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "tool_proficiencies": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "starting_equipment": {
+      "type": "object",
+      "properties": {
+        "option_a": { "type": "array" },
+        "option_b_gp": { "type": "integer" }
+      }
+    },
+    "feature_2014": {
+      "type": "object",
+      "description": "Narrative/utility background feature in 2014 ruleset"
+    }
+  }
+}
+

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "cleave",
+    "name": { "es": "Hendedura (Cleave)", "en": "Cleave" },
+    "description": {
+      "es": "Si golpeas a una criatura con un ataque de arma cuerpo a cuerpo, puedes realizar un segundo ataque cuerpo a cuerpo con el arma contra una criatura diferente que esté a 5 pies de la primera y dentro de tu alcance. En caso de impacto, el objetivo recibe el daño del arma, pero no añades tu modificador de característica al daño (a menos que dicho modificador sea negativo). Puedes hacer este ataque adicional solo una vez por turno.",
+      "en": "If you hit a creature with a melee weapon attack, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a hit, the second creature takes the weapon's damage, but don't add your ability modifier to that damage unless that modifier is negative. You can make this extra attack only once per turn."
+    },
+    "mechanical_summary": {
+      "es": "Ataque extra a objetivo adyacente (sin mod de atributo al daño), 1 vez/turno.",
+      "en": "Extra attack against adjacent target (no ability mod to damage), 1/turn."
+    },
+    "weapons_eligible": ["greataxe", "halberd"]
+  },
+  {
+    "id": "graze",
+    "name": { "es": "Rozar (Graze)", "en": "Graze" },
+    "description": {
+      "es": "Si fallas una tirada de ataque con esta arma cuerpo a cuerpo contra una criatura, aun así infliges daño a esa criatura igual al modificador de característica que utilizaste para la tirada de ataque. Este daño es del mismo tipo que inflige el arma y no se puede incrementar de ninguna forma ni provocar efectos adicionales por impacto.",
+      "en": "If your weapon attack misses a creature, that creature still takes damage equal to the ability modifier you used with the weapon. This damage is of the same type the weapon deals, and this damage can't be increased in any way or trigger other effects."
+    },
+    "mechanical_summary": {
+      "es": "Inflige daño igual al modificador de atributo aunque falles el ataque.",
+      "en": "Deals ability modifier damage even on a missed attack."
+    },
+    "weapons_eligible": ["glaive", "greatsword"]
+  },
+  {
+    "id": "nick",
+    "name": { "es": "Tajo Veloz (Nick)", "en": "Nick" },
+    "description": {
+      "es": "Cuando realizas el ataque adicional de la propiedad Ligera (Light), puedes realizarlo como parte de la acción de Atacar en lugar de como una acción adicional. Puedes hacer este ataque extra solo una vez por turno.",
+      "en": "When you make the extra attack granted by the Light weapon property, you can make it as part of the Attack action instead of using a Bonus Action. You can make this extra attack only once per turn."
+    },
+    "mechanical_summary": {
+      "es": "El ataque de arma secundaria ligera no consume Acción Adicional.",
+      "en": "Light off-hand extra attack is part of Attack action, freeing Bonus Action."
+    },
+    "weapons_eligible": ["dagger", "light_crossbow", "scimitar", "sickle"]
+  },
+  {
+    "id": "push",
+    "name": { "es": "Empujar (Push)", "en": "Push" },
+    "description": {
+      "es": "Si golpeas a una criatura con esta arma, puedes empujar a la criatura hasta 10 pies en línea recta lejos de ti si es de tamaño Grande o menor.",
+      "en": "If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from you if it is Large or smaller."
+    },
+    "mechanical_summary": {
+      "es": "Empuja al objetivo hasta 10 pies de distancia directa (tamaño Grande o menor).",
+      "en": "Pushes target up to 10 feet straight away (Large or smaller)."
+    },
+    "weapons_eligible": ["greatclub", "heavy_crossbow", "pike", "warhammer"]
+  },
+  {
+    "id": "sap",
+    "name": { "es": "Minar (Sap)", "en": "Sap" },
+    "description": {
+      "es": "Si golpeas a una criatura con esta arma, esa criatura tiene Desventaja en su siguiente tirada de ataque antes del inicio de tu próximo turno.",
+      "en": "If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn."
+    },
+    "mechanical_summary": {
+      "es": "Desventaja en la siguiente tirada de ataque del objetivo.",
+      "en": "Target has Disadvantage on its next attack roll."
+    },
+    "weapons_eligible": ["flail", "morningstar", "mace", "spear"]
+  },
+  {
+    "id": "slow",
+    "name": { "es": "Ralentizar (Slow)", "en": "Slow" },
+    "description": {
+      "es": "Si golpeas a una criatura e infliges daño con esta arma, reduces su velocidad en 10 pies hasta el inicio de tu próximo turno. Si golpeas a la criatura más de una vez con un arma que tenga esta propiedad en el mismo turno, la reducción de velocidad no se acumula.",
+      "en": "If you hit a creature and deal damage, you can reduce its speed by 10 feet until the start of your next turn. If you hit the creature more than once on your turn with this property, the speed reduction doesn't stack."
+    },
+    "mechanical_summary": {
+      "es": "Reduce la velocidad del objetivo en 10 pies (no acumulable).",
+      "en": "Reduces target speed by 10 feet until your next turn."
+    },
+    "weapons_eligible": ["club", "javelin", "longbow", "musket", "shortbow", "sling", "whip"]
+  },
+  {
+    "id": "topple",
+    "name": { "es": "Derribar (Topple)", "en": "Topple" },
+    "description": {
+      "es": "Si golpeas a una criatura con esta arma, puedes obligarla a realizar una tirada de salvación de Constitución (CD = 8 + tu bonificador de competencia + el modificador de característica usado para el ataque). Si falla, la criatura cae en estado Derribado (Prone).",
+      "en": "If you hit a creature with this weapon, you can force it to make a Constitution saving throw (DC = 8 + your Proficiency Bonus + the ability modifier used for the attack). On a failed save, the creature has the Prone condition."
+    },
+    "mechanical_summary": {
+      "es": "Tirada de salvación de CON o cae Derribado (Prone).",
+      "en": "CON saving throw or falls Prone."
+    },
+    "weapons_eligible": ["battleaxe", "lance", "maul", "trident"]
+  },
+  {
+    "id": "vex",
+    "name": { "es": "Acosar (Vex)", "en": "Vex" },
+    "description": {
+      "es": "Si golpeas a una criatura e infliges daño con esta arma, obtienes Ventaja en tu siguiente tirada de ataque contra esa misma criatura antes del final de tu próximo turno.",
+      "en": "If you hit a creature and deal damage with this weapon, you have Advantage on your next attack roll against that creature before the end of your next turn."
+    },
+    "mechanical_summary": {
+      "es": "Ventaja en tu siguiente tirada de ataque contra el mismo objetivo.",
+      "en": "Advantage on your next attack roll against that creature."
+    },
+    "weapons_eligible": ["blowgun", "dart", "hand_crossbow", "handaxe", "rapier", "shortsword"]
+  }
+]
+

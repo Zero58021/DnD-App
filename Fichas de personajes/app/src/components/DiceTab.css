@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+.dice-tab-container {
+  --bg-color-1: #1a0b2e;
+  --bg-color-2: #3a1c71;
+  --bg-color-3: #d76d77;
+  --bg-color-4: #ffaf7b;
+  --accent-cyan: #00ffcc;
+  --accent-cyan-dim: #0088aa;
+  --accent-gold: #ffbe0b;
+  --accent-pink: #ff007f;
+  --danger: #ff0055;
+  --success: #00ff55;
+  
+  --panel-bg: rgba(16, 9, 32, 0.88);
+  --panel-border: 3px solid var(--accent-cyan);
+  
+  font-family: 'Press Start 2P', monospace;
+  color: #ffffff;
+  background: linear-gradient(-45deg, var(--bg-color-1), var(--bg-color-2), var(--bg-color-3), var(--bg-color-4));
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  min-height: 82vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  user-select: none;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  border: 3px solid rgba(0, 255, 204, 0.4);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), inset 0 0 40px rgba(0, 0, 0, 0.5);
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.dice-tab-container .game-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  max-width: 1100px;
+  gap: 1.25rem;
+}
+
+/* Paneles Estilo Retro Pixel */
+.pixel-panel {
+  background: var(--panel-bg);
+  border: var(--panel-border);
+  box-shadow: 
+    4px 4px 0px rgba(0, 0, 0, 0.7),
+    inset 2px 2px 0px rgba(255, 255, 255, 0.15),
+    inset -2px -2px 0px rgba(0, 0, 0, 0.4);
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+}
+
+/* Botones Estilo Retro Pixel Arcade */
+.pixel-btn {
+  font-family: 'Press Start 2P', monospace;
+  color: #000;
+  border: 3px solid #ffffff;
+  box-shadow: 3px 3px 0px #000000;
+  transition: transform 0.1s, box-shadow 0.1s;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.pixel-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px #000000;
+}
+
+.pixel-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #000000;
+}
+
+.pixel-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.dice-mode-btn-active {
+  background: var(--accent-cyan);
+  color: #000000;
+  border: 3px solid #ffffff;
+  box-shadow: 3px 3px 0px #000000, 0 0 15px rgba(0, 255, 204, 0.5);
+}
+
+.dice-mode-btn-active:hover {
+  background: #33ffdd;
+  box-shadow: 5px 5px 0px #000000, 0 0 18px rgba(0, 255, 204, 0.65);
+}
+
+.dice-mode-btn-inactive {
+  background: rgba(16, 9, 32, 0.88);
+  color: #d8d4e8;
+  border: 3px solid #553377;
+  box-shadow: 3px 3px 0px #000000;
+}
+
+.dice-mode-btn-inactive:hover {
+  border-color: var(--accent-cyan);
+  color: var(--accent-cyan);
+  box-shadow: 5px 5px 0px #000000;
+}
+
+/* Animaciones */
+@keyframes shake {
+  0% { transform: translate(1px, 1px) rotate(0deg); }
+  10% { transform: translate(-1px, -2px) rotate(-1deg); }
+  20% { transform: translate(-3px, 0px) rotate(1deg); }
+  30% { transform: translate(3px, 2px) rotate(0deg); }
+  40% { transform: translate(1px, -1px) rotate(1deg); }
+  50% { transform: translate(-1px, 2px) rotate(-1deg); }
+  60% { transform: translate(-3px, 1px) rotate(0deg); }
+  70% { transform: translate(3px, 1px) rotate(-1deg); }
+  80% { transform: translate(-1px, -1px) rotate(1deg); }
+  90% { transform: translate(1px, 2px) rotate(0deg); }
+  100% { transform: translate(1px, -2px) rotate(-1deg); }
+}
+
+.shake {
+  animation: shake 0.5s;
+  animation-iteration-count: 1;
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.5); opacity: 0; }
+  70% { transform: scale(1.1); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.pop-in {
+  animation: popIn 0.3s ease-out forwards;
+}

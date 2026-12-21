@@ -1,0 +1,803 @@
+{
+  "Dados azulitos": {
+    "thumbnail": "/Dados pa jugar/Dados generales/Dados azulitos.png",
+    "faces": {
+      "d10": {
+        "1": "/Dados pa jugar/Dados azulitos/d10/dadosazules__1.png",
+        "2": "/Dados pa jugar/Dados azulitos/d10/dadosazules__2.png",
+        "3": "/Dados pa jugar/Dados azulitos/d10/dadosazules__3.png",
+        "4": "/Dados pa jugar/Dados azulitos/d10/dadosazules__4.png",
+        "5": "/Dados pa jugar/Dados azulitos/d10/dadosazules__5.png",
+        "6": "/Dados pa jugar/Dados azulitos/d10/dadosazules__6.png",
+        "7": "/Dados pa jugar/Dados azulitos/d10/dadosazules__7.png",
+        "8": "/Dados pa jugar/Dados azulitos/d10/dadosazules__8.png",
+        "9": "/Dados pa jugar/Dados azulitos/d10/dadosazules__9.png",
+        "10": "/Dados pa jugar/Dados azulitos/d10/dadosazules__10.png"
+      },
+      "d100": {
+        "1": "/Dados pa jugar/Dados azulitos/d100/dadosazules__1.png",
+        "2": "/Dados pa jugar/Dados azulitos/d100/dadosazules__2.png",
+        "3": "/Dados pa jugar/Dados azulitos/d100/dadosazules__3.png",
+        "4": "/Dados pa jugar/Dados azulitos/d100/dadosazules__4.png",
+        "5": "/Dados pa jugar/Dados azulitos/d100/dadosazules__5.png",
+        "6": "/Dados pa jugar/Dados azulitos/d100/dadosazules__6.png",
+        "7": "/Dados pa jugar/Dados azulitos/d100/dadosazules__7.png",
+        "8": "/Dados pa jugar/Dados azulitos/d100/dadosazules__8.png",
+        "9": "/Dados pa jugar/Dados azulitos/d100/dadosazules__9.png",
+        "10": "/Dados pa jugar/Dados azulitos/d100/dadosazules__10.png"
+      },
+      "d12": {
+        "1": "/Dados pa jugar/Dados azulitos/d12/dadosazules__1.png",
+        "2": "/Dados pa jugar/Dados azulitos/d12/dadosazules__2.png",
+        "3": "/Dados pa jugar/Dados azulitos/d12/dadosazules__3.png",
+        "4": "/Dados pa jugar/Dados azulitos/d12/dadosazules__4.png",
+        "5": "/Dados pa jugar/Dados azulitos/d12/dadosazules__5.png",
+        "6": "/Dados pa jugar/Dados azulitos/d12/dadosazules__6.png",
+        "7": "/Dados pa jugar/Dados azulitos/d12/dadosazules__7.png",
+        "8": "/Dados pa jugar/Dados azulitos/d12/dadosazules__8.png",
+        "9": "/Dados pa jugar/Dados azulitos/d12/dadosazules__9.png",
+        "10": "/Dados pa jugar/Dados azulitos/d12/dadosazules__10.png",
+        "11": "/Dados pa jugar/Dados azulitos/d12/dadosazules__11.png",
+        "12": "/Dados pa jugar/Dados azulitos/d12/dadosazules__12.png"
+      },
+      "d20": {
+        "1": "/Dados pa jugar/Dados azulitos/d20/dadosazules__1.png",
+        "2": "/Dados pa jugar/Dados azulitos/d20/dadosazules__2.png",
+        "3": "/Dados pa jugar/Dados azulitos/d20/dadosazules__3.png",
+        "4": "/Dados pa jugar/Dados azulitos/d20/dadosazules__4.png",
+        "5": "/Dados pa jugar/Dados azulitos/d20/dadosazules__5.png",
+        "6": "/Dados pa jugar/Dados azulitos/d20/dadosazules__6.png",
+        "7": "/Dados pa jugar/Dados azulitos/d20/dadosazules__7.png",
+        "8": "/Dados pa jugar/Dados azulitos/d20/dadosazules__8.png",
+        "9": "/Dados pa jugar/Dados azulitos/d20/dadosazules__9.png",
+        "10": "/Dados pa jugar/Dados azulitos/d20/dadosazules__10.png",
+        "11": "/Dados pa jugar/Dados azulitos/d20/dadosazules__11.png",
+        "12": "/Dados pa jugar/Dados azulitos/d20/dadosazules__12.png",
+        "13": "/Dados pa jugar/Dados azulitos/d20/dadosazules__13.png",
+        "14": "/Dados pa jugar/Dados azulitos/d20/dadosazules__14.png",
+        "15": "/Dados pa jugar/Dados azulitos/d20/dadosazules__15.png",
+        "16": "/Dados pa jugar/Dados azulitos/d20/dadosazules__16.png",
+        "17": "/Dados pa jugar/Dados azulitos/d20/dadosazules__17.png",
+        "18": "/Dados pa jugar/Dados azulitos/d20/dadosazules__18.png",
+        "19": "/Dados pa jugar/Dados azulitos/d20/dadosazules__19.png",
+        "20": "/Dados pa jugar/Dados azulitos/d20/dadosazules__20.png"
+      },
+      "d4": {
+        "1": "/Dados pa jugar/Dados azulitos/d4/dadosazules__1.png",
+        "2": "/Dados pa jugar/Dados azulitos/d4/dadosazules__2.png",
+        "3": "/Dados pa jugar/Dados azulitos/d4/dadosazules__3.png",
+        "4": "/Dados pa jugar/Dados azulitos/d4/dadosazules__4.png"
+      },
+      "d6": {
+        "1": "/Dados pa jugar/Dados azulitos/d6/dadosazules__1.png",
+        "2": "/Dados pa jugar/Dados azulitos/d6/dadosazules__2.png",
+        "3": "/Dados pa jugar/Dados azulitos/d6/dadosazules__3.png",
+        "4": "/Dados pa jugar/Dados azulitos/d6/dadosazules__4.png",
+        "5": "/Dados pa jugar/Dados azulitos/d6/dadosazules__5.png",
+        "6": "/Dados pa jugar/Dados azulitos/d6/dadosazules__6.png"
+      },
+      "d8": {
+        "1": "/Dados pa jugar/Dados azulitos/d8/dadosazules__1.png",
+        "2": "/Dados pa jugar/Dados azulitos/d8/dadosazules__2.png",
+        "3": "/Dados pa jugar/Dados azulitos/d8/dadosazules__3.png",
+        "4": "/Dados pa jugar/Dados azulitos/d8/dadosazules__4.png",
+        "5": "/Dados pa jugar/Dados azulitos/d8/dadosazules__5.png",
+        "6": "/Dados pa jugar/Dados azulitos/d8/dadosazules__6.png",
+        "7": "/Dados pa jugar/Dados azulitos/d8/dadosazules__7.png",
+        "8": "/Dados pa jugar/Dados azulitos/d8/dadosazules__8.png"
+      }
+    }
+  },
+  "Dados brillantes": {
+    "thumbnail": "/Dados pa jugar/Dados generales/Dados brillantes.png",
+    "faces": {
+      "d10": {
+        "1": "/Dados pa jugar/Dados brillantes/d10/dadosbrillantes__1.png",
+        "2": "/Dados pa jugar/Dados brillantes/d10/dadosbrillantes__2.png",
+        "3": "/Dados pa jugar/Dados brillantes/d10/dadosbrillantes__3.png",
+        "4": "/Dados pa jugar/Dados brillantes/d10/dadosbrillantes__4.png",
+        "5": "/Dados pa jugar/Dados brillantes/d10/dadosbrillantes__5.png",
+        "6": "/Dados pa jugar/Dados brillantes/d10/dadosbrillantes__6.png",
+        "7": "/Dados pa jugar/Dados brillantes/d10/dadosbrillantes__7.png",
+        "8": "/Dados pa jugar/Dados brillantes/d10/dadosbrillantes__8.png",
+        "9": "/Dados pa jugar/Dados brillantes/d10/dadosbrillantes__9.png",
+        "10": "/Dados pa jugar/Dados brillantes/d10/dadosbrillantes__10.png"
+      },
+      "d100": {
+        "1": "/Dados pa jugar/Dados brillantes/d100/dadosbrillantes__1.png",
+        "2": "/Dados pa jugar/Dados brillantes/d100/dadosbrillantes__2.png",
+        "3": "/Dados pa jugar/Dados brillantes/d100/dadosbrillantes__3.png",
+        "4": "/Dados pa jugar/Dados brillantes/d100/dadosbrillantes__4.png",
+        "5": "/Dados pa jugar/Dados brillantes/d100/dadosbrillantes__5.png",
+        "6": "/Dados pa jugar/Dados brillantes/d100/dadosbrillantes__6.png",
+        "7": "/Dados pa jugar/Dados brillantes/d100/dadosbrillantes__7.png",
+        "8": "/Dados pa jugar/Dados brillantes/d100/dadosbrillantes__8.png",
+        "9": "/Dados pa jugar/Dados brillantes/d100/dadosbrillantes__9.png",
+        "10": "/Dados pa jugar/Dados brillantes/d100/dadosbrillantes__10.png"
+      },
+      "d12": {
+        "1": "/Dados pa jugar/Dados brillantes/d12/dadosbrillantes__1.png",
+        "2": "/Dados pa jugar/Dados brillantes/d12/dadosbrillantes__2.png",
+        "3": "/Dados pa jugar/Dados brillantes/d12/dadosbrillantes__3.png",
+        "4": "/Dados pa jugar/Dados brillantes/d12/dadosbrillantes__4.png",
+        "5": "/Dados pa jugar/Dados brillantes/d12/dadosbrillantes__5.png",
+        "6": "/Dados pa jugar/Dados brillantes/d12/dadosbrillantes__6.png",
+        "7": "/Dados pa jugar/Dados brillantes/d12/dadosbrillantes__7.png",
+        "8": "/Dados pa jugar/Dados brillantes/d12/dadosbrillantes__8.png",
+        "9": "/Dados pa jugar/Dados brillantes/d12/dadosbrillantes__9.png",
+        "10": "/Dados pa jugar/Dados brillantes/d12/dadosbrillantes__10.png",
+        "11": "/Dados pa jugar/Dados brillantes/d12/dadosbrillantes__11.png",
+        "12": "/Dados pa jugar/Dados brillantes/d12/dadosbrillantes__12.png"
+      },
+      "d20": {
+        "1": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__1.png",
+        "2": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__2.png",
+        "3": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__3.png",
+        "4": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__4.png",
+        "5": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__5.png",
+        "6": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__6.png",
+        "7": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__7.png",
+        "8": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__8.png",
+        "9": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__9.png",
+        "10": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__10.png",
+        "11": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__11.png",
+        "12": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__12.png",
+        "13": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__13.png",
+        "14": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__14.png",
+        "15": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__15.png",
+        "16": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__16.png",
+        "17": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__17.png",
+        "18": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__18.png",
+        "19": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__19.png",
+        "20": "/Dados pa jugar/Dados brillantes/d20/dadosbrillantes__20.png"
+      },
+      "d4": {
+        "1": "/Dados pa jugar/Dados brillantes/d4/dadosbrillantes__1.png",
+        "2": "/Dados pa jugar/Dados brillantes/d4/dadosbrillantes__2.png",
+        "3": "/Dados pa jugar/Dados brillantes/d4/dadosbrillantes__3.png",
+        "4": "/Dados pa jugar/Dados brillantes/d4/dadosbrillantes__4.png"
+      },
+      "d6": {
+        "1": "/Dados pa jugar/Dados brillantes/d6/dadosbrillantes__1.png",
+        "2": "/Dados pa jugar/Dados brillantes/d6/dadosbrillantes__2.png",
+        "3": "/Dados pa jugar/Dados brillantes/d6/dadosbrillantes__3.png",
+        "4": "/Dados pa jugar/Dados brillantes/d6/dadosbrillantes__4.png",
+        "5": "/Dados pa jugar/Dados brillantes/d6/dadosbrillantes__5.png",
+        "6": "/Dados pa jugar/Dados brillantes/d6/dadosbrillantes__6.png"
+      },
+      "d8": {
+        "1": "/Dados pa jugar/Dados brillantes/d8/dadosbrillantes__1.png",
+        "2": "/Dados pa jugar/Dados brillantes/d8/dadosbrillantes__2.png",
+        "3": "/Dados pa jugar/Dados brillantes/d8/dadosbrillantes__3.png",
+        "4": "/Dados pa jugar/Dados brillantes/d8/dadosbrillantes__4.png",
+        "5": "/Dados pa jugar/Dados brillantes/d8/dadosbrillantes__5.png",
+        "6": "/Dados pa jugar/Dados brillantes/d8/dadosbrillantes__6.png",
+        "7": "/Dados pa jugar/Dados brillantes/d8/dadosbrillantes__7.png",
+        "8": "/Dados pa jugar/Dados brillantes/d8/dadosbrillantes__8.png"
+      }
+    }
+  },
+  "Dados cromados": {
+    "thumbnail": "/Dados pa jugar/Dados generales/Dados cromados.png",
+    "faces": {
+      "d10": {
+        "1": "/Dados pa jugar/Dados cromados/d10/dadoscromados__1.png",
+        "2": "/Dados pa jugar/Dados cromados/d10/dadoscromados__2.png",
+        "3": "/Dados pa jugar/Dados cromados/d10/dadoscromados__3.png",
+        "4": "/Dados pa jugar/Dados cromados/d10/dadoscromados__4.png",
+        "5": "/Dados pa jugar/Dados cromados/d10/dadoscromados__5.png",
+        "6": "/Dados pa jugar/Dados cromados/d10/dadoscromados__6.png",
+        "7": "/Dados pa jugar/Dados cromados/d10/dadoscromados__7.png",
+        "8": "/Dados pa jugar/Dados cromados/d10/dadoscromados__8.png",
+        "9": "/Dados pa jugar/Dados cromados/d10/dadoscromados__9.png",
+        "10": "/Dados pa jugar/Dados cromados/d10/dadoscromados__10.png"
+      },
+      "d100": {
+        "1": "/Dados pa jugar/Dados cromados/d100/dadoscromados__1.png",
+        "2": "/Dados pa jugar/Dados cromados/d100/dadoscromados__2.png",
+        "3": "/Dados pa jugar/Dados cromados/d100/dadoscromados__3.png",
+        "4": "/Dados pa jugar/Dados cromados/d100/dadoscromados__4.png",
+        "5": "/Dados pa jugar/Dados cromados/d100/dadoscromados__5.png",
+        "6": "/Dados pa jugar/Dados cromados/d100/dadoscromados__6.png",
+        "7": "/Dados pa jugar/Dados cromados/d100/dadoscromados__7.png",
+        "8": "/Dados pa jugar/Dados cromados/d100/dadoscromados__8.png",
+        "9": "/Dados pa jugar/Dados cromados/d100/dadoscromados__9.png",
+        "10": "/Dados pa jugar/Dados cromados/d100/dadoscromados__10.png"
+      },
+      "d12": {
+        "1": "/Dados pa jugar/Dados cromados/d12/dadoscromados__1.png",
+        "2": "/Dados pa jugar/Dados cromados/d12/dadoscromados__2.png",
+        "3": "/Dados pa jugar/Dados cromados/d12/dadoscromados__3.png",
+        "4": "/Dados pa jugar/Dados cromados/d12/dadoscromados__4.png",
+        "5": "/Dados pa jugar/Dados cromados/d12/dadoscromados__5.png",
+        "6": "/Dados pa jugar/Dados cromados/d12/dadoscromados__6.png",
+        "7": "/Dados pa jugar/Dados cromados/d12/dadoscromados__7.png",
+        "8": "/Dados pa jugar/Dados cromados/d12/dadoscromados__8.png",
+        "9": "/Dados pa jugar/Dados cromados/d12/dadoscromados__9.png",
+        "10": "/Dados pa jugar/Dados cromados/d12/dadoscromados__10.png",
+        "11": "/Dados pa jugar/Dados cromados/d12/dadoscromados__11.png",
+        "12": "/Dados pa jugar/Dados cromados/d12/dadoscromados__12.png"
+      },
+      "d20": {
+        "1": "/Dados pa jugar/Dados cromados/d20/dadoscromados__1.png",
+        "2": "/Dados pa jugar/Dados cromados/d20/dadoscromados__2.png",
+        "3": "/Dados pa jugar/Dados cromados/d20/dadoscromados__3.png",
+        "4": "/Dados pa jugar/Dados cromados/d20/dadoscromados__4.png",
+        "5": "/Dados pa jugar/Dados cromados/d20/dadoscromados__5.png",
+        "6": "/Dados pa jugar/Dados cromados/d20/dadoscromados__6.png",
+        "7": "/Dados pa jugar/Dados cromados/d20/dadoscromados__7.png",
+        "8": "/Dados pa jugar/Dados cromados/d20/dadoscromados__8.png",
+        "9": "/Dados pa jugar/Dados cromados/d20/dadoscromados__9.png",
+        "10": "/Dados pa jugar/Dados cromados/d20/dadoscromados__10.png",
+        "11": "/Dados pa jugar/Dados cromados/d20/dadoscromados__11.png",
+        "12": "/Dados pa jugar/Dados cromados/d20/dadoscromados__12.png",
+        "13": "/Dados pa jugar/Dados cromados/d20/dadoscromados__13.png",
+        "14": "/Dados pa jugar/Dados cromados/d20/dadoscromados__14.png",
+        "15": "/Dados pa jugar/Dados cromados/d20/dadoscromados__15.png",
+        "16": "/Dados pa jugar/Dados cromados/d20/dadoscromados__16.png",
+        "17": "/Dados pa jugar/Dados cromados/d20/dadoscromados__17.png",
+        "18": "/Dados pa jugar/Dados cromados/d20/dadoscromados__18.png",
+        "19": "/Dados pa jugar/Dados cromados/d20/dadoscromados__19.png",
+        "20": "/Dados pa jugar/Dados cromados/d20/dadoscromados__20.png"
+      },
+      "d4": {
+        "1": "/Dados pa jugar/Dados cromados/d4/dadoscromados__1.png",
+        "2": "/Dados pa jugar/Dados cromados/d4/dadoscromados__2.png",
+        "3": "/Dados pa jugar/Dados cromados/d4/dadoscromados__3.png",
+        "4": "/Dados pa jugar/Dados cromados/d4/dadoscromados__4.png"
+      },
+      "d6": {
+        "1": "/Dados pa jugar/Dados cromados/d6/dadoscromados__1.png",
+        "2": "/Dados pa jugar/Dados cromados/d6/dadoscromados__2.png",
+        "3": "/Dados pa jugar/Dados cromados/d6/dadoscromados__3.png",
+        "4": "/Dados pa jugar/Dados cromados/d6/dadoscromados__4.png",
+        "5": "/Dados pa jugar/Dados cromados/d6/dadoscromados__5.png",
+        "6": "/Dados pa jugar/Dados cromados/d6/dadoscromados__6.png"
+      },
+      "d8": {
+        "1": "/Dados pa jugar/Dados cromados/d8/dadoscromados__1.png",
+        "2": "/Dados pa jugar/Dados cromados/d8/dadoscromados__2.png",
+        "3": "/Dados pa jugar/Dados cromados/d8/dadoscromados__3.png",
+        "4": "/Dados pa jugar/Dados cromados/d8/dadoscromados__4.png",
+        "5": "/Dados pa jugar/Dados cromados/d8/dadoscromados__5.png",
+        "6": "/Dados pa jugar/Dados cromados/d8/dadoscromados__6.png",
+        "7": "/Dados pa jugar/Dados cromados/d8/dadoscromados__7.png",
+        "8": "/Dados pa jugar/Dados cromados/d8/dadoscromados__8.png"
+      }
+    }
+  },
+  "Dados de patitos": {
+    "thumbnail": "/Dados pa jugar/Dados generales/Dados de patitos.png",
+    "faces": {
+      "d10": {
+        "1": "/Dados pa jugar/Dados de patitos/d10/dadospatitos__1.png",
+        "2": "/Dados pa jugar/Dados de patitos/d10/dadospatitos__2.png",
+        "3": "/Dados pa jugar/Dados de patitos/d10/dadospatitos__3.png",
+        "4": "/Dados pa jugar/Dados de patitos/d10/dadospatitos__4.png",
+        "5": "/Dados pa jugar/Dados de patitos/d10/dadospatitos__5.png",
+        "6": "/Dados pa jugar/Dados de patitos/d10/dadospatitos__6.png",
+        "7": "/Dados pa jugar/Dados de patitos/d10/dadospatitos__7.png",
+        "8": "/Dados pa jugar/Dados de patitos/d10/dadospatitos__8.png",
+        "9": "/Dados pa jugar/Dados de patitos/d10/dadospatitos__9.png",
+        "10": "/Dados pa jugar/Dados de patitos/d10/dadospatitos__10.png"
+      },
+      "d100": {
+        "1": "/Dados pa jugar/Dados de patitos/d100/dadospatitos__1.png",
+        "2": "/Dados pa jugar/Dados de patitos/d100/dadospatitos__2.png",
+        "3": "/Dados pa jugar/Dados de patitos/d100/dadospatitos__3.png",
+        "4": "/Dados pa jugar/Dados de patitos/d100/dadospatitos__4.png",
+        "5": "/Dados pa jugar/Dados de patitos/d100/dadospatitos__5.png",
+        "6": "/Dados pa jugar/Dados de patitos/d100/dadospatitos__6.png",
+        "7": "/Dados pa jugar/Dados de patitos/d100/dadospatitos__7.png",
+        "8": "/Dados pa jugar/Dados de patitos/d100/dadospatitos__8.png",
+        "9": "/Dados pa jugar/Dados de patitos/d100/dadospatitos__9.png",
+        "10": "/Dados pa jugar/Dados de patitos/d100/dadospatitos__10.png"
+      },
+      "d12": {
+        "1": "/Dados pa jugar/Dados de patitos/d12/dadospatitos__1.png",
+        "2": "/Dados pa jugar/Dados de patitos/d12/dadospatitos__2.png",
+        "3": "/Dados pa jugar/Dados de patitos/d12/dadospatitos__3.png",
+        "4": "/Dados pa jugar/Dados de patitos/d12/dadospatitos__4.png",
+        "5": "/Dados pa jugar/Dados de patitos/d12/dadospatitos__5.png",
+        "6": "/Dados pa jugar/Dados de patitos/d12/dadospatitos__6.png",
+        "7": "/Dados pa jugar/Dados de patitos/d12/dadospatitos__7.png",
+        "8": "/Dados pa jugar/Dados de patitos/d12/dadospatitos__8.png",
+        "9": "/Dados pa jugar/Dados de patitos/d12/dadospatitos__9.png",
+        "10": "/Dados pa jugar/Dados de patitos/d12/dadospatitos__10.png",
+        "11": "/Dados pa jugar/Dados de patitos/d12/dadospatitos__11.png",
+        "12": "/Dados pa jugar/Dados de patitos/d12/dadospatitos__12.png"
+      },
+      "d20": {
+        "1": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__1.png",
+        "2": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__2.png",
+        "3": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__3.png",
+        "4": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__4.png",
+        "5": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__5.png",
+        "6": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__6.png",
+        "7": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__7.png",
+        "8": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__8.png",
+        "9": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__9.png",
+        "10": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__10.png",
+        "11": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__11.png",
+        "12": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__12.png",
+        "13": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__13.png",
+        "14": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__14.png",
+        "15": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__15.png",
+        "16": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__16.png",
+        "17": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__17.png",
+        "18": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__18.png",
+        "19": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__19.png",
+        "20": "/Dados pa jugar/Dados de patitos/d20/dadospatitos__20.png"
+      },
+      "d4": {
+        "1": "/Dados pa jugar/Dados de patitos/d4/dadospatitos__1.png",
+        "2": "/Dados pa jugar/Dados de patitos/d4/dadospatitos__2.png",
+        "3": "/Dados pa jugar/Dados de patitos/d4/dadospatitos__3.png",
+        "4": "/Dados pa jugar/Dados de patitos/d4/dadospatitos__4.png"
+      },
+      "d6": {
+        "1": "/Dados pa jugar/Dados de patitos/d6/dadospatitos__1.png",
+        "2": "/Dados pa jugar/Dados de patitos/d6/dadospatitos__2.png",
+        "3": "/Dados pa jugar/Dados de patitos/d6/dadospatitos__3.png",
+        "4": "/Dados pa jugar/Dados de patitos/d6/dadospatitos__4.png",
+        "5": "/Dados pa jugar/Dados de patitos/d6/dadospatitos__5.png",
+        "6": "/Dados pa jugar/Dados de patitos/d6/dadospatitos__6.png"
+      },
+      "d8": {
+        "1": "/Dados pa jugar/Dados de patitos/d8/dadospatitos__1.png",
+        "2": "/Dados pa jugar/Dados de patitos/d8/dadospatitos__2.png",
+        "3": "/Dados pa jugar/Dados de patitos/d8/dadospatitos__3.png",
+        "4": "/Dados pa jugar/Dados de patitos/d8/dadospatitos__4.png",
+        "5": "/Dados pa jugar/Dados de patitos/d8/dadospatitos__5.png",
+        "6": "/Dados pa jugar/Dados de patitos/d8/dadospatitos__6.png",
+        "7": "/Dados pa jugar/Dados de patitos/d8/dadospatitos__7.png",
+        "8": "/Dados pa jugar/Dados de patitos/d8/dadospatitos__8.png"
+      }
+    }
+  },
+  "Dados marrones": {
+    "thumbnail": "/Dados pa jugar/Dados generales/Dados marrones.png",
+    "faces": {
+      "d10": {
+        "1": "/Dados pa jugar/Dados marrones/d10/dadosmarrones__1.png",
+        "2": "/Dados pa jugar/Dados marrones/d10/dadosmarrones__2.png",
+        "3": "/Dados pa jugar/Dados marrones/d10/dadosmarrones__3.png",
+        "4": "/Dados pa jugar/Dados marrones/d10/dadosmarrones__4.png",
+        "5": "/Dados pa jugar/Dados marrones/d10/dadosmarrones__5.png",
+        "6": "/Dados pa jugar/Dados marrones/d10/dadosmarrones__6.png",
+        "7": "/Dados pa jugar/Dados marrones/d10/dadosmarrones__7.png",
+        "8": "/Dados pa jugar/Dados marrones/d10/dadosmarrones__8.png",
+        "9": "/Dados pa jugar/Dados marrones/d10/dadosmarrones__9.png",
+        "10": "/Dados pa jugar/Dados marrones/d10/dadosmarrones__10.png"
+      },
+      "d100": {
+        "1": "/Dados pa jugar/Dados marrones/d100/dadosmarrones__1.png",
+        "2": "/Dados pa jugar/Dados marrones/d100/dadosmarrones__2.png",
+        "3": "/Dados pa jugar/Dados marrones/d100/dadosmarrones__3.png",
+        "4": "/Dados pa jugar/Dados marrones/d100/dadosmarrones__4.png",
+        "5": "/Dados pa jugar/Dados marrones/d100/dadosmarrones__5.png",
+        "6": "/Dados pa jugar/Dados marrones/d100/dadosmarrones__6.png",
+        "7": "/Dados pa jugar/Dados marrones/d100/dadosmarrones__7.png",
+        "8": "/Dados pa jugar/Dados marrones/d100/dadosmarrones__8.png",
+        "9": "/Dados pa jugar/Dados marrones/d100/dadosmarrones__9.png",
+        "10": "/Dados pa jugar/Dados marrones/d100/dadosmarrones__10.png"
+      },
+      "d12": {
+        "1": "/Dados pa jugar/Dados marrones/d12/dadosmarrones__1.png",
+        "2": "/Dados pa jugar/Dados marrones/d12/dadosmarrones__2.png",
+        "3": "/Dados pa jugar/Dados marrones/d12/dadosmarrones__3.png",
+        "4": "/Dados pa jugar/Dados marrones/d12/dadosmarrones__4.png",
+        "5": "/Dados pa jugar/Dados marrones/d12/dadosmarrones__5.png",
+        "6": "/Dados pa jugar/Dados marrones/d12/dadosmarrones__6.png",
+        "7": "/Dados pa jugar/Dados marrones/d12/dadosmarrones__7.png",
+        "8": "/Dados pa jugar/Dados marrones/d12/dadosmarrones__8.png",
+        "9": "/Dados pa jugar/Dados marrones/d12/dadosmarrones__9.png",
+        "10": "/Dados pa jugar/Dados marrones/d12/dadosmarrones__10.png",
+        "11": "/Dados pa jugar/Dados marrones/d12/dadosmarrones__11.png",
+        "12": "/Dados pa jugar/Dados marrones/d12/dadosmarrones__12.png"
+      },
+      "d20": {
+        "1": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__1.png",
+        "2": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__2.png",
+        "3": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__3.png",
+        "4": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__4.png",
+        "5": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__5.png",
+        "6": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__6.png",
+        "7": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__7.png",
+        "8": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__8.png",
+        "9": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__9.png",
+        "10": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__10.png",
+        "11": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__11.png",
+        "12": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__12.png",
+        "13": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__13.png",
+        "14": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__14.png",
+        "15": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__15.png",
+        "16": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__16.png",
+        "17": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__17.png",
+        "18": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__18.png",
+        "19": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__19.png",
+        "20": "/Dados pa jugar/Dados marrones/d20/dadosmarrones__20.png"
+      },
+      "d4": {
+        "1": "/Dados pa jugar/Dados marrones/d4/dadosmarrones__1.png",
+        "2": "/Dados pa jugar/Dados marrones/d4/dadosmarrones__2.png",
+        "3": "/Dados pa jugar/Dados marrones/d4/dadosmarrones__3.png",
+        "4": "/Dados pa jugar/Dados marrones/d4/dadosmarrones__4.png"
+      },
+      "d6": {
+        "1": "/Dados pa jugar/Dados marrones/d6/dadosmarrones__1.png",
+        "2": "/Dados pa jugar/Dados marrones/d6/dadosmarrones__2.png",
+        "3": "/Dados pa jugar/Dados marrones/d6/dadosmarrones__3.png",
+        "4": "/Dados pa jugar/Dados marrones/d6/dadosmarrones__4.png",
+        "5": "/Dados pa jugar/Dados marrones/d6/dadosmarrones__5.png",
+        "6": "/Dados pa jugar/Dados marrones/d6/dadosmarrones__6.png"
+      },
+      "d8": {
+        "1": "/Dados pa jugar/Dados marrones/d8/dadosmarrones__1.png",
+        "2": "/Dados pa jugar/Dados marrones/d8/dadosmarrones__2.png",
+        "3": "/Dados pa jugar/Dados marrones/d8/dadosmarrones__3.png",
+        "4": "/Dados pa jugar/Dados marrones/d8/dadosmarrones__4.png",
+        "5": "/Dados pa jugar/Dados marrones/d8/dadosmarrones__5.png",
+        "6": "/Dados pa jugar/Dados marrones/d8/dadosmarrones__6.png",
+        "7": "/Dados pa jugar/Dados marrones/d8/dadosmarrones__7.png",
+        "8": "/Dados pa jugar/Dados marrones/d8/dadosmarrones__8.png"
+      }
+    }
+  },
+  "Dados morados": {
+    "thumbnail": "/Dados pa jugar/Dados generales/Dados morados.png",
+    "faces": {
+      "d10": {
+        "1": "/Dados pa jugar/Dados morados/d10/dadosmorados__1.png",
+        "2": "/Dados pa jugar/Dados morados/d10/dadosmorados__2.png",
+        "3": "/Dados pa jugar/Dados morados/d10/dadosmorados__3.png",
+        "4": "/Dados pa jugar/Dados morados/d10/dadosmorados__4.png",
+        "5": "/Dados pa jugar/Dados morados/d10/dadosmorados__5.png",
+        "6": "/Dados pa jugar/Dados morados/d10/dadosmorados__6.png",
+        "7": "/Dados pa jugar/Dados morados/d10/dadosmorados__7.png",
+        "8": "/Dados pa jugar/Dados morados/d10/dadosmorados__8.png",
+        "9": "/Dados pa jugar/Dados morados/d10/dadosmorados__9.png",
+        "10": "/Dados pa jugar/Dados morados/d10/dadosmorados__10.png"
+      },
+      "d100": {
+        "1": "/Dados pa jugar/Dados morados/d100/dadosmorados__1.png",
+        "2": "/Dados pa jugar/Dados morados/d100/dadosmorados__2.png",
+        "3": "/Dados pa jugar/Dados morados/d100/dadosmorados__3.png",
+        "4": "/Dados pa jugar/Dados morados/d100/dadosmorados__4.png",
+        "5": "/Dados pa jugar/Dados morados/d100/dadosmorados__5.png",
+        "6": "/Dados pa jugar/Dados morados/d100/dadosmorados__6.png",
+        "7": "/Dados pa jugar/Dados morados/d100/dadosmorados__7.png",
+        "8": "/Dados pa jugar/Dados morados/d100/dadosmorados__8.png",
+        "9": "/Dados pa jugar/Dados morados/d100/dadosmorados__9.png",
+        "10": "/Dados pa jugar/Dados morados/d100/dadosmorados__10.png"
+      },
+      "d12": {
+        "1": "/Dados pa jugar/Dados morados/d12/dadosmorados__1.png",
+        "2": "/Dados pa jugar/Dados morados/d12/dadosmorados__2.png",
+        "3": "/Dados pa jugar/Dados morados/d12/dadosmorados__3.png",
+        "4": "/Dados pa jugar/Dados morados/d12/dadosmorados__4.png",
+        "5": "/Dados pa jugar/Dados morados/d12/dadosmorados__5.png",
+        "6": "/Dados pa jugar/Dados morados/d12/dadosmorados__6.png",
+        "7": "/Dados pa jugar/Dados morados/d12/dadosmorados__7.png",
+        "8": "/Dados pa jugar/Dados morados/d12/dadosmorados__8.png",
+        "9": "/Dados pa jugar/Dados morados/d12/dadosmorados__9.png",
+        "10": "/Dados pa jugar/Dados morados/d12/dadosmorados__10.png",
+        "11": "/Dados pa jugar/Dados morados/d12/dadosmorados__11.png",
+        "12": "/Dados pa jugar/Dados morados/d12/dadosmorados__12.png"
+      },
+      "d20": {
+        "1": "/Dados pa jugar/Dados morados/d20/dadosmorados__1.png",
+        "2": "/Dados pa jugar/Dados morados/d20/dadosmorados__2.png",
+        "3": "/Dados pa jugar/Dados morados/d20/dadosmorados__3.png",
+        "4": "/Dados pa jugar/Dados morados/d20/dadosmorados__4.png",
+        "5": "/Dados pa jugar/Dados morados/d20/dadosmorados__5.png",
+        "6": "/Dados pa jugar/Dados morados/d20/dadosmorados__6.png",
+        "7": "/Dados pa jugar/Dados morados/d20/dadosmorados__7.png",
+        "8": "/Dados pa jugar/Dados morados/d20/dadosmorados__8.png",
+        "9": "/Dados pa jugar/Dados morados/d20/dadosmorados__9.png",
+        "10": "/Dados pa jugar/Dados morados/d20/dadosmorados__10.png",
+        "11": "/Dados pa jugar/Dados morados/d20/dadosmorados__11.png",
+        "12": "/Dados pa jugar/Dados morados/d20/dadosmorados__12.png",
+        "13": "/Dados pa jugar/Dados morados/d20/dadosmorados__13.png",
+        "14": "/Dados pa jugar/Dados morados/d20/dadosmorados__14.png",
+        "15": "/Dados pa jugar/Dados morados/d20/dadosmorados__15.png",
+        "16": "/Dados pa jugar/Dados morados/d20/dadosmorados__16.png",
+        "17": "/Dados pa jugar/Dados morados/d20/dadosmorados__17.png",
+        "18": "/Dados pa jugar/Dados morados/d20/dadosmorados__18.png",
+        "19": "/Dados pa jugar/Dados morados/d20/dadosmorados__19.png",
+        "20": "/Dados pa jugar/Dados morados/d20/dadosmorados__20.png"
+      },
+      "d4": {
+        "1": "/Dados pa jugar/Dados morados/d4/dadosmorados__1.png",
+        "2": "/Dados pa jugar/Dados morados/d4/dadosmorados__2.png",
+        "3": "/Dados pa jugar/Dados morados/d4/dadosmorados__3.png",
+        "4": "/Dados pa jugar/Dados morados/d4/dadosmorados__4.png"
+      },
+      "d6": {
+        "1": "/Dados pa jugar/Dados morados/d6/dadosmorados__1.png",
+        "2": "/Dados pa jugar/Dados morados/d6/dadosmorados__2.png",
+        "3": "/Dados pa jugar/Dados morados/d6/dadosmorados__3.png",
+        "4": "/Dados pa jugar/Dados morados/d6/dadosmorados__4.png",
+        "5": "/Dados pa jugar/Dados morados/d6/dadosmorados__5.png",
+        "6": "/Dados pa jugar/Dados morados/d6/dadosmorados__6.png"
+      },
+      "d8": {
+        "1": "/Dados pa jugar/Dados morados/d8/dadosmorados__1.png",
+        "2": "/Dados pa jugar/Dados morados/d8/dadosmorados__2.png",
+        "3": "/Dados pa jugar/Dados morados/d8/dadosmorados__3.png",
+        "4": "/Dados pa jugar/Dados morados/d8/dadosmorados__4.png",
+        "5": "/Dados pa jugar/Dados morados/d8/dadosmorados__5.png",
+        "6": "/Dados pa jugar/Dados morados/d8/dadosmorados__6.png",
+        "7": "/Dados pa jugar/Dados morados/d8/dadosmorados__7.png",
+        "8": "/Dados pa jugar/Dados morados/d8/dadosmorados__8.png"
+      }
+    }
+  },
+  "Dados negros": {
+    "thumbnail": "/Dados pa jugar/Dados generales/Dados negros.png",
+    "faces": {
+      "d10": {
+        "1": "/Dados pa jugar/Dados negros/d10/dadosnegros__1.png",
+        "2": "/Dados pa jugar/Dados negros/d10/dadosnegros__2.png",
+        "3": "/Dados pa jugar/Dados negros/d10/dadosnegros__3.png",
+        "4": "/Dados pa jugar/Dados negros/d10/dadosnegros__4.png",
+        "5": "/Dados pa jugar/Dados negros/d10/dadosnegros__5.png",
+        "6": "/Dados pa jugar/Dados negros/d10/dadosnegros__6.png",
+        "7": "/Dados pa jugar/Dados negros/d10/dadosnegros__7.png",
+        "8": "/Dados pa jugar/Dados negros/d10/dadosnegros__8.png",
+        "9": "/Dados pa jugar/Dados negros/d10/dadosnegros__9.png",
+        "10": "/Dados pa jugar/Dados negros/d10/dadosnegros__10.png"
+      },
+      "d100": {
+        "1": "/Dados pa jugar/Dados negros/d100/dadosnegros__1.png",
+        "2": "/Dados pa jugar/Dados negros/d100/dadosnegros__2.png",
+        "3": "/Dados pa jugar/Dados negros/d100/dadosnegros__3.png",
+        "4": "/Dados pa jugar/Dados negros/d100/dadosnegros__4.png",
+        "5": "/Dados pa jugar/Dados negros/d100/dadosnegros__5.png",
+        "6": "/Dados pa jugar/Dados negros/d100/dadosnegros__6.png",
+        "7": "/Dados pa jugar/Dados negros/d100/dadosnegros__7.png",
+        "8": "/Dados pa jugar/Dados negros/d100/dadosnegros__8.png",
+        "9": "/Dados pa jugar/Dados negros/d100/dadosnegros__9.png",
+        "10": "/Dados pa jugar/Dados negros/d100/dadosnegros__10.png"
+      },
+      "d12": {
+        "1": "/Dados pa jugar/Dados negros/d12/dadosnegros__1.png",
+        "2": "/Dados pa jugar/Dados negros/d12/dadosnegros__2.png",
+        "3": "/Dados pa jugar/Dados negros/d12/dadosnegros__3.png",
+        "4": "/Dados pa jugar/Dados negros/d12/dadosnegros__4.png",
+        "5": "/Dados pa jugar/Dados negros/d12/dadosnegros__5.png",
+        "6": "/Dados pa jugar/Dados negros/d12/dadosnegros__6.png",
+        "7": "/Dados pa jugar/Dados negros/d12/dadosnegros__7.png",
+        "8": "/Dados pa jugar/Dados negros/d12/dadosnegros__8.png",
+        "9": "/Dados pa jugar/Dados negros/d12/dadosnegros__9.png",
+        "10": "/Dados pa jugar/Dados negros/d12/dadosnegros__10.png",
+        "11": "/Dados pa jugar/Dados negros/d12/dadosnegros__11.png",
+        "12": "/Dados pa jugar/Dados negros/d12/dadosnegros__12.png"
+      },
+      "d20": {
+        "1": "/Dados pa jugar/Dados negros/d20/dadosnegros__1.png",
+        "2": "/Dados pa jugar/Dados negros/d20/dadosnegros__2.png",
+        "3": "/Dados pa jugar/Dados negros/d20/dadosnegros__3.png",
+        "4": "/Dados pa jugar/Dados negros/d20/dadosnegros__4.png",
+        "5": "/Dados pa jugar/Dados negros/d20/dadosnegros__5.png",
+        "6": "/Dados pa jugar/Dados negros/d20/dadosnegros__6.png",
+        "7": "/Dados pa jugar/Dados negros/d20/dadosnegros__7.png",
+        "8": "/Dados pa jugar/Dados negros/d20/dadosnegros__8.png",
+        "9": "/Dados pa jugar/Dados negros/d20/dadosnegros__9.png",
+        "10": "/Dados pa jugar/Dados negros/d20/dadosnegros__10.png",
+        "11": "/Dados pa jugar/Dados negros/d20/dadosnegros__11.png",
+        "12": "/Dados pa jugar/Dados negros/d20/dadosnegros__12.png",
+        "13": "/Dados pa jugar/Dados negros/d20/dadosnegros__13.png",
+        "14": "/Dados pa jugar/Dados negros/d20/dadosnegros__14.png",
+        "15": "/Dados pa jugar/Dados negros/d20/dadosnegros__15.png",
+        "16": "/Dados pa jugar/Dados negros/d20/dadosnegros__16.png",
+        "17": "/Dados pa jugar/Dados negros/d20/dadosnegros__17.png",
+        "18": "/Dados pa jugar/Dados negros/d20/dadosnegros__18.png",
+        "19": "/Dados pa jugar/Dados negros/d20/dadosnegros__19.png",
+        "20": "/Dados pa jugar/Dados negros/d20/dadosnegros__20.png"
+      },
+      "d4": {
+        "1": "/Dados pa jugar/Dados negros/d4/dadosnegros__1.png",
+        "2": "/Dados pa jugar/Dados negros/d4/dadosnegros__2.png",
+        "3": "/Dados pa jugar/Dados negros/d4/dadosnegros__3.png",
+        "4": "/Dados pa jugar/Dados negros/d4/dadosnegros__4.png"
+      },
+      "d6": {
+        "1": "/Dados pa jugar/Dados negros/d6/dadosnegros__1.png",
+        "2": "/Dados pa jugar/Dados negros/d6/dadosnegros__2.png",
+        "3": "/Dados pa jugar/Dados negros/d6/dadosnegros__3.png",
+        "4": "/Dados pa jugar/Dados negros/d6/dadosnegros__4.png",
+        "5": "/Dados pa jugar/Dados negros/d6/dadosnegros__5.png",
+        "6": "/Dados pa jugar/Dados negros/d6/dadosnegros__6.png"
+      },
+      "d8": {
+        "1": "/Dados pa jugar/Dados negros/d8/dadosnegros__1.png",
+        "2": "/Dados pa jugar/Dados negros/d8/dadosnegros__2.png",
+        "3": "/Dados pa jugar/Dados negros/d8/dadosnegros__3.png",
+        "4": "/Dados pa jugar/Dados negros/d8/dadosnegros__4.png",
+        "5": "/Dados pa jugar/Dados negros/d8/dadosnegros__5.png",
+        "6": "/Dados pa jugar/Dados negros/d8/dadosnegros__6.png",
+        "7": "/Dados pa jugar/Dados negros/d8/dadosnegros__7.png",
+        "8": "/Dados pa jugar/Dados negros/d8/dadosnegros__8.png"
+      }
+    }
+  },
+  "Dados rosas": {
+    "thumbnail": "/Dados pa jugar/Dados generales/Dados rosas.png",
+    "faces": {
+      "d10": {
+        "1": "/Dados pa jugar/Dados rosas/d10/dadosrosas__1.png",
+        "2": "/Dados pa jugar/Dados rosas/d10/dadosrosas__2.png",
+        "3": "/Dados pa jugar/Dados rosas/d10/dadosrosas__3.png",
+        "4": "/Dados pa jugar/Dados rosas/d10/dadosrosas__4.png",
+        "5": "/Dados pa jugar/Dados rosas/d10/dadosrosas__5.png",
+        "6": "/Dados pa jugar/Dados rosas/d10/dadosrosas__6.png",
+        "7": "/Dados pa jugar/Dados rosas/d10/dadosrosas__7.png",
+        "8": "/Dados pa jugar/Dados rosas/d10/dadosrosas__8.png",
+        "9": "/Dados pa jugar/Dados rosas/d10/dadosrosas__9.png",
+        "10": "/Dados pa jugar/Dados rosas/d10/dadosrosas__10.png"
+      },
+      "d100": {
+        "1": "/Dados pa jugar/Dados rosas/d100/dadosrosas__1.png",
+        "2": "/Dados pa jugar/Dados rosas/d100/dadosrosas__2.png",
+        "3": "/Dados pa jugar/Dados rosas/d100/dadosrosas__3.png",
+        "4": "/Dados pa jugar/Dados rosas/d100/dadosrosas__4.png",
+        "5": "/Dados pa jugar/Dados rosas/d100/dadosrosas__5.png",
+        "6": "/Dados pa jugar/Dados rosas/d100/dadosrosas__6.png",
+        "7": "/Dados pa jugar/Dados rosas/d100/dadosrosas__7.png",
+        "8": "/Dados pa jugar/Dados rosas/d100/dadosrosas__8.png",
+        "9": "/Dados pa jugar/Dados rosas/d100/dadosrosas__9.png",
+        "10": "/Dados pa jugar/Dados rosas/d100/dadosrosas__10.png"
+      },
+      "d12": {
+        "1": "/Dados pa jugar/Dados rosas/d12/dadosrosas__1.png",
+        "2": "/Dados pa jugar/Dados rosas/d12/dadosrosas__2.png",
+        "3": "/Dados pa jugar/Dados rosas/d12/dadosrosas__3.png",
+        "4": "/Dados pa jugar/Dados rosas/d12/dadosrosas__4.png",
+        "5": "/Dados pa jugar/Dados rosas/d12/dadosrosas__5.png",
+        "6": "/Dados pa jugar/Dados rosas/d12/dadosrosas__6.png",
+        "7": "/Dados pa jugar/Dados rosas/d12/dadosrosas__7.png",
+        "8": "/Dados pa jugar/Dados rosas/d12/dadosrosas__8.png",
+        "9": "/Dados pa jugar/Dados rosas/d12/dadosrosas__9.png",
+        "10": "/Dados pa jugar/Dados rosas/d12/dadosrosas__10.png",
+        "11": "/Dados pa jugar/Dados rosas/d12/dadosrosas__11.png",
+        "12": "/Dados pa jugar/Dados rosas/d12/dadosrosas__12.png"
+      },
+      "d20": {
+        "1": "/Dados pa jugar/Dados rosas/d20/dadosrosas__1.png",
+        "2": "/Dados pa jugar/Dados rosas/d20/dadosrosas__2.png",
+        "3": "/Dados pa jugar/Dados rosas/d20/dadosrosas__3.png",
+        "4": "/Dados pa jugar/Dados rosas/d20/dadosrosas__4.png",
+        "5": "/Dados pa jugar/Dados rosas/d20/dadosrosas__5.png",
+        "6": "/Dados pa jugar/Dados rosas/d20/dadosrosas__6.png",
+        "7": "/Dados pa jugar/Dados rosas/d20/dadosrosas__7.png",
+        "8": "/Dados pa jugar/Dados rosas/d20/dadosrosas__8.png",
+        "9": "/Dados pa jugar/Dados rosas/d20/dadosrosas__9.png",
+        "10": "/Dados pa jugar/Dados rosas/d20/dadosrosas__10.png",
+        "11": "/Dados pa jugar/Dados rosas/d20/dadosrosas__11.png",
+        "12": "/Dados pa jugar/Dados rosas/d20/dadosrosas__12.png",
+        "13": "/Dados pa jugar/Dados rosas/d20/dadosrosas__13.png",
+        "14": "/Dados pa jugar/Dados rosas/d20/dadosrosas__14.png",
+        "15": "/Dados pa jugar/Dados rosas/d20/dadosrosas__15.png",
+        "16": "/Dados pa jugar/Dados rosas/d20/dadosrosas__16.png",
+        "17": "/Dados pa jugar/Dados rosas/d20/dadosrosas__17.png",
+        "18": "/Dados pa jugar/Dados rosas/d20/dadosrosas__18.png",
+        "19": "/Dados pa jugar/Dados rosas/d20/dadosrosas__19.png",
+        "20": "/Dados pa jugar/Dados rosas/d20/dadosrosas__20.png"
+      },
+      "d4": {
+        "1": "/Dados pa jugar/Dados rosas/d4/dadosrosas__1.png",
+        "2": "/Dados pa jugar/Dados rosas/d4/dadosrosas__2.png",
+        "3": "/Dados pa jugar/Dados rosas/d4/dadosrosas__3.png",
+        "4": "/Dados pa jugar/Dados rosas/d4/dadosrosas__4.png"
+      },
+      "d6": {
+        "1": "/Dados pa jugar/Dados rosas/d6/dadosrosas__1.png",
+        "2": "/Dados pa jugar/Dados rosas/d6/dadosrosas__2.png",
+        "3": "/Dados pa jugar/Dados rosas/d6/dadosrosas__3.png",
+        "4": "/Dados pa jugar/Dados rosas/d6/dadosrosas__4.png",
+        "5": "/Dados pa jugar/Dados rosas/d6/dadosrosas__5.png",
+        "6": "/Dados pa jugar/Dados rosas/d6/dadosrosas__6.png"
+      },
+      "d8": {
+        "1": "/Dados pa jugar/Dados rosas/d8/dadosrosas__1.png",
+        "2": "/Dados pa jugar/Dados rosas/d8/dadosrosas__2.png",
+        "3": "/Dados pa jugar/Dados rosas/d8/dadosrosas__3.png",
+        "4": "/Dados pa jugar/Dados rosas/d8/dadosrosas__4.png",
+        "5": "/Dados pa jugar/Dados rosas/d8/dadosrosas__5.png",
+        "6": "/Dados pa jugar/Dados rosas/d8/dadosrosas__6.png",
+        "7": "/Dados pa jugar/Dados rosas/d8/dadosrosas__7.png",
+        "8": "/Dados pa jugar/Dados rosas/d8/dadosrosas__8.png"
+      }
+    }
+  },
+  "Dados sangre": {
+    "thumbnail": "/Dados pa jugar/Dados generales/Dados sangre.png",
+    "faces": {
+      "d10": {
+        "1": "/Dados pa jugar/Dados sangre/d10/dadossangre__1.png",
+        "2": "/Dados pa jugar/Dados sangre/d10/dadossangre__2.png",
+        "3": "/Dados pa jugar/Dados sangre/d10/dadossangre__3.png",
+        "4": "/Dados pa jugar/Dados sangre/d10/dadossangre__4.png",
+        "5": "/Dados pa jugar/Dados sangre/d10/dadossangre__5.png",
+        "6": "/Dados pa jugar/Dados sangre/d10/dadossangre__6.png",
+        "7": "/Dados pa jugar/Dados sangre/d10/dadossangre__7.png",
+        "8": "/Dados pa jugar/Dados sangre/d10/dadossangre__8.png",
+        "9": "/Dados pa jugar/Dados sangre/d10/dadossangre__9.png",
+        "10": "/Dados pa jugar/Dados sangre/d10/dadossangre__10.png"
+      },
+      "d100": {
+        "1": "/Dados pa jugar/Dados sangre/d100/dadossangre__1.png",
+        "2": "/Dados pa jugar/Dados sangre/d100/dadossangre__2.png",
+        "3": "/Dados pa jugar/Dados sangre/d100/dadossangre__3.png",
+        "4": "/Dados pa jugar/Dados sangre/d100/dadossangre__4.png",
+        "5": "/Dados pa jugar/Dados sangre/d100/dadossangre__5.png",
+        "6": "/Dados pa jugar/Dados sangre/d100/dadossangre__6.png",
+        "7": "/Dados pa jugar/Dados sangre/d100/dadossangre__7.png",
+        "8": "/Dados pa jugar/Dados sangre/d100/dadossangre__8.png",
+        "9": "/Dados pa jugar/Dados sangre/d100/dadossangre__9.png",
+        "10": "/Dados pa jugar/Dados sangre/d100/dadossangre__10.png"
+      },
+      "d12": {
+        "1": "/Dados pa jugar/Dados sangre/d12/dadossangre__1.png",
+        "2": "/Dados pa jugar/Dados sangre/d12/dadossangre__2.png",
+        "3": "/Dados pa jugar/Dados sangre/d12/dadossangre__3.png",
+        "4": "/Dados pa jugar/Dados sangre/d12/dadossangre__4.png",
+        "5": "/Dados pa jugar/Dados sangre/d12/dadossangre__5.png",
+        "6": "/Dados pa jugar/Dados sangre/d12/dadossangre__6.png",
+        "7": "/Dados pa jugar/Dados sangre/d12/dadossangre__7.png",
+        "8": "/Dados pa jugar/Dados sangre/d12/dadossangre__8.png",
+        "9": "/Dados pa jugar/Dados sangre/d12/dadossangre__9.png",
+        "10": "/Dados pa jugar/Dados sangre/d12/dadossangre__10.png",
+        "11": "/Dados pa jugar/Dados sangre/d12/dadossangre__11.png",
+        "12": "/Dados pa jugar/Dados sangre/d12/dadossangre__12.png"
+      },
+      "d20": {
+        "1": "/Dados pa jugar/Dados sangre/d20/dadossangre__1.png",
+        "2": "/Dados pa jugar/Dados sangre/d20/dadossangre__2.png",
+        "3": "/Dados pa jugar/Dados sangre/d20/dadossangre__3.png",
+        "4": "/Dados pa jugar/Dados sangre/d20/dadossangre__4.png",
+        "5": "/Dados pa jugar/Dados sangre/d20/dadossangre__5.png",
+        "6": "/Dados pa jugar/Dados sangre/d20/dadossangre__6.png",
+        "7": "/Dados pa jugar/Dados sangre/d20/dadossangre__7.png",
+        "8": "/Dados pa jugar/Dados sangre/d20/dadossangre__8.png",
+        "9": "/Dados pa jugar/Dados sangre/d20/dadossangre__9.png",
+        "10": "/Dados pa jugar/Dados sangre/d20/dadossangre__10.png",
+        "11": "/Dados pa jugar/Dados sangre/d20/dadossangre__11.png",
+        "12": "/Dados pa jugar/Dados sangre/d20/dadossangre__12.png",
+        "13": "/Dados pa jugar/Dados sangre/d20/dadossangre__13.png",
+        "14": "/Dados pa jugar/Dados sangre/d20/dadossangre__14.png",
+        "15": "/Dados pa jugar/Dados sangre/d20/dadossangre__15.png",
+        "16": "/Dados pa jugar/Dados sangre/d20/dadossangre__16.png",
+        "17": "/Dados pa jugar/Dados sangre/d20/dadossangre__17.png",
+        "18": "/Dados pa jugar/Dados sangre/d20/dadossangre__18.png",
+        "19": "/Dados pa jugar/Dados sangre/d20/dadossangre__19.png",
+        "20": "/Dados pa jugar/Dados sangre/d20/dadossangre__20.png"
+      },
+      "d4": {
+        "1": "/Dados pa jugar/Dados sangre/d4/dadossangre__1.png",
+        "2": "/Dados pa jugar/Dados sangre/d4/dadossangre__2.png",
+        "3": "/Dados pa jugar/Dados sangre/d4/dadossangre__3.png",
+        "4": "/Dados pa jugar/Dados sangre/d4/dadossangre__4.png"
+      },
+      "d6": {
+        "1": "/Dados pa jugar/Dados sangre/d6/dadossangre__1.png",
+        "2": "/Dados pa jugar/Dados sangre/d6/dadossangre__2.png",
+        "3": "/Dados pa jugar/Dados sangre/d6/dadossangre__3.png",
+        "4": "/Dados pa jugar/Dados sangre/d6/dadossangre__4.png",
+        "5": "/Dados pa jugar/Dados sangre/d6/dadossangre__5.png",
+        "6": "/Dados pa jugar/Dados sangre/d6/dadossangre__6.png"
+      },
+      "d8": {
+        "1": "/Dados pa jugar/Dados sangre/d8/dadossangre__1.png",
+        "2": "/Dados pa jugar/Dados sangre/d8/dadossangre__2.png",
+        "3": "/Dados pa jugar/Dados sangre/d8/dadossangre__3.png",
+        "4": "/Dados pa jugar/Dados sangre/d8/dadossangre__4.png",
+        "5": "/Dados pa jugar/Dados sangre/d8/dadossangre__5.png",
+        "6": "/Dados pa jugar/Dados sangre/d8/dadossangre__6.png",
+        "7": "/Dados pa jugar/Dados sangre/d8/dadossangre__7.png",
+        "8": "/Dados pa jugar/Dados sangre/d8/dadossangre__8.png"
+      }
+    }
+  }
+}
